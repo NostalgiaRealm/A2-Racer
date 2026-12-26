@@ -10,7 +10,7 @@ The public repository has everything the released port is made of: source, the o
 | A Mac, or the GitHub workflow | the macOS disk images |
 
 ```bash
-git clone --branch v1.0.0 https://github.com/NostalgiaRealm/A2-Racer.git
+git clone --branch v1.0.1 https://github.com/NostalgiaRealm/A2-Racer.git
 ```
 
 ```bash

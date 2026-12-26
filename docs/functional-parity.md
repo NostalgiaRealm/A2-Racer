@@ -45,7 +45,7 @@ Not changed, because they are rules of the game: money stops at 9999, and after 
 
 ## Bugs of the port found after version 1.0.0
 
-Not in a release yet. All checked by `check-cards.mjs`, which reads place and size of each picture from the game's memory and compares the window's pixels with the game's; `--faulty` must fail.
+Fixed in version 1.0.1. All checked by `check-cards.mjs`, which reads place and size of each picture from the game's memory and compares the window's pixels with the game's; `--faulty` must fail.
 
 | # | Symptom | Cause | Now |
 |---|---|---|---|
@@ -115,4 +115,4 @@ A physical phone, tablet or controller. Native Windows. The macOS packages start
 - Correction: Too few bytes now count as a refusal: all downloads wait 1, 2, 4, 8, 16 and 30 seconds (or as long as Retry-After asks) and the file is asked for again, past the browser's cache. The player is asked only after the last attempt. Synchronous reads add `retry=...` to the address, because they cannot pass the cache in every browser.
 - Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
 - In the game: `tools/check-rate-limit.mjs` with every fifth data answer also cut in half (32 answers, local server, Chromium): all four cases passed.
-- Not released yet.
+- Released in version 1.0.1.

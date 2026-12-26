@@ -1,6 +1,6 @@
 {
   "name": "a2racer-port",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Browser and desktop port of A2 Racer (Davilex, 1997): the original race and menu programs recompiled to WebAssembly",

@@ -1,6 +1,6 @@
 # A2 Racer (1997, PC) port
 
-For any AI or developer working here. Version 1.0.0. The brief is [docs/request.txt](docs/request.txt), the results are in [docs/functional-parity.md](docs/functional-parity.md).
+For any AI or developer working here. Version 1.0.1. The brief is [docs/request.txt](docs/request.txt), the results are in [docs/functional-parity.md](docs/functional-parity.md).
 
 ## How it works
 

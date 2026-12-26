@@ -4,7 +4,7 @@ A port of the first A2 Racer by Davilex (1997) to desktop and mobile browsers, a
 
 **Play it: <https://games.nostalgiarealm.com/a2racer/>**
 
-Version 1.0.0. [Changelog](CHANGELOG.md), [release notes](docs/releases/1.0.0.md). Downloads: [GitHub](https://github.com/NostalgiaRealm/A2-Racer/releases/latest), [GitLab](https://gitlab.com/Nostalgia_Realm/A2-Racer/-/releases).
+Version 1.0.1. [Changelog](CHANGELOG.md), [release notes](docs/releases/1.0.1.md). Downloads: [GitHub](https://github.com/NostalgiaRealm/A2-Racer/releases/latest), [GitLab](https://gitlab.com/Nostalgia_Realm/A2-Racer/-/releases).
 
 ## Credits
 
@@ -29,6 +29,8 @@ On version 1.0.0, in the reduced scope this project uses:
 - Every screen compared with photographs of the original: 30 of 34; the other 4 (police, no fuel, no money, finish) were compared with the code only.
 - Android Chrome on an emulator with real touches, upright and sideways.
 - The Linux package, and the Windows installer under Wine.
+
+For version 1.0.1, only what its changes touch: the cards of the race and the wider dashboard in all display modes and up to six window shapes, fines, cut-off downloads and the route of a new player in Chromium, Firefox and WebKit; the guard rail in 14 repeatable races over all six stages; controller, timing, sound and the ending in Chromium. Android was not run again.
 
 Not tested: a physical phone, a physical controller, native Windows, the macOS package started, any stage played by a person. Full parity with the original is not claimed. Details: [docs/functional-parity.md](docs/functional-parity.md).
 
