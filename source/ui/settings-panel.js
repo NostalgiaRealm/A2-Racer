@@ -6,6 +6,9 @@ import { LANGUAGES, t } from '../strings.js';
 export const RESOLUTIONS = ['360', '480', '600', '720', '900', '1080', '1440', '2160'];
 export const MSAA = [0, 2, 4, 8];
 
+/** In RCS.IMG, but no code of the race plays them: docs/hidden-content.md. */
+export const UNUSED_SOUNDS = ['start', 'mstart', 'autos1', 'toet01', 'toet03', 'toet05', 'toet06', 'truck05', 'motor4', 'sp_p2', 'sp_p3', 'sp_p4', 'sp_r1', 'sp_r2', 'bonusb', 'bonusg', 'bonust'];
+
 export class SettingsPanel {
   constructor(root, settings, actions) {
     this.root = root;
@@ -49,16 +52,20 @@ export class SettingsPanel {
       <h3>${t('controls')}</h3>
       ${select('touch', 'touch', 'touch', [['auto', t('autoTouch')], ['on', t('on')], ['off', t('off')]])}
       ${range('dead', 'dead', 'deadzone', 0, 0.5, 0.02)}
+      ${range('cursor', 'cursor', 'cursorSpeed', 25, 200, 25)}
       ${check('skip', 'showSkip', 'skipButton')}
       <p class="hint">${t('hint')}</p>
       <h3>${t('dev')}</h3>
-      ${check('dev', 'devOn', 'developer')}
+      ${check('developer', 'devOn', 'developer')}
       <div id="set-dev" hidden>
         <p>${t('devIntro')}</p>
         <label for="dev-stage"><span>${t('stage')}</span><select id="dev-stage">${[1, 2, 3, 4, 5, 6].map((n) => `<option value="${n - 1}">${n}</option>`).join('')}</select></label>
         <label for="dev-mode"><span>${t('devMode')}</span><select id="dev-mode"><option value="0">640 × 480, 16 bit</option><option value="2">640 × 480, 256</option><option value="1">320 × 200, 256</option></select></label>
         <button type="button" id="dev-race">${t('devRace')}</button>
         <button type="button" id="dev-camera">${t('devCamera')}</button>
+        <button type="button" id="dev-log">${t('devLog')}</button>
+        <label for="dev-sound"><span>${t('devSound')}</span><select id="dev-sound">${UNUSED_SOUNDS.map((n) => `<option>${n}</option>`).join('')}</select></label>
+        <button type="button" id="dev-play">${t('devPlay')}</button>
         <button type="button" id="dev-back">${t('devBack')}</button>
         <p id="dev-info"></p>
       </div>
@@ -85,6 +92,8 @@ export class SettingsPanel {
         this.actions[name](Number($('dev-stage').value), Number($('dev-mode').value));
       });
     }
+    $('dev-play').addEventListener('click', () => this.actions.devSound($('dev-sound').value));
+    $('dev-log').addEventListener('click', () => this.actions.devLog());
     this.refresh();
   }
 
@@ -99,13 +108,16 @@ export class SettingsPanel {
     $('set-scale-out').textContent = scaleLabel(s.get('renderScale'));
     $('set-volume-out').textContent = s.get('volume') + '%';
     $('set-dead-out').textContent = Math.round(s.get('deadzone') * 100) + '%';
+    $('set-cursor-out').textContent = s.get('cursorSpeed') + '%';
     $('set-dev').hidden = !s.get('developer');
     const e = this.actions.effective();
+    if (e.sampleList) for (const o of $('set-msaa').options) o.textContent = Number(o.value) ? `${o.value}×${e.sampleList.includes(Number(o.value)) ? '' : ` (${t('unavailable')})`}` : t('off');
     const lines = [`${t('picture')}: ${e.width} × ${e.height} · ${scaleLabel(e.scale * 100)} · MSAA ${e.samples ? e.samples + '×' : t('off').toLowerCase()}`];
     if (e.limited) lines.push(t('limited', { w: Math.round(e.wantedWidth), h: Math.round(e.wantedHeight) }));
     if (s.get('msaa') > e.samples) lines.push(t('noMsaa', { n: s.get('msaa') }));
     $('set-effective').textContent = lines.join('\n');
     $('dev-info').textContent = this.actions.devInfo();
+    $('dev-log').hidden = !this.actions.hasLog();
   }
 
   get isOpen() {

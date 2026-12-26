@@ -61,11 +61,14 @@ export class App {
     this.renderer.settings = { size: (w, h) => this.settings.renderSize(w, h), samples: this.settings.get('msaa') };
     this.panel = new SettingsPanel($('settings'), this.settings, {
       opened: (on) => this.panelOpened(on),
-      effective: () => ({ width: 0, height: 0, samples: 0, scale: this.settings.get('renderScale') / 100, ...this.renderer.info }),
+      effective: () => ({ sampleList: this.renderer.sampleList, width: 0, height: 0, samples: 0, scale: this.settings.get('renderScale') / 100, ...this.renderer.info }),
       toggleOverlay: () => this.toggleOverlay(),
       devRace: (stage, mode) => this.devRace(stage, mode),
       devCamera: () => this.devCamera(),
       devBack: () => this.devBack(),
+      devSound: (n) => this.devSound(n),
+      devLog: () => this.devLog(),
+      hasLog: () => !!(this.sandbox && this.vfs && this.vfs.log),
       devInfo: () => `${t('devInfo')}: ${this.stats.stepMs.toFixed(2)} ms`,
     });
     this.letters = new Letters($('letters'), (vk, char) => this.input.tap(vk, char));
@@ -336,6 +339,8 @@ export class App {
     $('start').hidden = true;
     const ini = `[HELPDESK]\r\nDEBUG=0\r\n[GAME]\r\nRACE_KLAAR=0\r\nGELD=1000\r\nETAPPE=${stage}\r\nPOSITIE=6\r\nRACER_1=1\r\nRACER_2=2\r\nRACER_3=3\r\nRACER_4=4\r\nRACER_5=5\r\n[CONTROL]\r\nBEDIENING=0\r\nKEY_LINKS=37\r\nKEY_RECHTS=39\r\nKEY_GAS=38\r\nKEY_REM=40\r\n[OPTION]\r\nGELUID=0\r\nRESOLUTIE=1\r\nVIEW=1\r\nDISPLAY_MODE=${display}\r\nHORIZON=0\r\nDASHBORD=0\r\nDETAIL=1\r\nCAMERA=0\r\nVMUZIEK=3\r\nVEFFECT=4\r\n`;
     this.vfs.add('INFIO.INI', encodeLatin1(ini));
+    this.vfs.iniSet('A2.INI', 'HELPDESK', 'DEBUG', '1');
+    this.vfs.log = null;
     await this.runRace();
   }
 
@@ -343,6 +348,8 @@ export class App {
     if (this.sandbox) {
       for (const k of this.vfs.list()) if (/\.(a2r|tmp)$|^infio/.test(k)) this.vfs.files.delete(k);
       for (const [k, f] of this.kept) this.vfs.files.set(k, f);
+      this.vfs.iniSet('A2.INI', 'HELPDESK', 'DEBUG', '0');
+      this.vfs.log = null;
       this.vfs.ini.clear();
       this.sandbox = false;
     }
@@ -350,6 +357,25 @@ export class App {
     $('start').hidden = true;
     this.program = null;
     await this.runMenu();
+  }
+
+  /** Plays a sound of RCS.IMG that the game itself never plays. */
+  async devSound(name) {
+    const wav = await this.files.member('rcs', name + '.wav');
+    if (this.devAudio) this.devAudio.pause();
+    this.devAudio = new Audio(URL.createObjectURL(new Blob([wav], { type: 'audio/wav' })));
+    this.devAudio.volume = this.settings.get('muted') ? 0 : this.settings.get('volume') / 100;
+    this.devAudio.onended = () => URL.revokeObjectURL(this.devAudio.src);
+    await this.devAudio.play().catch(() => {});
+  }
+
+  /** debug.txt, which the race program writes with DEBUG=1 in A2.INI. */
+  devLog() {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([this.vfs.log.data.subarray(0, this.vfs.log.size)], { type: 'text/plain' }));
+    a.download = 'debug.txt';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
   devCamera() {
@@ -700,7 +726,7 @@ export class App {
       return;
     }
     if (p.rx || p.ry) {
-      const speed = 420 * dt;
+      const speed = 4.2 * this.settings.get('cursorSpeed') * dt;
       input.mouseX = Math.max(0, Math.min(639, input.mouseX + p.rx * speed));
       input.mouseY = Math.max(0, Math.min(479, input.mouseY + p.ry * speed));
     }

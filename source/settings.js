@@ -2,7 +2,7 @@
 const KEY = 'a2racer.settings';
 const DEFAULTS = {
   language: '', resolution: 'auto', renderScale: 100, msaa: 0, smooth: true, showFps: false, fullscreen: false, volume: 100, muted: false,
-  touch: 'auto', deadzone: 0.18, skipButton: true, overlay: true, developer: false,
+  touch: 'auto', deadzone: 0.18, cursorSpeed: 100, skipButton: true, overlay: true, developer: false,
 };
 
 /** Render scale in percent: 20 stops, 0.25x to 5x in steps of 0.25x. */

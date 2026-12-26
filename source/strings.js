@@ -11,7 +11,7 @@ const T = {
     smooth: 'Vloeiende beweging', fps: 'Beelden per seconde tonen', full: 'Volledig scherm', sound: 'Geluid', volume: 'Volume', controls: 'Besturing', touch: 'Aanraakbesturing', autoTouch: 'Automatisch',
     dead: 'Dode zone gamepad', showSkip: 'Knop Overslaan tonen', close: 'Sluiten', dev: 'Ontwikkelaarsgereedschap en onuitgebracht materiaal',
     hint: 'F9 verbergt alle knoppen van deze versie of laat ze weer zien. Zonder toetsenbord: drie vingers tegelijk op het scherm, of beide sticks van de gamepad indrukken.',
-    picture: '3D-beeld', limited: 'Kleiner dan gevraagd ({w} × {h}): meer kan deze GPU niet aan.', noMsaa: '{n}× MSAA is er niet op deze GPU.', done: 'Klaar', space: 'spatie',
+    picture: '3D-beeld', limited: 'Kleiner dan gevraagd ({w} × {h}): meer kan deze GPU niet aan.', noMsaa: '{n}× MSAA is er niet op deze GPU.', unavailable: 'niet beschikbaar', cursor: 'Snelheid gamepad-aanwijzer', devSound: 'Ongebruikt geluid', devPlay: 'Geluid afspelen', devLog: 'Logboek van het spel (DEBUG=1) opslaan', done: 'Klaar', space: 'spatie',
     devOn: 'Ontwikkelaarsgereedschap tonen', devIntro: 'Hiermee start je een losse race buiten je spel om. Je bewaarde spelen veranderen niet.', stage: 'Etappe', devRace: 'Losse race starten', devCamera: 'Verborgen camera 4 (Z+O+Ctrl+F12)', devMode: 'Beeldmodus', devBack: 'Terug naar het gewone spel', devInfo: 'Tijd per stap', reload: 'Opnieuw proberen',
   },
   en: {
@@ -25,7 +25,7 @@ const T = {
     smooth: 'Smooth movement', fps: 'Show FPS counter', full: 'Full screen', sound: 'Sound', volume: 'Volume', controls: 'Controls', touch: 'Touch controls', autoTouch: 'Automatic',
     dead: 'Gamepad dead zone', showSkip: 'Show skip button', close: 'Close', dev: 'Developer tools and unreleased content',
     hint: 'F9 hides or shows every button this version adds. Without a keyboard: three fingers on the screen at once, or press both sticks of the gamepad.',
-    picture: '3D picture', limited: 'Smaller than asked ({w} × {h}): this GPU cannot do more.', noMsaa: 'This GPU has no {n}× MSAA.', done: 'Done', space: 'space',
+    picture: '3D picture', limited: 'Smaller than asked ({w} × {h}): this GPU cannot do more.', noMsaa: 'This GPU has no {n}× MSAA.', unavailable: 'not available', cursor: 'Gamepad pointer speed', devSound: 'Unused sound', devPlay: 'Play sound', devLog: 'Save the log of the game (DEBUG=1)', done: 'Done', space: 'space',
     devOn: 'Show developer tools', devIntro: 'This starts a single race outside your game. Your saved games do not change.', stage: 'Stage', devRace: 'Start single race', devCamera: 'Hidden camera 4 (Z+O+Ctrl+F12)', devMode: 'Display mode', devBack: 'Back to the regular game', devInfo: 'Time per step', reload: 'Try again',
   },
 };

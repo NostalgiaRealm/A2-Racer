@@ -441,7 +441,12 @@ export function installWin32(m, host) {
       f.data = f.rangeRead ? null : vfs.read(path);
       if (write) f.data = f.data.slice();
     }
-    handles.set(h, f);
+    // debug.txt (DEBUG=1) is opened and closed for every line: one buffer that stays, up to 64 MB.
+    if (write && /debug\.txt$/i.test(path)) {
+      vfs.log ??= { path, data: new Uint8Array(1 << 16), size: 0, log: true };
+      vfs.log.pos = 0;
+      handles.set(h, vfs.log);
+    } else handles.set(h, f);
     lastError = 0;
     return h;
   });
@@ -473,6 +478,7 @@ export function installWin32(m, host) {
       return 1;
     }
     const end = f.pos + n;
+    if (f.log && end > 64e6) return 1;
     if (end > f.data.length) {
       const grown = new Uint8Array(Math.max(end, f.data.length * 2, 256));
       grown.set(f.data.subarray(0, f.size));
@@ -506,7 +512,7 @@ export function installWin32(m, host) {
   m.api(K + 'CloseHandle', 1, (h) => {
     const f = handles.get(h);
     if (f) {
-      if (f.dirty) vfs.write(f.path, f.data.slice(0, f.size));
+      if (f.dirty && !f.log) vfs.write(f.path, f.data.slice(0, f.size));
       handles.delete(h);
     }
     return 1;

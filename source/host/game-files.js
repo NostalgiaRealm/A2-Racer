@@ -88,6 +88,21 @@ export class GameFiles {
     this.vfs.add(name, out);
   }
 
+  /** One file out of an archive: X.IND has a count and 24 bytes for each (name, offset), X.IMG the data. */
+  async member(archive, name) {
+    await Promise.all([this.file(archive + '.ind'), this.file(archive + '.img')]);
+    const ind = this.vfs.read(archive + '.ind');
+    const img = this.vfs.read(archive + '.img');
+    const v = new DataView(ind.buffer, ind.byteOffset, ind.length);
+    const count = v.getUint16(0, true);
+    for (let k = 0; k < count; k++) {
+      const at = 2 + k * 24;
+      const n = String.fromCharCode(...ind.subarray(at, at + 20)).split('\0')[0].toLowerCase();
+      if (n === name) return img.slice(v.getUint32(at + 20, true), k + 1 < count ? v.getUint32(at + 44, true) : img.length);
+    }
+    throw new Error(`${name} is not in ${archive}.img`);
+  }
+
   progress(part) {
     let have = 0;
     let all = 0;

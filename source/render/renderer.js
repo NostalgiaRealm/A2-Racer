@@ -380,6 +380,7 @@ export class Renderer {
   sizeFor(W, H) {
     const want = this.settings.size(W, H);
     let samples = 0;
+    // A level the device does not have becomes the nearest lower one, or none; the settings show it.
     for (const n of this.sampleList) if (n <= this.settings.samples) samples = n;
     let s = Math.min(1, this.maxSize / want.width, this.maxSize / want.height);
     const total = want.width * want.height * s * s * Math.max(1, samples);

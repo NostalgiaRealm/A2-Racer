@@ -38,7 +38,7 @@ export async function open(browser, url, { size = option('size', '1280x720'), to
   if (pad) await context.addInitScript(padScript);
   const page = await context.newPage();
   const log = [];
-  page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') log.push(`${m.type()}: ${m.text().slice(0, 600)}`); });
+  page.on('console', (m) => { if ((m.type() === 'error' || m.type() === 'warning') && !/is incurring lazy initialization/.test(m.text())) log.push(`${m.type()}: ${m.text().slice(0, 600)}`); });
   page.on('pageerror', (e) => log.push('pageerror: ' + (e.stack || e.message).slice(0, 1500)));
   await page.goto(url + query);
   await page.waitForFunction(() => globalThis.a2racer && ['wait'].includes(a2racer.mode), null, { timeout: 60000 });
@@ -59,7 +59,12 @@ export async function open(browser, url, { size = option('size', '1280x720'), to
     await page.evaluate(([s, m]) => a2racer.devRace(s, m), [stage, mode]);
     await until((w) => a2racer.mode === 'race' && a2racer.raceState() === w, state, 60000);
   };
-  return { context, page, log, shot, until, toMenu, race };
+  /** Waits for the start signal: the state is 0 before the camera ride and the countdown too. */
+  const driving = async () => {
+    await until(() => a2racer.mode === 'race' && a2racer.raceState() === 2, null, 45000);
+    await until(() => a2racer.raceState() === 0, null, 60000);
+  };
+  return { context, page, log, shot, until, toMenu, race, driving };
 }
 
 /** A gamepad the test controls: window.pad.buttons / axes. */
