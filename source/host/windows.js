@@ -227,7 +227,7 @@ export function installWindows(m, host) {
   }
   // A window's own device context knows only the 20 fixed colours of Windows in a 256-colour mode: the
   // first and last ten palette entries. The game puts its own colours there, so the red field it asks
-  // for is dark grey on the screen (docs/evidence/original-screens/name.png).
+  // for is dark grey on the screen (docs/screens/original/name.png).
   const FIXED = [[0, 0, 0], [128, 0, 0], [0, 128, 0], [128, 128, 0], [0, 0, 128], [128, 0, 128], [0, 128, 128], [192, 192, 192], [192, 220, 192], [166, 202, 240],
     [255, 251, 240], [160, 160, 164], [128, 128, 128], [255, 0, 0], [0, 255, 0], [255, 255, 0], [0, 0, 255], [255, 0, 255], [0, 255, 255], [255, 255, 255]];
   const fixedIndex = (s, color) => {

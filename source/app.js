@@ -231,7 +231,7 @@ export class App {
       onStdout() {},
       onMessageBox: (c, text) => this.fail(`${c}: ${text}`),
       onPrimaryDrawn: () => { this.dirty = true; },
-      onClear: () => this.clearView(),
+      onClear: () => this.clearView(p),
       onFlip: (surface, scene) => this.renderer.step(p.machine, surface, scene, p.palette, this.key(p)),
       onSurfaceFreed: (s) => this.renderer.surfaceFreed(s),
       onGeometryFreed: (g) => this.renderer.geometryFreed(g),
@@ -363,10 +363,9 @@ export class App {
     return p.screen.bits === 8 ? 255 : 0xB798;
   }
 
-  clearView() {
-    const p = this.program;
-    const s = p && p.renderTarget;
-    const vp = p && p.scene.viewport;
+  clearView(p) {
+    const s = p.renderTarget;
+    const vp = p.scene.viewport;
     if (s && vp) s.fillRect(vp.x, vp.y, vp.x + vp.width, vp.y + vp.height, this.key(p));
   }
 

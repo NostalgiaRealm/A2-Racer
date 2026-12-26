@@ -144,7 +144,7 @@ export class Renderer {
     this.picture = p;
     this.prev = scene ? this.cur : null;
     this.cur = scene;
-    this.blend = scene ? link(this.prev, scene) : false;
+    this.blend = scene ? link(this.prev, scene, this.byOrder) : false;
     if (scene) for (const d of scene.draws) if (d.texture) this.texture(d.texture, machine);
     if (scene && scene.sky) this.texture(scene.sky, machine);
     this.memory = machine;

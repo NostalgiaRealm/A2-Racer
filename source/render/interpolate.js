@@ -6,6 +6,7 @@
 const FAR = 90;          // game units an object can be off its expected place and still be the same one
 const CAMERA_JUMP = 60;  // more than this beyond the last step's travel is a cut: the fastest car does 16
 const TURN = 0.5;        // cosine: a turn of more than 60 degrees in a step is not blended
+const CAMERA_TURN = 0.97; // the same for the camera: 14 degrees, a cut (the end of the ride at the start)
 
 export const camera = (v) => {
   const p = [0, 0, 0];
@@ -14,14 +15,14 @@ export const camera = (v) => {
 };
 
 /** Blends the 3x3 parts (rows), keeping each row's length and right angles between rows. */
-function blendRotation(a, b, t, out) {
+function blendRotation(a, b, t, out, limit = TURN) {
   let turned = 0;
   for (let r = 0; r < 3; r++) {
     const i = r * 4;
     const la = Math.hypot(a[i], a[i + 1], a[i + 2]);
     const lb = Math.hypot(b[i], b[i + 1], b[i + 2]);
     if (!la || !lb) return false;
-    if ((a[i] * b[i] + a[i + 1] * b[i + 1] + a[i + 2] * b[i + 2]) / (la * lb) < TURN) return false;
+    if ((a[i] * b[i] + a[i + 1] * b[i + 1] + a[i + 2] * b[i + 2]) / (la * lb) < limit) return false;
     let l = 0;
     for (let k = 0; k < 3; k++) {
       out[i + k] = a[i + k] * (1 - t) + b[i + k] * t;
@@ -46,7 +47,7 @@ export function blendView(a, b, t, out) {
   const cb = camera(b);
   // The view's columns are the camera's axes; blending its rows is the same small turn.
   out.set(b);
-  if (!blendRotation(a, b, t, out)) {
+  if (!blendRotation(a, b, t, out, CAMERA_TURN)) {
     out.set(b);
     return out;
   }
@@ -66,8 +67,9 @@ const sameViewport = (a, b) => a === b || (a && b && a.x === b.x && a.y === b.y 
 /**
  * Links the draws of a step to those of the step before: draw.from is the previous world matrix, or
  * null when there is none to blend with. Returns whether the camera can be blended.
+ * byOrder matches by drawing order alone: wrong, for the proof of tools/check-flicker.mjs only.
  */
-export function link(prev, cur) {
+export function link(prev, cur, byOrder = false) {
   for (const d of cur.draws) {
     d.from = null;
     d.travel = null;
@@ -82,6 +84,10 @@ export function link(prev, cur) {
   if (cur.cameraStep > CAMERA_JUMP + (prev.cameraStep || 0)) {
     cur.cameraStep = 0;
     return false;
+  }
+  if (byOrder) {
+    cur.draws.forEach((d, k) => { d.from = prev.draws[k] ? prev.draws[k].world : null; });
+    return true;
   }
   const bySource = new Map();
   for (const d of prev.draws) {
