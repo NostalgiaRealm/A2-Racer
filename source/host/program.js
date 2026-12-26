@@ -60,6 +60,27 @@ export class Program {
       order.forEach((r, k) => { u32[(PLACES >> 2) + r] = k + 1; });
       return PLACES;
     });
+    // resolve_collision(object, other) shortens the move of a car until it touches nothing. Cars that
+    // overlap already could not move at all any more; a move that takes them apart is allowed now.
+    m.bindRaw('hook!part_cars', 0, (esp, ecx, other, object) => {
+      const { view } = m;
+      const f = (a) => view.getFloat32(a, true);
+      const car = (o) => m.u32[0x473008 >> 2] + view.getInt32(m.u32[0x476774 >> 2] + o * 75 + 0x37, true) * 256;
+      const a = car(object);
+      const b = car(other);
+      const speed = f(a + 0x10);
+      const move = [f(a + 0xF4), f(a + 0xF8)];
+      m.call(0x409CFC, [], object, other);
+      if (Math.hypot(f(a + 0xF4), f(a + 0xF8)) > 0.001 || Math.hypot(...move) < 0.001) return 0;
+      const x = f(a + 4) - f(b + 4);
+      const z = f(a + 12) - f(b + 12);
+      if (Math.hypot(x + move[0], z + move[1]) > Math.hypot(x, z)) {
+        view.setFloat32(a + 0xF4, move[0], true);
+        view.setFloat32(a + 0xF8, move[1], true);
+        view.setFloat32(a + 0x10, speed, true);
+      }
+      return 0;
+    });
     // The position across the road of a car beside every lane is in the caller's frame.
     m.bindRaw('hook!edge_lane', 0, (esp) => (m.f32[(esp + 0x14) >> 2] >= 0 ? 10 : 0));
   }

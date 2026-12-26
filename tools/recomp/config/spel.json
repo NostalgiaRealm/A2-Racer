@@ -67,9 +67,20 @@
    "kind": "hook",
    "pop": 0,
    "reason": "Unused 3-byte function of the original; see the patch at 0x411D3C."
+  },
+  "part_cars": {
+   "addr": "0x0040C2E1",
+   "kind": "hook",
+   "pop": 0,
+   "reason": "Unused 3-byte function of the original; see the patches of the calls of resolve_collision 0x409CFC."
   }
  },
- "extra_roots": [],
+ "extra_roots": [
+  {
+   "addr": "0x00409CFC",
+   "reason": "resolve_collision, now only called by the host function part_cars."
+  }
+ ],
  "patches": [
   {
    "addr": "0x0040EFA0",
@@ -118,6 +129,24 @@
    "original": "b8385a4700",
    "replacement": "e80a88ffff",
    "reason": "The place of a racer who has finished kept changing when others passed the stopped cars. place_racers (JavaScript) keeps finished places and shares none."
+  },
+  {
+   "addr": "0x0040A879",
+   "original": "e87ef4ffff",
+   "replacement": "e8631a0000",
+   "reason": "Two cars that overlapped were locked together until the end of the race. part_cars (JavaScript) lets them make a move that takes them apart."
+  },
+  {
+   "addr": "0x0040AB8F",
+   "original": "e868f1ffff",
+   "replacement": "e84d170000",
+   "reason": "Two cars that overlapped were locked together until the end of the race. part_cars (JavaScript) lets them make a move that takes them apart."
+  },
+  {
+   "addr": "0x0040AC01",
+   "original": "e8f6f0ffff",
+   "replacement": "e8db160000",
+   "reason": "Two cars that overlapped were locked together until the end of the race. part_cars (JavaScript) lets them make a move that takes them apart."
   }
  ]
 }

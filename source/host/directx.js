@@ -32,10 +32,10 @@ export function installDirectX(m, host) {
   const base = [[0x04, 'AddRef', 0, addRef], [0x08, 'Release', 0, release]];
 
   // --- surfaces -------------------------------------------------------------------------------
-  const writePixelFormat = (p, f) => u32.set([32, f.flags, 0, f.bits, f.r, f.g, f.b, f.a], p >> 2);
+  const writePixelFormat = (p, f) => m.put(p, [32, f.flags, 0, f.bits, f.r, f.g, f.b, f.a]);
   const readPixelFormat = (p) => ({
-    flags: u32[(p + 4) >> 2], bits: u32[(p + 12) >> 2],
-    r: u32[(p + 16) >> 2], g: u32[(p + 20) >> 2], b: u32[(p + 24) >> 2], a: u32[(p + 28) >> 2],
+    flags: m.getU32(p + 4), bits: m.getU32(p + 12),
+    r: m.getU32(p + 16), g: m.getU32(p + 20), b: m.getU32(p + 24), a: m.getU32(p + 28),
   });
   host.writePixelFormat = writePixelFormat;
 
@@ -123,10 +123,10 @@ export function installDirectX(m, host) {
   };
 
   const createSurface = (dd, pDesc, pOut) => {
-    const flags = u32[(pDesc + 4) >> 2];
-    const caps = u32[(pDesc + 0x68) >> 2];
-    const width = flags & 4 ? u32[(pDesc + 0xC) >> 2] : host.screen.width;
-    const height = flags & 2 ? u32[(pDesc + 8) >> 2] : host.screen.height;
+    const flags = m.getU32(pDesc + 4);
+    const caps = m.getU32(pDesc + 0x68);
+    const width = flags & 4 ? m.getU32(pDesc + 0xC) : host.screen.width;
+    const height = flags & 2 ? m.getU32(pDesc + 8) : host.screen.height;
     const isZ = (caps & 0x20000) !== 0;
     let format = host.screen.bits === 8 ? PIXEL.PAL8 : PIXEL.RGB565;
     if (flags & 0x1000) format = readPixelFormat(pDesc + 0x48);
@@ -134,16 +134,16 @@ export function installDirectX(m, host) {
     const s = newSurface({ width, height, format, caps, isZ });
     if (caps & 0x200) {
       host.primary = s;
-      if (flags & 0x20 && u32[(pDesc + 0x14) >> 2] > 0) {
+      if (flags & 0x20 && m.getU32(pDesc + 0x14) > 0) {
         s.back = newSurface({ width, height, format, caps: 0x2004 });
         s.attached.push(s.back);
       }
     }
-    u32[pOut >> 2] = s.addr;
+    m.setU32(pOut, s.addr);
     return S_OK;
   };
 
-  const rectOf = (p, s) => (p ? [i32[p >> 2], i32[(p + 4) >> 2], i32[(p + 8) >> 2], i32[(p + 12) >> 2]] : [0, 0, s.width, s.height]);
+  const rectOf = (p, s) => (p ? [m.getI32(p), m.getI32(p + 4), m.getI32(p + 8), m.getI32(p + 12)] : [0, 0, s.width, s.height]);
   /** Copies with clipping; nearest stretch from pixel starts; key: source value left out. */
   const copy = (dst, [dl, dt, dr, db], src, [sl, st, sr, sb], key) => {
     const dw = dr - dl;
@@ -195,7 +195,7 @@ export function installDirectX(m, host) {
         self.texture = { surface: self };
         m.newObject('IDirect3DTexture', self.texture);
       } else self.texture.refs++;
-      u32[pOut >> 2] = self.texture.addr;
+      m.setU32(pOut, self.texture.addr);
       return S_OK;
     }],
     ...base,
@@ -206,7 +206,7 @@ export function installDirectX(m, host) {
     [0x14, 'Blt', 5, (dst, pDst, srcAddr, pSrc, flags, pFx) => {
       const dr = rectOf(pDst, dst);
       if (srcAddr && dst !== host.primary && m.objects.get(srcAddr) === host.renderTarget) host.viewBlt = [rectOf(pSrc, host.renderTarget), dr];
-      if (flags & 0x400) dst.fillRect(...dr, u32[(pFx + 0x50) >> 2]);
+      if (flags & 0x400) dst.fillRect(...dr, m.getU32(pFx + 0x50));
       else {
         const src = m.objects.get(srcAddr);
         copy(dst, dr, src, rectOf(pSrc, src), flags & 0x8000 ? src.colorKey : -1);
@@ -230,14 +230,14 @@ export function installDirectX(m, host) {
       return S_OK;
     }],
     [0x30, 'GetAttachedSurface', 2, (self, pCaps, pOut) => {
-      const a = self.attached.find((s) => (u32[pCaps >> 2] & 4 ? s === self.back : true));
+      const a = self.attached.find((s) => (m.getU32(pCaps) & 4 ? s === self.back : true));
       if (!a) return 0x887600FF | 0;
       a.refs++;
-      u32[pOut >> 2] = a.addr;
+      m.setU32(pOut, a.addr);
       return S_OK;
     }],
     [0x44, 'GetDC', 1, (self, pDC) => {
-      u32[pDC >> 2] = host.dcOf(self);
+      m.setU32(pDC, host.dcOf(self));
       return S_OK;
     }],
     [0x54, 'GetPixelFormat', 1, (self, p) => {
@@ -251,13 +251,13 @@ export function installDirectX(m, host) {
     [0x60, 'IsLost', 0, noop],
     [0x64, 'Lock', 4, (self, rect, p) => {
       describe(self, p);
-      if (rect) u32[(p + 0x24) >> 2] += i32[(rect + 4) >> 2] * self.pitch + i32[rect >> 2] * (self.format.bits >> 3);
+      if (rect) m.setU32(p + 0x24, m.getU32(p + 0x24) + m.getI32(rect + 4) * self.pitch + m.getI32(rect) * (self.format.bits >> 3));
       return S_OK;
     }],
     [0x68, 'ReleaseDC', 1, noop],
     [0x6C, 'Restore', 0, noop],
     [0x74, 'SetColorKey', 2, (self, flags, p) => {
-      self.colorKey = p ? u32[p >> 2] & (self.format.bits === 8 ? 0xFF : 0xFFFF) : -1;
+      self.colorKey = p ? m.getU32(p) & (self.format.bits === 8 ? 0xFF : 0xFFFF) : -1;
       return S_OK;
     }],
     [0x7C, 'SetPalette', 1, (self, a) => {
@@ -275,13 +275,13 @@ export function installDirectX(m, host) {
   ]));
   const describe = (self, p) => {
     self.memory();
-    u32[(p + 4) >> 2] = 0x100F;
-    u32[(p + 8) >> 2] = self.height;
-    u32[(p + 12) >> 2] = self.width;
-    u32[(p + 16) >> 2] = self.pitch;
-    u32[(p + 0x24) >> 2] = self.ptr;
+    m.setU32(p + 4, 0x100F);
+    m.setU32(p + 8, self.height);
+    m.setU32(p + 12, self.width);
+    m.setU32(p + 16, self.pitch);
+    m.setU32(p + 0x24, self.ptr);
     writePixelFormat(p + 0x48, self.format);
-    u32[(p + 0x68) >> 2] = self.caps;
+    m.setU32(p + 0x68, self.caps);
   };
 
   m.defineInterface('IDirectDrawPalette', slots(7, [
@@ -308,7 +308,7 @@ export function installDirectX(m, host) {
         return NOINTERFACE;
       }
       host.d3d.refs++;
-      u32[pOut >> 2] = host.d3d.addr;
+      m.setU32(pOut, host.d3d.addr);
       return S_OK;
     }],
     ...base,
@@ -316,7 +316,7 @@ export function installDirectX(m, host) {
       const pal = { ptr: heap.alloc(1024, true) };
       u8.copyWithin(pal.ptr, entries, entries + 1024);
       m.newObject('IDirectDrawPalette', pal);
-      u32[pOut >> 2] = pal.addr;
+      m.setU32(pOut, pal.addr);
       return S_OK;
     }],
     [0x18, 'CreateSurface', 3, createSurface],
@@ -324,7 +324,7 @@ export function installDirectX(m, host) {
       const p = heap.alloc(0x6C, true);
       for (const [w, h, bits] of MODES) {
         u8.fill(0, p, p + 0x6C);
-        u32.set([0x6C, 0x1007 | 0x40000, h, w, w * (bits >> 3)], p >> 2);
+        m.put(p, [0x6C, 0x1007 | 0x40000, h, w, w * (bits >> 3)]);
         writePixelFormat(p + 0x48, bits === 8 ? PIXEL.PAL8 : PIXEL.RGB565);
         if (!m.call(cb, [p, ctx])) break;
       }
@@ -332,7 +332,7 @@ export function installDirectX(m, host) {
       return S_OK;
     }],
     [0x2C, 'GetCaps', 2, (self, a, b) => {
-      for (const p of [a, b]) if (p) u8.fill(0, p + 4, p + u32[p >> 2]);
+      for (const p of [a, b]) if (p) u8.fill(0, p + 4, p + m.getU32(p));
       return S_OK;
     }],
     [0x4C, 'RestoreDisplayMode', 0, noop],
@@ -355,7 +355,7 @@ export function installDirectX(m, host) {
   });
   m.api('DDRAW.DLL!DirectDrawCreate', 3, (guid, pOut) => {
     host.dd.refs++;
-    u32[pOut >> 2] = host.dd.addr;
+    m.setU32(pOut, host.dd.addr);
     return S_OK;
   });
 
@@ -381,7 +381,7 @@ export function installDirectX(m, host) {
     [0x0C, 'CreateDevice', 3, (self, guid, pOut) => {
       const d = {};
       m.newObject('IDirectInputDeviceA', d);
-      u32[pOut >> 2] = d.addr;
+      m.setU32(pOut, d.addr);
       return S_OK;
     }],
   ]));
@@ -389,7 +389,7 @@ export function installDirectX(m, host) {
   m.newObject('IDirectInputA', dinput);
   m.api('DINPUT.DLL!DirectInputCreateA', 4, (hinst, ver, pOut) => {
     dinput.refs++;
-    u32[pOut >> 2] = dinput.addr;
+    m.setU32(pOut, dinput.addr);
     return S_OK;
   });
 
@@ -401,19 +401,19 @@ export function installDirectX(m, host) {
     return cvt.getFloat32(0);
   };
   const setVec = (p, v) => {
-    for (let k = 0; k < 3; k++) f32[(p + k * 4) >> 2] = v[k];
+    for (let k = 0; k < 3; k++) m.setF32(p + k * 4, v[k]);
   };
   const change = (b, what) => {
     if (audio() && !b.primary) audio().changed(b, what);
   };
   const get32 = (key) => (self, p) => {
-    u32[p >> 2] = self[key];
+    m.setU32(p, self[key]);
     return S_OK;
   };
   m.defineInterface('IDirectSoundBuffer', slots(21, [
     [0x00, 'QueryInterface', 2, (self, riid, pOut) => {
       if (self.primary) {
-        u32[pOut >> 2] = listener.addr;
+        m.setU32(pOut, listener.addr);
         listener.refs++;
         return S_OK;
       }
@@ -426,7 +426,7 @@ export function installDirectX(m, host) {
         self.mode = 0;
         m.newObject('IDirectSound3DBuffer', self.pos3d);
       } else self.pos3d.refs++;
-      u32[pOut >> 2] = self.pos3d.addr;
+      m.setU32(pOut, self.pos3d.addr);
       return S_OK;
     }],
     [0x04, 'AddRef', 0, addRef],
@@ -445,15 +445,15 @@ export function installDirectX(m, host) {
     [0x24, 'GetStatus', 1, (self, p) => {
       host.poll();   // loops wait for a sound to end with nothing but this call
       const playing = audio() && !self.primary ? audio().playing(self) : false;
-      u32[p >> 2] = playing ? (self.looping ? 5 : 1) : 0;
+      m.setU32(p, playing ? (self.looping ? 5 : 1) : 0);
       return S_OK;
     }],
     [0x2C, 'Lock', 7, (self, off, size, p1, n1, p2, n2) => {
       if (!self.ptr) self.ptr = heap.alloc(self.size);
-      u32[p1 >> 2] = self.ptr + off;
-      u32[n1 >> 2] = size;
-      if (p2) u32[p2 >> 2] = 0;
-      if (n2) u32[n2 >> 2] = 0;
+      m.setU32(p1, self.ptr + off);
+      m.setU32(n1, size);
+      if (p2) m.setU32(p2, 0);
+      if (n2) m.setU32(n2, 0);
       return S_OK;
     }],
     [0x30, 'Play', 3, (self, r, pr, flags) => {
@@ -492,7 +492,7 @@ export function installDirectX(m, host) {
     [0x50, 'Restore', 0, noop],
   ]));
   const f32Out = (key, own) => (self, p) => {
-    f32[p >> 2] = (own ? self : self.buffer)[key];
+    m.setF32(p, (own ? self : self.buffer)[key]);
     return S_OK;
   };
   const setOne = (key) => (self, v) => {
@@ -574,18 +574,18 @@ export function installDirectX(m, host) {
   m.defineInterface('IDirectSound', slots(11, [
     ...base,
     [0x0C, 'CreateSoundBuffer', 3, (self, pDesc, pOut) => {
-      const flags = u32[(pDesc + 4) >> 2];
+      const flags = m.getU32(pDesc + 4);
       const b = { primary: (flags & 1) !== 0, flags, ptr: 0, volume: 0, pan: 0, frequency: 22050, looping: false };
       if (!b.primary) {
-        b.size = u32[(pDesc + 8) >> 2];
-        const fmt = u32[(pDesc + 16) >> 2];
+        b.size = m.getU32(pDesc + 8);
+        const fmt = m.getU32(pDesc + 16);
         b.channels = m.view.getUint16(fmt + 2, true);
         b.baseFrequency = m.view.getUint32(fmt + 4, true);
         b.frequency = b.baseFrequency;
         b.bits = m.view.getUint16(fmt + 14, true);
       }
       m.newObject('IDirectSoundBuffer', b);
-      u32[pOut >> 2] = b.addr;
+      m.setU32(pOut, b.addr);
       return S_OK;
     }],
     [0x10, 'GetCaps', 1, noop],
@@ -596,7 +596,7 @@ export function installDirectX(m, host) {
         frequency: s.frequency, volume: s.volume, pan: s.pan, looping: false, source: s.source || s,
       };
       m.newObject('IDirectSoundBuffer', b);
-      u32[pOut >> 2] = b.addr;
+      m.setU32(pOut, b.addr);
       return S_OK;
     }],
     [0x18, 'SetCooperativeLevel', 2, noop],
@@ -606,7 +606,7 @@ export function installDirectX(m, host) {
   m.api('DSOUND.DLL!DirectSoundEnumerateA', 2, () => S_OK);
   m.api('DSOUND.DLL!DirectSoundCreate', 3, (guid, pOut) => {
     dsound.refs++;
-    u32[pOut >> 2] = dsound.addr;
+    m.setU32(pOut, dsound.addr);
     return S_OK;
   });
 

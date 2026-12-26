@@ -27,7 +27,7 @@ export function installWindows(m, host) {
   const DEF_BUTTON = m.makeThunk('BUTTON window procedure', 16, (esp) => buttonProc(...args4(esp)));
   const DEF_EDIT = m.makeThunk('EDIT window procedure', 16, (esp) => editProc(...args4(esp)));
   const DEF_STATIC = m.makeThunk('STATIC window procedure', 16, () => 0);
-  const args4 = (esp) => [windows.get(u32[(esp + 4) >> 2]), u32[(esp + 8) >> 2], u32[(esp + 12) >> 2], u32[(esp + 16) >> 2]];
+  const args4 = (esp) => [windows.get(m.getU32(esp + 4)), m.getU32(esp + 8), m.getU32(esp + 12), m.getU32(esp + 16)];
   const drawItem = m.lowAlloc(48);
   const send = (hwnd, msg, w = 0, l = 0) => {
     const win = windows.get(hwnd);
@@ -38,7 +38,7 @@ export function installWindows(m, host) {
 
   // --- window classes and windows -------------------------------------------------------
   m.api(U + 'RegisterClassA', 1, (p) => {
-    classes.set(m.cstr(u32[(p + 36) >> 2]).toUpperCase(), u32[(p + 4) >> 2]);
+    classes.set(m.cstr(m.getU32(p + 36)).toUpperCase(), m.getU32(p + 4));
     return 0xC000;
   });
   m.api(U + 'CreateWindowExA', 12, (ex, pClass, pTitle, style, x, y, w, h, parent, id) => {
@@ -108,22 +108,22 @@ export function installWindows(m, host) {
   m.api(U + 'ShowCursor', 1, (show) => (cursorCount += show ? 1 : -1));
   m.api(U + 'GetSystemMetrics', 1, (n) => (n === 0 ? host.screen.width : n === 1 ? host.screen.height : 0));
   m.api(U + 'SetRect', 5, (p, l, t, r, b) => {
-    i32.set([l, t, r, b], p >> 2);
+    m.put(p, [l, t, r, b]);
     return 1;
   });
   m.api(U + 'GetClientRect', 2, (h, p) => {
-    i32.set([0, 0, host.screen.width, host.screen.height], p >> 2);
+    m.put(p, [0, 0, host.screen.width, host.screen.height]);
     return 1;
   });
   m.api(U + 'GetWindowRect', 2, (h, p) => {
-    i32.set([0, 0, host.screen.width, host.screen.height], p >> 2);
+    m.put(p, [0, 0, host.screen.width, host.screen.height]);
     return 1;
   });
   m.api(U + 'ClientToScreen', 2, () => 1);
   m.api(U + 'GetCursorPos', 1, (p) => {
     host.poll();
-    i32[p >> 2] = input.mouseX;
-    i32[(p + 4) >> 2] = input.mouseY;
+    m.setI32(p, input.mouseX);
+    m.setI32(p + 4, input.mouseY);
     return 1;
   });
   m.api(U + 'SetCursorPos', 2, (x, y) => {
@@ -142,7 +142,7 @@ export function installWindows(m, host) {
 
   // --- messages ----------------------------------------------------------------------------
   const fill = (p, e) => {
-    u32.set([e.hwnd, e.msg, e.w, e.l, msNow(), 0, 0], p >> 2);
+    m.put(p, [e.hwnd, e.msg, e.w, e.l, msNow(), 0, 0]);
     return 1;
   };
   m.api(U + 'PeekMessageA', 5, (p, hwnd, lo, hi, flags) => {
@@ -178,7 +178,7 @@ export function installWindows(m, host) {
     post(target.hwnd, e.button === 2 ? (e.down ? 0x204 : 0x205) : e.down ? WM.LBUTTONDOWN : WM.LBUTTONUP, e.down ? 1 : 0, l);
   };
   m.api(U + 'TranslateMessage', 1, () => 0);
-  m.api(U + 'DispatchMessageA', 1, (p) => send(u32[p >> 2], u32[(p + 4) >> 2], u32[(p + 8) >> 2], u32[(p + 12) >> 2]));
+  m.api(U + 'DispatchMessageA', 1, (p) => send(m.getU32(p), m.getU32(p + 4), m.getU32(p + 8), m.getU32(p + 12)));
   m.api(U + 'PostMessageA', 4, (hwnd, msg, w, l) => {
     post(hwnd, msg, w, l);
     return 1;
@@ -212,7 +212,7 @@ export function installWindows(m, host) {
 
   // --- the two standard controls -----------------------------------------------------------
   const drawButton = (win, state) => {
-    u32.set([4, win.id, 0, 3, state, win.hwnd, dcOf(host.primary), 0, 0, win.w, win.h, 0], drawItem >> 2);
+    m.put(drawItem, [4, win.id, 0, 3, state, win.hwnd, dcOf(host.primary), 0, 0, win.w, win.h, 0]);
     send(win.parent, WM.DRAWITEM, win.id, drawItem);
   };
   const buttonState = (win) => (win.enabled ? (focus === win.hwnd ? ODS.FOCUS : 0) : ODS.DISABLED);
@@ -381,8 +381,8 @@ export function installWindows(m, host) {
   });
   m.api(G + 'GetTextExtentPoint32A', 4, (dc, p, n, out) => {
     const r = host.text.measure(dcs.get(dc).font, latin(p, n));
-    i32[out >> 2] = r.width;
-    i32[(out + 4) >> 2] = r.height;
+    m.setI32(out, r.width);
+    m.setI32(out + 4, r.height);
     return 1;
   });
   m.api(G + 'GetPixel', 3, (dc, x, y) => dcs.get(dc).surface.getColor(x | 0, y | 0));

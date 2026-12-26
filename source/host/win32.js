@@ -42,8 +42,8 @@ export class Heap {
       this.bump = p + n;
       if (this.bump >= this.pageBump) throw new Error('out of game memory');
     }
-    this.m.u32[(p - 16) >> 2] = n;
-    this.m.u32[(p - 12) >> 2] = size;
+    this.m.setU32(p - 16, n);
+    this.m.setU32(p - 12, size);
     this.bytesInUse += n;
     this.allocs++;
     if (this.bytesInUse > this.peakInUse) this.peakInUse = this.bytesInUse;
@@ -51,12 +51,12 @@ export class Heap {
   }
 
   sizeOf(p) {
-    return this.m.u32[(p - 12) >> 2];
+    return this.m.getU32(p - 12);
   }
 
   release(p) {
     if (!p) return;
-    const n = this.m.u32[(p - 16) >> 2];
+    const n = this.m.getU32(p - 16);
     let list = this.free.get(n);
     if (!list) {
       list = [];
@@ -67,11 +67,11 @@ export class Heap {
   }
 
   realloc(p, size, zero = false) {
-    const old = this.m.u32[(p - 16) >> 2];
-    const oldSize = this.m.u32[(p - 12) >> 2];
+    const old = this.m.getU32(p - 16);
+    const oldSize = this.m.getU32(p - 12);
     const n = Math.max(16, (size + 15) & ~15);
     if (n <= old) {
-      this.m.u32[(p - 12) >> 2] = size;
+      this.m.setU32(p - 12, size);
       if (zero && size > oldSize) this.m.u8.fill(0, p + oldSize, p + size);
       return p;
     }
@@ -129,17 +129,17 @@ export function installWin32(m, host) {
   // --- process and CRT start-up ---------------------------------------------
   m.api(K + 'GetVersion', 0, () => 0xC0000A04 | 0);    // Windows 98
   m.api(K + 'GetVersionExA', 1, (p) => {
-    u32[(p + 4) >> 2] = 4;
-    u32[(p + 8) >> 2] = 10;
-    u32[(p + 12) >> 2] = 0x040A08AE;
-    u32[(p + 16) >> 2] = 1;   // VER_PLATFORM_WIN32_WINDOWS
+    m.setU32(p + 4, 4);
+    m.setU32(p + 8, 10);
+    m.setU32(p + 12, 0x040A08AE);
+    m.setU32(p + 16, 1);   // VER_PLATFORM_WIN32_WINDOWS
     u8[p + 20] = 0;
     return 1;
   });
   m.api(K + 'GetCommandLineA', 0, () => cmdLine);
   m.api(K + 'GetStartupInfoA', 1, (p) => {
     u8.fill(0, p, p + 68);
-    u32[p >> 2] = 68;
+    m.setU32(p, 68);
     return 0;
   });
   m.api(K + 'GetModuleHandleA', 1, (p) => (p ? 0 : 0x00400000));
@@ -174,34 +174,34 @@ export function installWin32(m, host) {
   m.api(K + 'SetEnvironmentVariableA', 2, () => 1);
   m.api(K + 'GetComputerNameA', 2, (p, sz) => {
     const n = m.writeCStr(p, 'A2RACER');
-    u32[sz >> 2] = n;
+    m.setU32(sz, n);
     return 1;
   });
   m.api('ADVAPI32.DLL!GetUserNameA', 2, (p, sz) => {
     const n = m.writeCStr(p, 'Speler');
-    u32[sz >> 2] = n + 1;
+    m.setU32(sz, n + 1);
     return 1;
   });
   m.api(K + 'GetSystemInfo', 1, (p) => {
     u8.fill(0, p, p + 36);
-    u32[(p + 4) >> 2] = 4096;
-    u32[(p + 8) >> 2] = 0x00010000;
-    u32[(p + 12) >> 2] = 0x7FFEFFFF;
-    u32[(p + 16) >> 2] = 1;
-    u32[(p + 20) >> 2] = 1;
-    u32[(p + 24) >> 2] = 586;
-    u32[(p + 28) >> 2] = 65536;
+    m.setU32(p + 4, 4096);
+    m.setU32(p + 8, 0x00010000);
+    m.setU32(p + 12, 0x7FFEFFFF);
+    m.setU32(p + 16, 1);
+    m.setU32(p + 20, 1);
+    m.setU32(p + 24, 586);
+    m.setU32(p + 28, 65536);
     return 0;
   });
   m.api(K + 'GlobalMemoryStatus', 1, (p) => {
-    u32[p >> 2] = 32;
-    u32[(p + 4) >> 2] = 50;
-    u32[(p + 8) >> 2] = 256 << 20;
-    u32[(p + 12) >> 2] = 128 << 20;
-    u32[(p + 16) >> 2] = 512 << 20;
-    u32[(p + 20) >> 2] = 256 << 20;
-    u32[(p + 24) >> 2] = 2047 << 20;
-    u32[(p + 28) >> 2] = 1024 << 20;
+    m.setU32(p, 32);
+    m.setU32(p + 4, 50);
+    m.setU32(p + 8, 256 << 20);
+    m.setU32(p + 12, 128 << 20);
+    m.setU32(p + 16, 512 << 20);
+    m.setU32(p + 20, 256 << 20);
+    m.setU32(p + 24, 2047 << 20);
+    m.setU32(p + 28, 1024 << 20);
     return 0;
   });
 
@@ -229,14 +229,14 @@ export function installWin32(m, host) {
 
   // --- time ---------------------------------------------------------------------
   m.api(K + 'QueryPerformanceFrequency', 1, (p) => {
-    u32[p >> 2] = clock.freq;
-    u32[(p + 4) >> 2] = 0;
+    m.setU32(p, clock.freq);
+    m.setU32(p + 4, 0);
     return 1;
   });
   m.api(K + 'QueryPerformanceCounter', 1, (p) => {
     const ticks = Math.floor(clock.query() * clock.freq);
-    u32[p >> 2] = ticks % 4294967296;
-    u32[(p + 4) >> 2] = Math.floor(ticks / 4294967296);
+    m.setU32(p, ticks % 4294967296);
+    m.setU32(p + 4, Math.floor(ticks / 4294967296));
     return 1;
   });
   const msNow = () => {
@@ -246,14 +246,14 @@ export function installWin32(m, host) {
   m.api(K + 'GetTickCount', 0, msNow);
   m.api(W + 'timeGetTime', 0, msNow);
   const writeSystemTime = (p, d) => {
-    u16[p >> 1] = d.getUTCFullYear();
-    u16[(p + 2) >> 1] = d.getUTCMonth() + 1;
-    u16[(p + 4) >> 1] = d.getUTCDay();
-    u16[(p + 6) >> 1] = d.getUTCDate();
-    u16[(p + 8) >> 1] = d.getUTCHours();
-    u16[(p + 10) >> 1] = d.getUTCMinutes();
-    u16[(p + 12) >> 1] = d.getUTCSeconds();
-    u16[(p + 14) >> 1] = d.getUTCMilliseconds();
+    m.setU16(p, d.getUTCFullYear());
+    m.setU16(p + 2, d.getUTCMonth() + 1);
+    m.setU16(p + 4, d.getUTCDay());
+    m.setU16(p + 6, d.getUTCDate());
+    m.setU16(p + 8, d.getUTCHours());
+    m.setU16(p + 10, d.getUTCMinutes());
+    m.setU16(p + 12, d.getUTCSeconds());
+    m.setU16(p + 14, d.getUTCMilliseconds());
   };
   // host.fixedDate makes runs repeatable: the C runtime's time() seeds rand from this.
   const started = host.fixedDate ? new Date(host.fixedDate).getTime() : Date.now();
@@ -270,20 +270,20 @@ export function installWin32(m, host) {
   });
   const writeFileTime = (p, ms) => {
     const t = BigInt(Math.floor(ms)) * 10000n + 116444736000000000n;
-    u32[p >> 2] = Number(t & 0xFFFFFFFFn);
-    u32[(p + 4) >> 2] = Number(t >> 32n);
+    m.setU32(p, Number(t & 0xFFFFFFFFn));
+    m.setU32(p + 4, Number(t >> 32n));
   };
   m.api(K + 'GetSystemTimeAsFileTime', 1, (p) => {
     writeFileTime(p, nowDate().getTime());
     return 0;
   });
   m.api(K + 'FileTimeToLocalFileTime', 2, (a, b) => {
-    u32[b >> 2] = u32[a >> 2];
-    u32[(b + 4) >> 2] = u32[(a + 4) >> 2];
+    m.setU32(b, m.getU32(a));
+    m.setU32(b + 4, m.getU32(a + 4));
     return 1;
   });
   m.api(K + 'FileTimeToSystemTime', 2, (a, b) => {
-    const t = (BigInt(u32[(a + 4) >> 2]) << 32n) | BigInt(u32[a >> 2]);
+    const t = (BigInt(m.getU32(a + 4)) << 32n) | BigInt(m.getU32(a));
     writeSystemTime(b, new Date(Number((t - 116444736000000000n) / 10000n)));
     return 1;
   });
@@ -297,7 +297,7 @@ export function installWin32(m, host) {
   m.api(K + 'GetOEMCP', 0, () => 437);
   m.api(K + 'GetCPInfo', 2, (cp, p) => {
     u8.fill(0, p, p + 18);
-    u32[p >> 2] = 1;
+    m.setU32(p, 1);
     u8[p + 4] = 0x3F;
     return 1;
   });
@@ -310,7 +310,7 @@ export function installWin32(m, host) {
     return 1;
   });
   m.api(K + 'GetLocaleInfoW', 4, (lc, t, p, n) => {
-    if (n) u16[p >> 1] = 0;
+    if (n) m.setU16(p, 0);
     return 1;
   });
   m.api(K + 'MultiByteToWideChar', 6, (cp, fl, src, cb, dst, cw) => {
@@ -452,18 +452,18 @@ export function installWin32(m, host) {
   m.api(K + 'ReadFile', 5, (h, buf, n, pRead) => {
     const f = handles.get(h);
     if (!f) {
-      if (pRead) u32[pRead >> 2] = 0;
+      if (pRead) m.setU32(pRead, 0);
       return h >= 0x10 && h < 0x18 ? 1 : 0;
     }
     const k = Math.max(0, Math.min(n, f.size - f.pos));
     if (k) readAt(f, f.pos, k, buf);
     f.pos += k;
-    if (pRead) u32[pRead >> 2] = k;
+    if (pRead) m.setU32(pRead, k);
     return 1;
   });
   m.api(K + 'WriteFile', 5, (h, buf, n, pDone) => {
     const f = handles.get(h);
-    if (pDone) u32[pDone >> 2] = n;
+    if (pDone) m.setU32(pDone, n);
     if (!f) {
       if (host.onStdout && h >= 0x10 && h < 0x18) {
         let s = '';
@@ -487,10 +487,10 @@ export function installWin32(m, host) {
   m.api(K + 'SetFilePointer', 4, (h, lo, pHi, method) => {
     const f = handles.get(h);
     if (!f) return INVALID_HANDLE;
-    const d = i32[(m.esp + 8) >> 2];
+    const d = m.getI32(m.esp + 8);
     const base = method === 0 ? 0 : method === 1 ? f.pos : f.size;
     f.pos = base + d;
-    if (pHi) u32[pHi >> 2] = 0;
+    if (pHi) m.setU32(pHi, 0);
     return f.pos;
   });
   m.api(K + 'SetEndOfFile', 1, (h) => {
@@ -524,7 +524,7 @@ export function installWin32(m, host) {
     const name = m.cstr(pName);
     const full = /^[a-zA-Z]:/.test(name) ? name : GAME_DIR + '\\' + name.replace(/^\.\\/, '');
     const len = m.writeCStr(p, full, n);
-    if (pFile) u32[pFile >> 2] = p + full.lastIndexOf('\\') + 1;
+    if (pFile) m.setU32(pFile, p + full.lastIndexOf('\\') + 1);
     return len;
   });
   // The programs look for a2intro.smk on the first CD-ROM drive. C: is the game folder, D: the disc:
@@ -536,8 +536,8 @@ export function installWin32(m, host) {
   const finds = new Map();
   const writeFind = (p, name, size) => {
     u8.fill(0, p, p + 320);
-    u32[p >> 2] = 0x80;
-    u32[(p + 32) >> 2] = size;
+    m.setU32(p, 0x80);
+    m.setU32(p + 32, size);
     m.writeCStr(p + 44, name, 260);
   };
   m.api(K + 'FindFirstFileA', 2, (pName, p) => {
@@ -594,7 +594,7 @@ export function installWin32(m, host) {
 
   const format = (fmt, ap) => fmt.replace(/%(-?0?\d*)(l?)([sdxXuc%])/g, (all, w, l, t) => {
     if (t === '%') return '%';
-    const v = u32[ap >> 2];
+    const v = m.getU32(ap);
     ap += 4;
     let r;
     if (t === 's') r = m.cstr(v);
@@ -607,7 +607,7 @@ export function installWin32(m, host) {
     if (wn) r = w[0] === '-' ? r.padEnd(-wn) : r.padStart(wn, w[0] === '0' ? '0' : ' ');
     return r;
   });
-  m.bindRaw(U + 'wsprintfA', 0, (esp) => m.writeCStr(u32[(esp + 4) >> 2], format(m.cstr(u32[(esp + 8) >> 2]), esp + 12)));
+  m.bindRaw(U + 'wsprintfA', 0, (esp) => m.writeCStr(m.getU32(esp + 4), format(m.cstr(m.getU32(esp + 8)), esp + 12)));
   m.api(U + 'wvsprintfA', 3, (dst, f, ap) => m.writeCStr(dst, format(m.cstr(f), ap)));
   m.api(K + 'lstrlenA', 1, (p) => (p ? m.cstr(p).length : 0));
   m.api(K + 'lstrcpyA', 2, (d, p) => {
@@ -654,7 +654,7 @@ export function installWin32(m, host) {
   m.api(K + 'GetConsoleMode', 2, () => 0);
   m.api(K + 'SetConsoleMode', 2, () => 0);
   m.api(K + 'WriteConsoleA', 5, (h, p, n, done) => {
-    u32[done >> 2] = n;
+    m.setU32(done, n);
     return 1;
   });
   m.api(K + 'DeleteFileA', 1, (p) => {
@@ -679,9 +679,9 @@ export function installWin32(m, host) {
   m.api(W + 'joyGetDevCapsA', 3, (id, p) => {
     if (!present(id)) return JOYERR_UNPLUGGED;
     m.u8.fill(0, p, p + 0x194);
-    m.u16[p >> 1] = 0x045e;
+    m.setU16(p, 0x045e);
     m.writeCStr(p + 4, 'Virtual wheel', 32);
-    for (const [off, v] of [[36, 0], [40, AXIS_MAX], [44, 0], [48, AXIS_MAX], [52, 0], [56, AXIS_MAX], [60, 4], [64, 10], [68, 1000], [88, 2], [92, 4], [96, 2]]) m.u32[(p + off) >> 2] = v;
+    for (const [off, v] of [[36, 0], [40, AXIS_MAX], [44, 0], [48, AXIS_MAX], [52, 0], [56, AXIS_MAX], [60, 4], [64, 10], [68, 1000], [88, 2], [92, 4], [96, 2]]) m.setU32(p + off, v);
     return 0;
   });
   m.api(W + 'joyGetNumDevs', 0, () => (host.joystickPresent ? 1 : 0));
@@ -689,9 +689,9 @@ export function installWin32(m, host) {
     if (!present(id)) return JOYERR_UNPLUGGED;
     const i = host.input;
     const axis = (v) => Math.max(0, Math.min(AXIS_MAX, Math.round(((v || 0) + 1) * (AXIS_MAX / 2))));
-    m.u32[(p + 8) >> 2] = axis(i && i.joyX);
-    m.u32[(p + 12) >> 2] = axis(i && i.joyY);
-    m.u32[(p + 32) >> 2] = (i && i.joyButtons) || 0;
+    m.setU32(p + 8, axis(i && i.joyX));
+    m.setU32(p + 12, axis(i && i.joyY));
+    m.setU32(p + 32, (i && i.joyButtons) || 0);
     return 0;
   });
 

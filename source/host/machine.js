@@ -116,6 +116,33 @@ export class Machine {
     return this;
   }
 
+  // --- memory at any address -----------------------------------------------------
+  // The program keeps structures of odd sizes, 75 bytes for an object of the race, so a pointer that
+  // it hands over need not be a multiple of four. Host functions use these for all of them.
+  getU32(p) { return this.view.getUint32(p, true); }
+  getI32(p) { return this.view.getInt32(p, true); }
+  getF32(p) { return this.view.getFloat32(p, true); }
+  getU16(p) { return this.view.getUint16(p, true); }
+  setU32(p, v) { this.view.setUint32(p, v, true); }
+  setI32(p, v) { this.view.setInt32(p, v, true); }
+  setF32(p, v) { this.view.setFloat32(p, v, true); }
+  setU16(p, v) { this.view.setUint16(p, v, true); }
+
+  /** Writes a row of 32-bit numbers, as floats when asked. */
+  put(p, values, float = false) {
+    for (let k = 0; k < values.length; k++) {
+      if (float) this.view.setFloat32(p + k * 4, values[k], true);
+      else this.view.setInt32(p + k * 4, values[k], true);
+    }
+  }
+
+  /** Reads n floats. */
+  floats(p, n) {
+    const out = new Float32Array(n);
+    for (let k = 0; k < n; k++) out[k] = this.view.getFloat32(p + k * 4, true);
+    return out;
+  }
+
   // --- host functions ---------------------------------------------------------
   /** Binds an imported function by "DLL!Name". fn(esp) gets the raw stack pointer. */
   bindRaw(name, popBytes, fn) {
