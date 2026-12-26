@@ -95,6 +95,21 @@ Fixed in version 1.0.1. All checked by `check-cards.mjs`, which reads place and 
 | Android Chrome 158, Android 16 emulator, real touches: upright, sideways, reverse, pause, settings, relaunch | release build | pass, 60 FPS, also with the processor 4 times slower |
 | Developer tools | Chromium | pass, saves unchanged |
 
+## Results on version 1.0.1
+
+Only what its changes touch; what each fix was checked with is under the bugs and problems above.
+
+| What | Where | Result |
+|---|---|---|
+| Cards, dashboard, settings | Chromium, Firefox, WebKit, release build | pass |
+| Request limit; update from one build to the next | Chromium, local servers | pass |
+| Downloads cut off, once and three times | Chromium, Firefox, WebKit | pass |
+| Live website: players made on 1.0.0, a tab left open during the switch, back on 1.0.1 | Chromium, Firefox, WebKit | pass: player and settings kept, races start, no errors or refused requests |
+| Live website: types, gzip, ranges, 404 and 416 | https://games.nostalgiarealm.com/a2racer/ | pass |
+| Linux package; Windows installer under Wine 11.23 in one fresh prefix | hidden displays | pass: played, started again, player kept. Under Wine black at 3 s of a cold start, first screen from 6 s |
+
+Not run again since 1.0.0: Android, all six stages finished, memory. The macOS packages were built by GitHub's workflow and not started.
+
 ## Desktop
 
 | Package | Tested | Result |
