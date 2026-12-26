@@ -6,7 +6,7 @@ import { Vfs, encodeLatin1 } from './host/vfs.js';
 import { Persist } from './host/persist.js';
 import { GameFiles } from './host/game-files.js';
 import { Renderer } from './render/renderer.js';
-import { toMode } from './render/layout.js';
+import { cardsOf, toMode } from './render/layout.js';
 import { GameText } from './text.js';
 import { GameAudio } from './audio/game-audio.js';
 import { GameInput, vkOf } from './input/game-input.js';
@@ -25,6 +25,8 @@ export const STEP = 1 / 30;
 const START_RACE = 0x28;
 const RACE_STATE = 0x458c64;      // 0 driving, 1 camera ride, 2 countdown, 3 finish, 4-6 stopped, 8 leaving, 9 pause
 const CONTROL_TYPE = 0x457744;    // 1 keyboard, 2 joystick, 3 wheel
+const CAMERA = 0x457728;          // 1 behind the car, 2 behind the wheel, 3, 4 (developer tools)
+const PLAYERS = 0x473008;         // the cars, 256 bytes each; the player's is the first
 const CAMERA_KEYS = [0x70, 0x71];
 const FRAME_MS = 12;              // of each picture's time for the programs, at most
 
@@ -235,7 +237,7 @@ export class App {
       onMessageBox: (c, text) => this.fail(`${c}: ${text}`),
       onPrimaryDrawn: () => { this.dirty = true; },
       onClear: () => this.clearView(p),
-      onFlip: (surface, scene) => this.renderer.step(p.machine, surface, scene, p.palette, this.key(p)),
+      onFlip: (surface, scene) => this.flip(p, surface, scene),
       onSurfaceFreed: (s) => this.renderer.surfaceFreed(s),
       onGeometryFreed: (g) => this.renderer.geometryFreed(g),
     });
@@ -387,6 +389,32 @@ export class App {
   /** The colour the game's sprites leave out: here, the hole the 3D view shows through. */
   key(p) {
     return p.screen.bits === 8 ? 255 : 0xB798;
+  }
+
+  /** A finished picture. A card may be in it although the race has left its state in the same step. */
+  flip(p, surface, scene) {
+    let cards = null;
+    if (scene && this.mode === 'race') {
+      const view = scene.viewport || (scene.draws[0] && scene.draws[0].viewport);
+      const dashboard = !!view && view.y + view.height < surface.height;
+      const state = this.raceState(p);
+      cards = cardsOf(state, surface.width, dashboard) || cardsOf(this.stateBefore, surface.width, dashboard);
+      this.stateBefore = state;
+      this.hideOwnNumber(p, scene);
+    }
+    this.renderer.step(p.machine, surface, scene, p.palette, this.key(p), cards);
+  }
+
+  /**
+   * Behind the wheel the game hides the player's car but not the number above it, which was outside its
+   * own low picture. A tall window shows more, so the number goes too.
+   */
+  hideOwnNumber(p, scene) {
+    const m = p.machine;
+    if (m.u32[CAMERA >> 2] !== 2) return;
+    const car = m.getU32(PLAYERS);
+    const [x, y, z] = [4, 8, 12].map((o) => m.getF32(car + o));
+    scene.draws = scene.draws.filter(({ world: w }) => !(w && Math.abs(w[12] - x) < 0.1 && Math.abs(w[14] - z) < 0.1 && w[13] > y + 5));
   }
 
   clearView(p) {

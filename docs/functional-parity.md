@@ -26,6 +26,7 @@ Each entry: what a player saw, the cause, the result now. Addresses are in A2SPE
 | B-10 | The radar flickered while F5 was held | Switched at each step | One press, once | `source/input/game-input.js` |
 | B-11 | The column "Geld" of the last standings was empty | A2MENU.DAT 0x40814C prints the stage only | Shows the money | screens final-* |
 | B-12 | Ending the program other than with Einde lost the last result, options and best times | The menu wrote its files only when it closed (A2MENU.DAT 0x4016C9) | Saved while the main menu is open; a result counts once | `check-flow.mjs` |
+| B-13 | The finish flag blinked | Two of its 16 pictures have a negative middle, read without its sign (0x42A7B8), so they were drawn far outside the screen | In every picture | `check-cards.mjs` |
 
 Not changed, because they are rules of the game: money stops at 9999, and after stage 6 the player starts again.
 
@@ -39,6 +40,18 @@ Not changed, because they are rules of the game: money stops at 9999, and after 
 | P-4 | One picture between two steps showed an object at the wrong place when the camera changed | A jump of the camera was blended | `check-flicker.mjs` |
 | P-5 | The game stopped after every race | A sound was used after the program had ended; and a jump table of the menu was translated wrongly | `check-flow.mjs` |
 | P-6 | The first start of the Windows app under Wine showed "ERR_FAILED" | Not proven; seen in 1 of 4 fresh installs, before the page had loaded anything. The app now tries up to 8 times. Forced failures of the first two attempts recover | `check-wine.sh` |
+
+## Bugs of the port found after version 1.0.0
+
+Not in a release yet. All checked by `check-cards.mjs`, which reads place and size of each picture from the game's memory and compares the window's pixels with the game's; `--faulty` must fail.
+
+| # | Symptom | Cause | Now |
+|---|---|---|---|
+| P-7 | The top left of the police ticket stood beside it, under the money; the same with the card for no money | Everything in rows 0–76 left of column 232 moved to the edge of the window with the counters; the ticket begins at row 60 with the dashboard | `cardsOf` in `source/render/layout.js`: what the race puts over the middle (fn 0x40C814) is a part of its own |
+| P-8 | The bottom of the pause card and the flag's pole stood at the gauges or the dashboard | The lines of the gauges and the steering wheel cross them, in 320×200, upright and without the dashboard | The same |
+| P-9 | In 320×200 the P of "Positie" and the top row of the radar were cut off | Lines at column 250 and row 138; they begin at 247 and 137 | Lines at 245 and 135 |
+| P-10 | Upright, a green band in the sky | The cloud picture was mirrored with the grass of its lower half | Above the game's own view only the upper half |
+| P-11 | Upright with the dashboard, a red shape at the top | The number above the player's own car. The game hides the car behind the wheel but not the number, which its own low picture never reached | Hidden behind the wheel too |
 
 ## Deliberate differences
 

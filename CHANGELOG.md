@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The police ticket, the card for a player without money, the pause card and the finish flag stay in one piece. In wide and upright windows parts of them were moved to the edge of the window, and a wide window cut the top left off the ticket.
+- In 320×200 the P of "Positie" and the top of the radar are no longer cut off.
+- The finish flag no longer blinks while it waves (a bug of the original).
+- In an upright window: no green band in the sky, and no red number above your own car behind the wheel.
+
 ## 1.0.0 – 26 December 2026
 
 First release: A2 Racer (Davilex, 1997) for browsers, Windows, Linux and macOS.

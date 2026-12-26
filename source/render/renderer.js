@@ -121,9 +121,10 @@ export class Renderer {
   // --- what the program hands over --------------------------------------------------------------
   /**
    * A finished picture: the surface at a page flip, with the scene drawn into it. The surface's
-   * pixels are copied, because the game goes on writing. key: the value that lets the 3D view through.
+   * pixels are copied, because the game goes on writing. key: the value that lets the 3D view through;
+   * cards: what the race has put over the middle of it (layout.js).
    */
-  step(machine, surface, scene, palette, key) {
+  step(machine, surface, scene, palette, key, cards = null) {
     const { u8, u16 } = machine;
     const { width, height, format } = surface;
     const at = surface.memory();
@@ -140,6 +141,7 @@ export class Renderer {
     }
     if (palette) p.palette.set(u8.subarray(palette.ptr, palette.ptr + 1024));
     p.key = scene ? key : -1;
+    p.cards = cards;
     p.fresh = true;
     this.picture = p;
     this.prev = scene ? this.cur : null;
@@ -312,7 +314,7 @@ export class Renderer {
     const p = this.picture;
     const scene = this.cur && this.cur.draws.length ? this.cur : null;
     const viewport = scene ? scene.viewport || scene.draws[0].viewport : null;
-    const l = layoutOf(W, H, p, viewport, this.insets);
+    const l = layoutOf(W, H, p, viewport, this.insets, p.cards);
     this.layout = l;
     if (scene) this.drawScene(scene, viewport, l, between, W, H);
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
@@ -424,10 +426,15 @@ export class Renderer {
       gl.bindTexture(gl.TEXTURE_2D, sky.texture);
       gl.uniform1i(this.copy.u.uMap, 0);
       for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.MIRRORED_REPEAT);
-      gl.uniform4f(this.copy.u.uFrom, -x / w, -y / h, W / w, H / h);
-      gl.uniform4f(this.copy.u.uTo, -1, 1, 2, -2);
       gl.bindVertexArray(this.emptyVao);
-      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      const band = (above, below, from, to) => {      // rows of the window; rows of the picture, 0 to 1
+        gl.uniform4f(this.copy.u.uFrom, -x / w, from, W / w, to - from);
+        gl.uniform4f(this.copy.u.uTo, -1, 1 - (above / H) * 2, 2, ((above - below) / H) * 2);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      };
+      band(y, H, 0, (H - y) / h);
+      // Above it only the upper half, to and fro: the lower half has the grass at the horizon.
+      for (let k = 0, at = y; at > 0; k++, at -= h / 2) band(at - h / 2, at, k % 2 ? 0 : 0.5, k % 2 ? 0.5 : 0);
       for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.REPEAT);
       gl.depthMask(true);
     }

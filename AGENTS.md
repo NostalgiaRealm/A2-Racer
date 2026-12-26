@@ -33,7 +33,7 @@ Rules worth knowing: pointers from the game can be odd, so use `machine.getU32/g
 
 ## Checks
 
-Run them through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-audio`, with `timeout -s KILL`. Most take `--browser chromium|firefox|webkit` and `--dist` for the release build. On the release build at least flow, ending, settings, pad and flicker in the three browsers.
+Run them through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-audio`, with `timeout -s KILL`. Most take `--browser chromium|firefox|webkit` and `--dist` for the release build. On the release build at least flow, ending, settings, pad, flicker and cards in the three browsers.
 
 | Check | What |
 |---|---|
@@ -42,6 +42,7 @@ Run them through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-a
 | `tools/check-settings.mjs` | Cogwheel, scale stops, MSAA, FPS, F9, skip button |
 | `tools/check-pad.mjs` | Everything with only a controller |
 | `tools/check-timing.mjs` | Same game speed at 30, 60, 120, 144 and with dropped pictures |
+| `tools/check-cards.mjs` | Ticket, pause, flag, messages, counters and gauges in one piece in all modes and window shapes; sky; `--faulty` must fail |
 | `tools/check-flicker.mjs` | Pictures between steps; `--faulty` must fail |
 | `tools/check-objects.mjs`, `check-overlap.mjs`, `check-rail.mjs`, `check-input.mjs` | Regressions of fixed bugs |
 | `tools/check-developer.mjs`, `check-sound.mjs`, `check-heap.mjs`, `check-files.mjs` | Developer section, sound, memory, unused files |

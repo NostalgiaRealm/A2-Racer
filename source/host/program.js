@@ -36,10 +36,28 @@ export class Program {
     const flip = this.onFlip;
     this.onFlip = (surface) => {
       this.polls = 0;
+      if (this.program === 'A2SPEL.DAT') this.repairOffsets(m);
       flip.call(this, surface, this.placed(this.takeScene()));
       m.pause('flip');
     };
     return this;
+  }
+
+  /**
+   * use_mem_images 0x42a7b8 reads the middle of a picture as 16 bits without their sign. Two of the 16
+   * pictures of the finish flag have a middle left of their edge, so they were drawn far outside the
+   * screen and the flag blinked. init_mem_images 0x42ac26 has the sign.
+   */
+  repairOffsets(m) {
+    const pictures = m.u32[0x4770f0 >> 2];
+    if (!pictures || m.u32[0x458c64 >> 2] !== 3) return;
+    for (let k = 0; k < m.u32[0x45978c >> 2]; k++) {
+      for (const at of [16, 20]) {
+        const p = pictures + k * 32 + at;
+        const v = m.getU32(p);
+        if (v > 0x7fff && v <= 0xffff) m.setU32(p, v - 0x10000);
+      }
+    }
   }
 
   /** Faults of the original race that need more than the patches in tools/recomp/config/functions.json. */
