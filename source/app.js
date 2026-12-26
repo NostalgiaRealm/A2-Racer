@@ -15,7 +15,7 @@ import { TouchWheel, bindPress } from './input/touch.js';
 import { SettingsPanel } from './ui/settings-panel.js';
 import { Letters } from './ui/letters.js';
 import { Settings, useTouch, fullscreenElement } from './settings.js';
-import { fetchOk, onServerBusy } from './fetch-retry.js';
+import { fetchJson, fetchWasm, onServerBusy } from './fetch-retry.js';
 import { fileUrl } from './files.js';
 import { setLanguage, t } from './strings.js';
 
@@ -98,8 +98,8 @@ export class App {
     this.showStart(t('loading'), 0);
     try {
       const code = async (name) => {
-        const [wasm, meta] = await Promise.all([fetchOk(`game/code/${name}.wasm`), fetchOk(`game/code/${name}.meta.json`)]);
-        return { wasm: await WebAssembly.compile(await wasm.arrayBuffer()), meta: await meta.json() };
+        const [wasm, meta] = await Promise.all([fetchWasm(`game/code/${name}.wasm`), fetchJson(`game/code/${name}.meta.json`)]);
+        return { wasm, meta };
       };
       await this.files.open();
       this.files.onProgress = () => {

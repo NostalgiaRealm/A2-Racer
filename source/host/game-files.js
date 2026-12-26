@@ -1,5 +1,5 @@
 // The original data files, fetched whole and kept in memory for the programs' synchronous reads.
-import { fetchOk } from '../fetch-retry.js';
+import { fetchJson, fetchWith, SHORT } from '../fetch-retry.js';
 import { hasFile } from '../files.js';
 
 const MENU = /^(a2\.ini|a2mrcs?\.(img|ind))$/;
@@ -38,7 +38,7 @@ export class GameFiles {
   }
 
   async open() {
-    this.sizes = await (await fetchOk('game/files.json')).json();
+    this.sizes = await fetchJson('game/files.json');
     // Both programs look for the CD by this file's name; the films themselves are played by the page.
     this.vfs.add('a2intro.smk', new Uint8Array(1));
   }
@@ -69,22 +69,24 @@ export class GameFiles {
     // The release has gzip copies of files that shrink; a server may have unpacked one already.
     const path = 'game/files/' + name;
     const packed = typeof DecompressionStream === 'function' && hasFile(path + '.gz');
-    const r = await fetchOk(packed ? path + '.gz' : path);
-    const body = packed ? await unpacked(r.body) : r.body;
     const out = new Uint8Array(size);
     let at = 0;
     this.total += size;
-    const reader = body.getReader();
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      if (at + value.length > size) throw new Error(`${name}: more than ${size} bytes`);
-      out.set(value, at);
-      at += value.length;
-      this.done += value.length;
-      if (this.onProgress) this.onProgress();
-    }
-    if (at !== size) throw new Error(`${name}: ${at} of ${size} bytes`);
+    await fetchWith(packed ? path + '.gz' : path, undefined, async (r) => {
+      this.done -= at; // what an earlier try had
+      at = 0;
+      const reader = (packed ? await unpacked(r.body) : r.body).getReader();
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (at + value.length > size) throw new Error(`${name}: more than ${size} bytes`);
+        out.set(value, at);
+        at += value.length;
+        this.done += value.length;
+        if (this.onProgress) this.onProgress();
+      }
+      return at < size ? SHORT : out;
+    });
     this.vfs.add(name, out);
   }
 

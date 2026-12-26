@@ -105,3 +105,11 @@ Two Wine-only measures are taken over from A2 Racer III. The installer looks for
 ## Not tested
 
 A physical phone, tablet or controller. Native Windows. The macOS packages started. Safari on a Mac or iPhone. Any stage played by a person. The original's speed on hardware of 1997.
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A download that ended early (a 200 or 206 with too few bytes, or a broken connection) was not asked for again by itself. The port stopped with an error, asked the player or used the short data. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: Too few bytes now count as a refusal: all downloads wait 1, 2, 4, 8, 16 and 30 seconds (or as long as Retry-After asks) and the file is asked for again, past the browser's cache. The player is asked only after the last attempt. Synchronous reads add `retry=...` to the address, because they cannot pass the cache in every browser.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `tools/check-rate-limit.mjs` with every fifth data answer also cut in half (32 answers, local server, Chromium): all four cases passed.
+- Not released yet.
