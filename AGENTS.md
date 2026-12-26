@@ -45,6 +45,7 @@ Run them through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-a
 | `tools/check-cards.mjs` | Ticket, pause, flag, messages, counters and gauges in one piece in all modes and window shapes; sky; dashboard up to both edges; `--faulty` must fail |
 | `tools/check-fine.mjs` | A fine the player cannot pay: the card stays until a new press or 12 seconds, on all inputs; `--faulty` must fail |
 | `tools/check-flicker.mjs` | Pictures between steps; `--faulty` must fail |
+| `tools/check-jump.mjs` | Repeatable races into the guard rail: no car jumps or leaves the map; `--faulty` must fail |
 | `tools/check-objects.mjs`, `check-overlap.mjs`, `check-rail.mjs`, `check-input.mjs` | Regressions of fixed bugs |
 | `tools/check-developer.mjs`, `check-sound.mjs`, `check-heap.mjs`, `check-files.mjs` | Developer section, sound, memory, unused files |
 | `tools/check-rate-limit.mjs`, `check-website.mjs [--live URL]` | Refused requests; server answers and updates |

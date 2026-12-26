@@ -18,7 +18,7 @@ Needs Python 3 with `capstone`, and Binaryen's `wasm-opt` (tested with the one o
 
 The programs keep their addresses, so an address in the decompilation is the same in the running port: `a2racer.program.machine.u32[0x458C64 >> 2]` is the state of the race.
 
-`tools/recomp/config/functions.json` has the patches of the original's bugs with the original bytes and the reason. A patch stops the build when the bytes differ. Hooks are calls from the translated code into JavaScript (`source/host/program.js`): part_cars, edge_lane, place_racers, hiscore_money. They sit on small unused functions.
+`tools/recomp/config/functions.json` has the patches of the original's bugs with the original bytes and the reason. A patch stops the build when the bytes differ. Hooks are calls from the translated code into JavaScript (`source/host/program.js`): part_cars, hold_rail, edge_lane, place_racers, hiscore_money. They sit on small unused functions.
 
 The host replaces Windows: `source/host/win32.js` (files, INI, memory, time, windows messages), `windows.js` (the menu's windows and edit box), `directx.js` and `scene.js` (DirectDraw surfaces, Direct3D execute buffers), `source/audio/` (DirectSound), `source/input/` (keys, joystick).
 

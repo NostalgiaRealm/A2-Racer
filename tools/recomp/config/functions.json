@@ -66,6 +66,12 @@
     "kind": "hook",
     "pop": 0,
     "reason": "Unused 3-byte function of the original; see the patches of the calls of resolve_collision 0x409CFC."
+   },
+   "hold_rail": {
+    "addr": "0x0040EC55",
+    "kind": "hook",
+    "pop": 0,
+    "reason": "Unused 3-byte function of the original; see the patches of the calls of 0x4131A8 and 0x4133D1."
    }
   },
   "patches": [
@@ -134,12 +140,32 @@
     "original": "e8f6f0ffff",
     "replacement": "e8db160000",
     "reason": "Two cars that overlapped were locked together until the end of the race. part_cars (JavaScript) lets them make a move that takes them apart."
+   },
+   {
+    "addr": "0x00407420",
+    "original": "e883bd0000",
+    "replacement": "e830780000",
+    "reason": "A car against the edge of the road got its whole movement multiplied by wanted/actual movement sideways. With hardly any movement sideways that threw it across the map or to infinity, and the race could not be finished. hold_rail (JavaScript) moves it only sideways then."
+   },
+   {
+    "addr": "0x00407434",
+    "original": "e898bf0000",
+    "replacement": "e81c780000",
+    "reason": "A car against the edge of the road got its whole movement multiplied by wanted/actual movement sideways. With hardly any movement sideways that threw it across the map or to infinity, and the race could not be finished. hold_rail (JavaScript) moves it only sideways then."
    }
   ],
   "extra_roots": [
    {
     "addr": "0x00409CFC",
     "reason": "resolve_collision, now only called by the host function part_cars."
+   },
+   {
+    "addr": "0x004131A8",
+    "reason": "Keeps a car between the edges of its road, now only called by the host function hold_rail."
+   },
+   {
+    "addr": "0x004133D1",
+    "reason": "Keeps the player on the side of the road, now only called by the host function hold_rail."
    }
   ]
  },

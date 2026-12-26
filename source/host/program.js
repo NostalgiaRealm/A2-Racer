@@ -116,6 +116,39 @@ export class Program {
       }
       return 0;
     });
+    // A car that would cross the side of its road (0x4131a8), or the player the start or end of the road
+    // (0x4133d1), gets its whole movement times wanted / actual movement towards that edge. That
+    // is right while it moves towards the edge. When it hardly does and only a corner turned over the edge,
+    // it was thrown along the road or to infinity, and the race could not be finished. Such a car keeps its
+    // movement along the edge and moves away from it by the distance the game asks for.
+    const LEAST = 1e-4;
+    m.bindRaw('hook!hold_rail', 0, (esp, ecx, edx, eax) => {
+      const { view, u32, f32 } = m;
+      const f = (a) => view.getFloat32(a, true);
+      const end = u32[esp >> 2] === 0x407439;
+      const a = u32[0x473008 >> 2] + (end ? 0 : eax * 256);
+      const angle = view.getUint32(u32[0x476560 >> 2] + view.getInt32(a + 0xC4, true) * 0x54 + 0x40, true) & 0x3FF;
+      const cos = f32[(u32[0x4765a0 >> 2] >> 2) + angle];
+      const sin = f32[(u32[0x47659c >> 2] >> 2) + angle];
+      const [nx, nz] = end ? [cos, sin] : [-sin, cos];          // towards the edge
+      let x = f(a + 0xF4);
+      let z = f(a + 0xF8);
+      let side = x * nx + z * nz;
+      if (side && Math.abs(side) < LEAST) {
+        const more = Math.sign(side) * LEAST - side;
+        view.setFloat32(a + 0xF4, x += nx * more, true);
+        view.setFloat32(a + 0xF8, z += nz * more, true);
+        side += more;
+      }
+      const held = m.call(end ? 0x4133D1 : 0x4131A8, [], eax, edx, 0, ecx);
+      if (!held || !side) return held;
+      const wanted = f(a + 0xF4) * nx + f(a + 0xF8) * nz;
+      if (Math.abs(wanted) > Math.abs(side)) {
+        view.setFloat32(a + 0xF4, x + nx * (wanted - side), true);
+        view.setFloat32(a + 0xF8, z + nz * (wanted - side), true);
+      }
+      return held;
+    });
     // The position across the road of a car beside every lane is in the caller's frame.
     m.bindRaw('hook!edge_lane', 0, (esp) => (m.f32[(esp + 0x14) >> 2] >= 0 ? 10 : 0));
   }
