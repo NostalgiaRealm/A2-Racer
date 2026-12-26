@@ -1,0 +1,120 @@
+00401486	getcwd_	signature	gtcwdwnt
+004015ab	__set_errno_dos_	signature	dosret
+004015fc	__set_errno_nt_	called from access_	dosret
+0040160b	malloc_	signature	nmalloc
+004016ff	__set_errno_	called from signal_	seterrno
+00401714	__set_EINVAL_	signature	seterrno
+00401724	__set_doserrno_	called from __set_errno_dos_	seterrno
+00401a7f	__NTInit_	signature	mainwnt
+00401ba6	__NTMainInit_	signature	mainwnt
+00401bec	__exit_	signature	mainwnt
+00401cfc	__MemAllocator	signature	memalloc
+00401da4	__MemFree	signature	memalloc
+00401eaf	__LinkUpNewMHeap_	signature	grownear
+00401f23	__CreateNewNHeap_	signature	grownear
+00401fb3	__ExpandDGROUP_	called from malloc_	grownear
+00401fc4	__AdjustAmount_	signature	grownear
+0040200e	__nmemneed_	called from malloc_	nmemneed
+00402011	__setenvp_	signature	setenvp
+004020c9	access_	signature	accsswnt
+004022d7	stackavail_	signature	stack386
+00402306	free_	signature	nfree
+004024c2	pickup_	signature	makepath
+004024d6	_makepath_	signature	makepath
+004026c1	stricmp_	signature	stricmp
+00402846	getenv_	signature	getenv
+004028c5	_CtrlSignalHandler	signature	signlwnt
+0040291e	CtrlHandlerIsNeeded_	signature	signlwnt
+0040295d	StartCtrlHandler_	signature	signlwnt
+00402989	KillCtrlHandler_	signature	signlwnt
+004029c5	raise_	signature	signlwnt
+004029fe	__sigfpe_handler_	signature	signlwnt
+00402a45	signal_	signature	signlwnt
+00402b2a	__SigInit_	signature	signlwnt
+00402b75	___ExceptionFilter	signature	signlwnt
+00402f28	__NewExceptionHandler_	signature	signlwnt
+00402f66	__DoneExceptionHandler_	signature	signlwnt
+00402fb5	__NTAtMaxFiles_	signature	nthdl
+00402ffa	__NTAddFileHandle_	signature	nthdl
+00403073	__NTAddSpecificFileHandle_	signature	nthdl
+0040310f	__NTRemoveFileHandle_	signature	nthdl
+0040313b	__NTInitFileHandles_	signature	nthdl
+00403185	__CloseSemaphore_	signature	mthread
+004031e7	__FiniAccessH_	signature	mthread
+00403238	__AccessSemaphore_	signature	mthread
+0040329a	__ReleaseSemaphore_	signature	mthread
+004032bf	__MultipleThread_	signature	mthread
+004032df	__InitThreadData_	signature	mthread
+0040331e	__NTThreadInit_	signature	mthread
+0040336a	__NTAddThread_	signature	mthread
+004033b7	__NTRemoveThread_	signature	mthread
+0040340e	__NTThreadFini_	signature	mthread
+0040342e	__InitMultipleThread_	signature	mthread
+00403547	__FiniSema4s_	signature	mthread
+004035f8	__InitRtns	signature	inirt386
+00403643	__FiniRtns	signature	inirt386
+00403692	__RegisterThreadDataSize_	signature	regdata
+004036b0	memset_	signature	set386
+004036d4	exit_	signature	exit
+00403712	_heapenable_	signature	heapen
+00403733	_nheapshrink_	called from __ExpandDGROUP_	nheapmin
+00403747	__ReturnMemToSystem_	signature	nheapmin
+004037a5	__ReleaseMiniHeap_	signature	nheapmin
+004037f8	__exit_with_msg_	signature	xmsgwnt
+0040382f	__fatal_runtime_error_	signature	xmsgwnt
+0040386b	_mbsnccnt_	signature	mbncnt
+004038a9	_mbsnbcnt_	signature	mbncnt
+004038da	_mbsninc_	signature	mbncnt
+004038f3	__mbsninc_	signature	mbncnt
+00403938	_mbscat_	signature	mbscat
+00403989	_mbscpy_	signature	mbscat
+004039a8	_mbsdup_	signature	mbscat
+004039e9	_mbsncat_	signature	mbscat
+00403a46	_mbsnbcat_	signature	mbscat
+00403b38	_mbsncpy_	signature	mbscat
+00403b57	_mbsnbcpy_	signature	mbscat
+00403c0b	_mbptov_	signature	mbconv
+00403c49	_mbvtop_	signature	mbconv
+00403c63	__mbvtop_	signature	mbconv
+00403c97	__checkIsDBCS_	signature	isdbcs
+00403cc8	_mbgetcode_	signature	mbsinc
+00403d35	_mbsnextc_	signature	mbsinc
+00403d87	_mbsinc_	signature	mbsinc
+00403dcd	_mbsdec_	signature	mbsinc
+00403e53	strnicmp_	signature	strnicmp
+00403eac	__terminate_	called from signal_	abort
+00403ebe	_control87_	signature	cntrl87
+00403f1a	__init_8087_	signature	chk8087
+00403f4b	_fpreset_	called from ___ExceptionFilter	chk8087
+00403f55	__chk8087_	signature	chk8087
+00403f9f	__NTRealKey_	signature	conutwnt
+00403fcb	initConsoleHandles_	signature	conutwnt
+0040403f	__NTConsoleOutput_	called from ___ExceptionFilter	conutwnt
+0040404a	__IOMode_	signature	iomode
+0040409f	__SetIOMode_	signature	iomode
+004040b4	realloc_	signature	nrealloc
+0040412e	__GetThreadData_	signature	trdlist
+00404165	__AddThreadData_	signature	trdlist
+004041c6	__RemoveThreadData_	signature	trdlist
+00404210	__FreeThreadDataList_	signature	trdlist
+00404239	calloc_	signature	calloc
+00404251	__FiniThreadProcessing_	called from __FiniSema4s_	trdalloc
+00404260	__STOSB	signature	__stos
+00404297	__STOSD	signature	__stos
+00404303	__EnterWVIDEO_	signature	enterdb
+00404329	strncat_	signature	strncat
+00404368	strncpy_	signature	strncpy
+0040438e	__init_80x87	signature	ini87386
+004043b5	isatty_	signature	isattwnt
+004043f6	_nmsize_	called from realloc_	nmsize
+004043ff	_nexpand_	signature	nexpand
+00404439	__HeapManager_expand_	signature	nexpand
+004045e1	_endthread_	called from _begin_thread_helper	register
+004045e8	__initthread_	called from __AddThreadData_	register
+004045ef	__RegisterThreadData_	signature	register
+0040462e	_begin_thread_helper	signature	thredwnt
+004046da	__CBeginThread_	signature	thredwnt
+004047ae	__CEndThread_	signature	thredwnt
+004047d8	_Alphabet_2	signature	ltoa
+004047fd	utoa_	signature	itoa
+00404847	ltoa_	signature	ltoa

@@ -1,0 +1,69 @@
+
+/* ==== FUN_004074dc @ 004074dc ==== 
+ * signature: undefined __watcall FUN_004074dc(void)
+ * body: 004074dc-00407503
+ */
+
+void __watcall
+FUN_004074dc(undefined4 param_1,undefined4 param_2,byte *param_3,undefined4 param_4,
+            undefined4 param_5,int param_6)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  undefined4 extraout_EDX;
+  undefined4 extraout_EDX_00;
+  uint extraout_EDX_01;
+  int unaff_ESI;
+  short *psVar6;
+  byte bVar7;
+  
+  bVar7 = 0;
+  snd_play();
+  if (DAT_00437224._2_2_ != 2) {
+    DAT_00437224._2_2_ = 2;
+    mc_display_tableau();
+    mc_active_form();
+  }
+  do {
+    uVar3 = make_bmp_screen_shot();
+    if (unaff_ESI == 0) {
+      uVar2 = mo_close_screen(uVar3,extraout_EDX_01);
+      sVar1 = (short)DAT_00437224;
+      uVar3 = extraout_EDX;
+      if (param_6 != 0) {
+        load_tmp_optie(s_Opties_TMP_0042836c,extraout_EDX);
+        if ((((short)DAT_00437224 == 0) || ((short)DAT_00437224 == 3)) &&
+           ((sVar1 == 1 || (sVar1 == 2)))) {
+          snd_play_looping();
+        }
+        if ((((short)DAT_00437224 == 1) || ((short)DAT_00437224 == 2)) &&
+           ((sVar1 == 0 || (sVar1 == 3)))) {
+          snd_stop();
+        }
+        uVar2 = snd_set_volume();
+        uVar3 = extraout_EDX_00;
+      }
+                    /* WARNING: Subroutine does not return */
+      debugmsg(uVar2,uVar3,param_3);
+    }
+    uVar4 = handle_form(uVar3,extraout_EDX_01);
+  } while (0x2712 < uVar4);
+  iVar5 = 0x18;
+  psVar6 = &DAT_004071b4;
+  do {
+    if (iVar5 == 0) break;
+    iVar5 = iVar5 + -1;
+    sVar1 = *psVar6;
+    psVar6 = psVar6 + (uint)bVar7 * -2 + 1;
+  } while ((short)uVar4 != sVar1);
+                    /* WARNING: Could not recover jumptable at 0x00407877. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(&UNK_004071e2 + iVar5 * 4))();
+  return;
+}
+
+

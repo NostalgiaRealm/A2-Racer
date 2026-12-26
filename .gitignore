@@ -1,0 +1,24 @@
+node_modules/
+dist/
+release/
+tools/recomp/out/
+__pycache__/
+*.pyc
+*.map
+evidence/desktop/*/profile/
+.env
+.env.*
+*.pem
+*.key
+.claude/
+
+# Ghidra project files and logs
+original-game-decompiled/analysis-projects/
+original-game-decompiled/logs/
+
+# Third-party driver and DirectX packages on the disc (not decompiled)
+original-game-decompiled/original/disc/Helpdesk/
+original-game-decompiled/original/disc/dxsetup/
+
+# Third-party repositories used as reference
+research/

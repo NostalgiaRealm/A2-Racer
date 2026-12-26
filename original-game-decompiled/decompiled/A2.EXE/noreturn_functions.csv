@@ -1,0 +1,4 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+00401000,"__break",1,false,false,2
+004048dc,"KERNEL32.DLL::ExitThread",6,false,false,1
+004049b4,"KERNEL32.DLL::ExitProcess",6,false,false,2

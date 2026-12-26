@@ -1,0 +1,11 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+00401000,"__break",1,false,false,2
+00401c00,"FUN_00401c00",22,false,false,2
+004098e6,"thunk_FUN_0040bf81",5,false,false,1
+0040a6a4,"thunk_FUN_0040bd8c",5,false,false,1
+0040ac58,"FUN_0040ac58",106,false,false,15
+0040bd8c,"FUN_0040bd8c",147,false,true,364
+0040bf81,"FUN_0040bf81",89,false,false,447
+00417404,"FUN_00417404",261,false,true,29
+0042452e,"KERNEL32.DLL::ExitThread",6,false,false,1
+00424660,"KERNEL32.DLL::ExitProcess",6,false,false,2

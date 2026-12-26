@@ -1,0 +1,2 @@
+address,category,comment
+00403536,Bad Instruction,Failed to disassemble at 00403536 due to conflicting data at 00403538 (flow from 00403531)

@@ -1,0 +1,23 @@
+{
+ "program": "A2MOVIE.DAT",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 1421,
+ "decompiled": 1421,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 2016,
+ "instructions": 48148,
+ "executable_bytes": 160768,
+ "executable_bytes_without_instructions": 23940,
+ "gap_padding_bytes": 3709,
+ "gap_defined_data_bytes": 853,
+ "gap_ambiguous_bytes": 16891,
+ "instruction_bytes_outside_functions": 1545,
+ "unreachable_after_noreturn_regions": 6,
+ "unreachable_after_noreturn_bytes": 30,
+ "error_bookmarks": 18
+}

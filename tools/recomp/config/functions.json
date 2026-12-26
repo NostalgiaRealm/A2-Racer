@@ -1,0 +1,98 @@
+{
+ "spel": {
+  "functions": {
+   "__CHP": {
+    "addr": "0x00425e58",
+    "kind": "chp"
+   },
+   "IF@ATAN": {
+    "addr": "0x00427f1c",
+    "kind": "atan"
+   },
+   "IF@ATAN2": {
+    "addr": "0x00427f31",
+    "kind": "atan2"
+   },
+   "IF@SQRT": {
+    "addr": "0x0042c296",
+    "kind": "sqrt"
+   },
+   "IF@COS": {
+    "addr": "0x00430a4c",
+    "kind": "cos"
+   },
+   "IF@SIN": {
+    "addr": "0x00430a56",
+    "kind": "sin"
+   },
+   "IF@LOG": {
+    "addr": "0x0043e82c",
+    "kind": "log"
+   },
+   "IF@LOG2": {
+    "addr": "0x0043e86f",
+    "kind": "log2"
+   },
+   "IF@LOG10": {
+    "addr": "0x0043e873",
+    "kind": "log10"
+   },
+   "__fdiv_m32": {
+    "addr": "0x0043c3d0",
+    "kind": "fdiv_m32"
+   },
+   "__fdiv_m64": {
+    "addr": "0x0043c41c",
+    "kind": "fdiv_m64"
+   },
+   "powers_of_ten": {
+    "addr": "0x0043f18d",
+    "kind": "text_table"
+   }
+  }
+ },
+ "menu": {
+  "functions": {
+   "__CHP": {
+    "addr": "0x0042214c",
+    "kind": "chp"
+   },
+   "IF@LOG": {
+    "addr": "0x004220a0",
+    "kind": "log"
+   },
+   "IF@LOG2": {
+    "addr": "0x004220e3",
+    "kind": "log2"
+   },
+   "IF@LOG10": {
+    "addr": "0x004220e7",
+    "kind": "log10"
+   },
+   "IF@DLOG": {
+    "addr": "0x004220a0",
+    "kind": "log"
+   },
+   "__fdiv_m32": {
+    "addr": "0x00422f84",
+    "kind": "fdiv_m32"
+   },
+   "__fdiv_m64": {
+    "addr": "0x00422fd0",
+    "kind": "fdiv_m64"
+   },
+   "__fdiv_m32r": {
+    "addr": "0x0042301c",
+    "kind": "fdiv_m32r"
+   },
+   "__fdiv_m64r": {
+    "addr": "0x00423068",
+    "kind": "fdiv_m64r"
+   },
+   "powers_of_ten": {
+    "addr": "0x004228df",
+    "kind": "text_table"
+   }
+  }
+ }
+}

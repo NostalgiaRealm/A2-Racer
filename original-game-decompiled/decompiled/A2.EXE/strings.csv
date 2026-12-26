@@ -1,0 +1,116 @@
+address,length,type,value,referenced_from_functions
+004047d8,37,string,0123456789abcdefghijklmnopqrstuvwxyz,004047fd
+00405006,9,string,A2 MOTOR,00401023;004010b7
+0040500f,33,string,Argument list exceeds 1024 bytes,004010b7
+00405030,9,string,A2 MOTOR,004010b7
+00405039,25,string,mode argument is invalid,004010b7
+00405052,9,string,A2 MOTOR,004010b7
+0040505b,26,string,File or path is not found,004010b7
+00405075,9,string,A2 MOTOR,004010b7
+0040507e,71,string,Specified file is not executable or has invalid executable-file format,004010b7
+004050c5,9,string,A2 MOTOR,004010b7
+004050ce,54,string,Not enough memory is available to execute new process,004010b7
+00405104,8,string,A2MOTOR,00401167
+0040510c,17,string,Err! -7 CCWINMAP,00401167
+0040511d,34,string,WinMain(): RegisterClass() failed,00401167
+00405140,8,string,A2MOTOR,00401167
+00405148,7,string,/FIRST,00401167
+0040514f,12,string,a2intro.smk,00401167
+0040515b,12,string,a2movie.dat,00401167
+00405167,11,string,a2menu.dat,00401167
+00405172,11,string,a2spel.dat,00401167
+0040517d,10,string,infio.ini,00401167
+00405187,7,string,ETAPPE,00401167
+00405193,11,string,RACE_KLAAR,00401167
+004051a3,8,string,POSITIE,00401167
+004051b0,10,string,a2win.smk,00401167
+004051ba,12,string,a2movie.dat,00401167
+004051c9,9,string,exit.smk,00401167
+004051d2,12,string,a2movie.dat,00401167
+004051ef,8,string,COMSPEC,00401750
+004051fb,8,string,COMMAND,00401750
+00405204,10,string,read from,
+0040520e,8,string,written,
+00405216,79,string,"The instruction at %08lx referenced memory at %08lx
+The memory could not be %s",
+00405265,56,string,An privileged instruction was executed at address %08lx,
+0040529d,53,string,An illegal instruction was executed at address %08lx,
+004052d2,59,string,An integer divide by zero was encountered at address %08lx,
+0040530d,50,string,A stack overflow was encountered at address %08lx,
+0040533f,71,string,The program encountered a problem at address %08lx and cannot continue,
+00405386,11,string,user32.dll,
+00405391,14,string,MessageBoxExA,
+0040539f,20,string,Application Error: ,
+004053b3,45,string,"
+
+Click on OK to terminate the application",
+004053e0,23,string,"ABNORMAL TERMINATION
+",00403eac
+00405408,37,string,"Thread has no thread-specific data
+",0040412e
+00405a38,18,string,"Stack Overflow!
+",0040210d
+00407278,10,TerminatedCString,GDI32.dll,
+00407282,11,TerminatedCString,USER32.dll,
+0040728d,13,TerminatedCString,KERNEL32.dll,
+0040729a,11,TerminatedCString,USER32.DLL,
+004072a5,13,TerminatedCString,KERNEL32.DLL,
+004072b4,15,TerminatedCString,GetStockObject,
+004072c6,11,TerminatedCString,BeginPaint,
+004072d4,16,TerminatedCString,CreateWindowExA,
+004072e6,15,TerminatedCString,DefWindowProcA,
+004072f8,14,TerminatedCString,DestroyWindow,
+00407308,17,TerminatedCString,DispatchMessageA,
+0040731c,9,TerminatedCString,EndPaint,
+00407328,17,TerminatedCString,GetSystemMetrics,
+0040733c,12,TerminatedCString,LoadCursorA,
+0040734a,10,TerminatedCString,LoadIconA,
+00407356,12,TerminatedCString,MessageBoxA,
+00407364,13,TerminatedCString,PeekMessageA,
+00407374,16,TerminatedCString,PostQuitMessage,
+00407386,17,TerminatedCString,RegisterClassExA,
+0040739a,13,TerminatedCString,SendMessageA,
+004073aa,10,TerminatedCString,SetCursor,
+004073b6,11,TerminatedCString,ShowWindow,
+004073c4,22,TerminatedCString,TranslateAcceleratorA,
+004073dc,17,TerminatedCString,TranslateMessage,
+004073f0,22,TerminatedCString,GetPrivateProfileIntA,
+00407408,16,TerminatedCString,GetActiveWindow,
+0040741a,10,TerminatedCString,wsprintfA,
+00407426,12,TerminatedCString,CloseHandle,
+00407434,13,TerminatedCString,CreateEventA,
+00407444,12,TerminatedCString,CreateFileA,
+00407452,13,TerminatedCString,CreateMutexA,
+00407462,15,TerminatedCString,CreateProcessA,
+00407474,13,TerminatedCString,CreateThread,
+00407484,12,TerminatedCString,ExitProcess,
+00407492,11,TerminatedCString,ExitThread,
+004074a0,10,TerminatedCString,GetCPInfo,
+004074ac,16,TerminatedCString,GetCommandLineA,
+004074be,21,TerminatedCString,GetCurrentDirectoryA,
+004074d6,19,TerminatedCString,GetCurrentThreadId,
+004074ec,17,TerminatedCString,GetCurrentThread,
+00407500,22,TerminatedCString,GetEnvironmentStrings,
+00407518,19,TerminatedCString,GetExitCodeProcess,
+0040752e,19,TerminatedCString,GetFileAttributesA,
+00407544,12,TerminatedCString,GetFileType,
+00407552,13,TerminatedCString,GetLastError,
+00407562,19,TerminatedCString,GetModuleFileNameA,
+00407578,17,TerminatedCString,GetModuleHandleA,
+0040758c,15,TerminatedCString,GetProcAddress,
+0040759e,13,TerminatedCString,GetStdHandle,
+004075ae,11,TerminatedCString,GetVersion,
+004075bc,13,TerminatedCString,LoadLibraryA,
+004075cc,13,TerminatedCString,ReleaseMutex,
+004075dc,22,TerminatedCString,SetConsoleCtrlHandler,
+004075f4,9,TerminatedCString,SetEvent,
+00407600,13,TerminatedCString,SetStdHandle,
+00407610,6,TerminatedCString,Sleep,
+00407618,9,TerminatedCString,TlsAlloc,
+00407624,8,TerminatedCString,TlsFree,
+0040762e,12,TerminatedCString,TlsGetValue,
+0040763c,12,TerminatedCString,TlsSetValue,
+0040764a,13,TerminatedCString,VirtualAlloc,
+0040765a,12,TerminatedCString,VirtualFree,
+00407668,20,TerminatedCString,WaitForSingleObject,
+0040767e,10,TerminatedCString,WriteFile,

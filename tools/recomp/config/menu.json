@@ -1,0 +1,54 @@
+{
+ "module": "menu",
+ "build": "A2MENU.DAT (1997)",
+ "inputs": {
+  "program": "original-game-decompiled/original/disc/A2MENU.DAT",
+  "program_sha256": "45b883ec76872622241beb75afb3966723d9bee806d76741c29c6642df6ff6e6",
+  "functions_csv": "original-game-decompiled/annotations/A2MENU.DAT.functions.csv",
+  "functions_csv_sha256": "233d98c8b8099ebacbe70680ac96292f5c96cde5a2d58f3a26d0c746a912816b"
+ },
+ "functions": {
+  "__CHP": {
+   "addr": "0x0042214c",
+   "kind": "chp"
+  },
+  "IF@LOG": {
+   "addr": "0x004220a0",
+   "kind": "log"
+  },
+  "IF@LOG2": {
+   "addr": "0x004220e3",
+   "kind": "log2"
+  },
+  "IF@LOG10": {
+   "addr": "0x004220e7",
+   "kind": "log10"
+  },
+  "IF@DLOG": {
+   "addr": "0x004220a0",
+   "kind": "log"
+  },
+  "__fdiv_m32": {
+   "addr": "0x00422f84",
+   "kind": "fdiv_m32"
+  },
+  "__fdiv_m64": {
+   "addr": "0x00422fd0",
+   "kind": "fdiv_m64"
+  },
+  "__fdiv_m32r": {
+   "addr": "0x0042301c",
+   "kind": "fdiv_m32r"
+  },
+  "__fdiv_m64r": {
+   "addr": "0x00423068",
+   "kind": "fdiv_m64r"
+  },
+  "powers_of_ten": {
+   "addr": "0x004228df",
+   "kind": "text_table"
+  }
+ },
+ "extra_roots": [],
+ "patches": []
+}

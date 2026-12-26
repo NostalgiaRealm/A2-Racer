@@ -1,0 +1,7 @@
+name,start,end,size,read,write,execute,initialized
+Headers,00400000,004003ff,1024,true,false,false,true
+BEGTEXT,00401000,004407ff,260096,true,false,true,true
+DGROUP,00441000,0045a3ff,103424,true,true,false,true
+.bss,0045b000,004839ff,166400,true,true,false,false
+.idata,00484000,004851ff,4608,true,true,false,true
+.reloc,00486000,0048c5ff,26112,true,false,false,true

@@ -1,0 +1,2774 @@
+address,length,type,value,referenced_from_functions
+004293c8,16,string,runtime error ,
+004293dc,16,string,"TLOSS error
+",
+004293ec,16,string,"SING error
+",
+004293fc,16,string,"DOMAIN error
+",
+0042940c,40,string,"R6028
+- unable to initialize heap
+",
+00429434,56,string,"R6027
+- not enough space for lowio initialization
+",
+0042946c,56,string,"R6026
+- not enough space for stdio initialization
+",
+004294a4,40,string,"R6025
+- pure virtual function call
+",
+004294cc,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00429504,44,string,"R6019
+- unable to open console device
+",
+00429530,36,string,"R6018
+- unexpected heap error
+",
+00429554,48,string,"R6017
+- unexpected multithread lock error
+",
+00429584,44,string,"R6016
+- not enough space for thread data
+",
+004295b0,36,string,"
+abnormal program termination
+",
+004295d4,44,string,"R6009
+- not enough space for environment
+",00420b60;0043b2ec
+00429600,44,string,"R6008
+- not enough space for arguments
+",
+0042962c,40,string,"R6002
+- floating point not loaded
+",
+00429654,37,string,Microsoft Visual C++ Runtime Library,00420b60
+00429680,28,string,"Runtime Error!
+
+Program: ",00420b60
+004296a0,24,string,<program name unknown>,00420b60
+004296bf,29,string,?IsProcessorFeaturePresent,
+004296dc,9,string,KERNEL32,004211b0
+00429756,12,unicode,null),00421a30
+00429765,6,string,null),00421a30
+00429774,19,string,GetLastActivePopup,00423e10
+00429788,16,string,GetActiveWindow,00423e10
+00429798,12,string,MessageBoxA,00423e10
+004297a4,11,string,user32.dll,00423e10
+004297b0,24,string,SunMonTueWedThuFriSat,
+004297c8,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+0042a0c2,14,TerminatedCString,joyGetNumDevs,
+0042a0d2,12,TerminatedCString,joyGetPosEx,
+0042a0e0,15,TerminatedCString,joyGetDevCapsA,
+0042a0f0,10,TerminatedCString,WINMM.dll,
+0042a0fc,11,TerminatedCString,LocalAlloc,
+0042a10a,13,TerminatedCString,LocalReAlloc,
+0042a11a,14,TerminatedCString,GetDriveTypeA,
+0042a12a,14,TerminatedCString,GetSystemInfo,
+0042a13a,19,TerminatedCString,GlobalMemoryStatus,
+0042a150,17,TerminatedCString,GetComputerNameA,
+0042a164,19,TerminatedCString,OutputDebugStringA,
+0042a17a,17,TerminatedCString,SetPriorityClass,
+0042a18e,18,TerminatedCString,GetCurrentProcess,
+0042a1a2,10,TerminatedCString,LocalFree,
+0042a1ae,9,TerminatedCString,lstrlenA,
+0042a1ba,6,TerminatedCString,Sleep,
+0042a1c2,10,TerminatedCString,RtlUnwind,
+0042a1ce,17,TerminatedCString,GetModuleHandleA,
+0042a1e2,16,TerminatedCString,GetStartupInfoA,
+0042a1f4,16,TerminatedCString,GetCommandLineA,
+0042a206,11,TerminatedCString,GetVersion,
+0042a214,12,TerminatedCString,ExitProcess,
+0042a222,17,TerminatedCString,TerminateProcess,
+0042a236,23,TerminatedCString,GetTimeZoneInformation,
+0042a250,14,TerminatedCString,GetSystemTime,
+0042a260,13,TerminatedCString,GetLocalTime,
+0042a270,9,TerminatedCString,HeapFree,
+0042a27c,25,TerminatedCString,UnhandledExceptionFilter,
+0042a298,19,TerminatedCString,GetModuleFileNameA,
+0042a2ae,24,TerminatedCString,FreeEnvironmentStringsA,
+0042a2c8,20,TerminatedCString,MultiByteToWideChar,
+0042a2de,24,TerminatedCString,FreeEnvironmentStringsW,
+0042a2f8,22,TerminatedCString,GetEnvironmentStrings,
+0042a310,23,TerminatedCString,GetEnvironmentStringsW,
+0042a32a,20,TerminatedCString,WideCharToMultiByte,
+0042a340,10,TerminatedCString,GetCPInfo,
+0042a34c,7,TerminatedCString,GetACP,
+0042a356,9,TerminatedCString,GetOEMCP,
+0042a362,15,TerminatedCString,SetHandleCount,
+0042a374,13,TerminatedCString,GetStdHandle,
+0042a384,12,TerminatedCString,GetFileType,
+0042a392,12,TerminatedCString,HeapDestroy,
+0042a3a0,11,TerminatedCString,HeapCreate,
+0042a3ae,12,TerminatedCString,VirtualFree,
+0042a3bc,10,TerminatedCString,WriteFile,
+0042a3c8,10,TerminatedCString,HeapAlloc,
+0042a3d4,13,TerminatedCString,GetLastError,
+0042a3e4,9,TerminatedCString,ReadFile,
+0042a3f0,15,TerminatedCString,GetProcAddress,
+0042a402,12,TerminatedCString,HeapReAlloc,
+0042a410,9,TerminatedCString,HeapSize,
+0042a41c,12,TerminatedCString,CloseHandle,
+0042a42a,15,TerminatedCString,SetFilePointer,
+0042a43c,13,TerminatedCString,VirtualAlloc,
+0042a44c,28,TerminatedCString,SetUnhandledExceptionFilter,
+0042a46a,13,TerminatedCString,IsBadReadPtr,
+0042a47a,14,TerminatedCString,IsBadWritePtr,
+0042a48a,13,TerminatedCString,IsBadCodePtr,
+0042a49a,13,TerminatedCString,LCMapStringA,
+0042a4aa,13,TerminatedCString,LCMapStringW,
+0042a4ba,15,TerminatedCString,GetStringTypeA,
+0042a4cc,15,TerminatedCString,GetStringTypeW,
+0042a4de,13,TerminatedCString,LoadLibraryA,
+0042a4ee,13,TerminatedCString,SetStdHandle,
+0042a4fe,17,TerminatedCString,FlushFileBuffers,
+0042a512,12,TerminatedCString,CreateFileA,
+0042a520,13,TerminatedCString,SetEndOfFile,
+0042a530,15,TerminatedCString,CompareStringA,
+0042a542,15,TerminatedCString,CompareStringW,
+0042a554,24,TerminatedCString,SetEnvironmentVariableA,
+0042a56c,13,TerminatedCString,KERNEL32.dll,
+0042a57c,17,TerminatedCString,DispatchMessageA,
+0042a590,17,TerminatedCString,TranslateMessage,
+0042a5a4,13,TerminatedCString,PeekMessageA,
+0042a5b4,10,TerminatedCString,SetCursor,
+0042a5c0,15,TerminatedCString,DefWindowProcA,
+0042a5d2,16,TerminatedCString,PostQuitMessage,
+0042a5e4,17,TerminatedCString,GetSystemMetrics,
+0042a5f8,12,TerminatedCString,LoadCursorA,
+0042a606,11,TerminatedCString,ShowCursor,
+0042a614,13,TerminatedCString,SetCursorPos,
+0042a624,13,TerminatedCString,GetCursorPos,
+0042a634,12,TerminatedCString,MessageBoxA,
+0042a642,13,TerminatedCString,PostMessageA,
+0042a652,14,TerminatedCString,MessageBoxExA,
+0042a662,11,TerminatedCString,ShowWindow,
+0042a670,13,TerminatedCString,UpdateWindow,
+0042a680,16,TerminatedCString,CreateWindowExA,
+0042a692,15,TerminatedCString,RegisterClassA,
+0042a6a4,10,TerminatedCString,LoadIconA,
+0042a6b0,17,TerminatedCString,GetAsyncKeyState,
+0042a6c4,9,TerminatedCString,SetTimer,
+0042a6d0,10,TerminatedCString,KillTimer,
+0042a6dc,9,TerminatedCString,SetFocus,
+0042a6e8,13,TerminatedCString,EnableWindow,
+0042a6f8,9,TerminatedCString,GetFocus,
+0042a704,10,TerminatedCString,ReleaseDC,
+0042a710,10,TerminatedCString,DrawTextA,
+0042a71c,6,TerminatedCString,GetDC,
+0042a724,14,TerminatedCString,GetClientRect,
+0042a734,14,TerminatedCString,GetWindowRect,
+0042a744,15,TerminatedCString,GetWindowTextA,
+0042a756,13,TerminatedCString,SendMessageA,
+0042a766,17,TerminatedCString,UnregisterClassA,
+0042a77a,14,TerminatedCString,SetClassLongA,
+0042a78a,15,TerminatedCString,SetWindowLongA,
+0042a79c,14,TerminatedCString,DestroyWindow,
+0042a7ac,12,TerminatedCString,GetWindowDC,
+0042a7ba,15,TerminatedCString,InvalidateRect,
+0042a7cc,13,TerminatedCString,RedrawWindow,
+0042a7dc,12,TerminatedCString,FlashWindow,
+0042a7ea,8,TerminatedCString,SetRect,
+0042a7f4,15,TerminatedCString,GetWindowLongA,
+0042a806,16,TerminatedCString,CallWindowProcA,
+0042a818,12,TerminatedCString,GetKeyState,
+0042a826,9,TerminatedCString,EndPaint,
+0042a832,11,TerminatedCString,BeginPaint,
+0042a83e,11,TerminatedCString,USER32.dll,
+0042a84c,10,TerminatedCString,SetBkMode,
+0042a858,11,TerminatedCString,SetBkColor,
+0042a866,13,TerminatedCString,SetTextColor,
+0042a876,13,TerminatedCString,SelectObject,
+0042a886,9,TerminatedCString,TextOutA,
+0042a892,9,TerminatedCString,SetPixel,
+0042a89e,9,TerminatedCString,GetPixel,
+0042a8aa,22,TerminatedCString,GetTextExtentPoint32A,
+0042a8c2,12,TerminatedCString,ExtTextOutA,
+0042a8d0,12,TerminatedCString,CreateFontA,
+0042a8de,13,TerminatedCString,DeleteObject,
+0042a8ee,15,TerminatedCString,GetStockObject,
+0042a900,17,TerminatedCString,CreateSolidBrush,
+0042a912,10,TerminatedCString,GDI32.dll,
+0042a91e,13,TerminatedCString,GetUserNameA,
+0042a92c,13,TerminatedCString,ADVAPI32.dll,
+0042a93c,21,TerminatedCString,DirectDrawEnumerateA,
+0042a954,17,TerminatedCString,DirectDrawCreate,
+0042a966,10,TerminatedCString,DDRAW.dll,
+0042a972,22,TerminatedCString,DirectSoundEnumerateA,
+0042a98a,18,TerminatedCString,DirectSoundCreate,
+0042a99c,11,TerminatedCString,DSOUND.dll,
+0042a9a8,13,TerminatedCString,smackw32.DLL,
+0042b040,6,string,Video,00401000
+0042b054,50,string,"T_ARRAY : init  %-16.16s %-16.16s[%d] (no alloc)
+",004011a0;0040d680;0040f980;004187f0;004194a0;00419620
+0042b088,42,string,"T_ARRAY : deleting %-16.16s %-16.16s[%d]
+",004011a0;00401290;0040137e;0040d680;0040d7a0;0040d956;0040dc30;0040e030;0040f980;0040fa60;0040fb00;0040fef0;004187f0;004188c0;00418970;00418b90;00418de0;00418e50;004194a0;00419620;004197d0;004199f0;00419c40
+0042b0b4,7,string,m_keys,004011a0
+0042b0bc,10,string,smk_key_t,004011a0
+0042b0c8,21,string," error opening <%s>
+",0040134d
+0042b0e0,11,string,dd_smk.cpp,0040137e
+0042b0ec,48,string, %s(%d) : failed to set directsound for smacker,0040137e
+0042b11c,11,string,dd_smk.cpp,0040137e
+0042b128,48,string, %s(%d) : failed to set directsound for smacker,0040137e
+0042b158,11,string,dd_smk.cpp,00401870
+0042b164,47,string," %s(%d) : not enough free smacker action keys
+",00401870
+0042b194,11,string,dd_smk.cpp,00401870
+0042b1a0,49,string, %s(%d) : (set_smacker_key) Unknow keytype (%d).,00401870
+0042b1d4,42,string,"T_ARRAY : alloc %-16.16s %-16.16s[%d] ok
+",00401448;0040d956;0040fb7d;00418e50;004194a0;00419620
+0042b200,63,string," %s(%d) : T_ARRAY::free_all %s[%d] of type %s not initialized
+",00401520;00401820
+0042b240,38,string,c:\libraries\win3dlib\vcold\array.hpp,00401520;00401780;00401820;00401870;0040dbe0;0040dde0;0040de2c;0040fef0;0040ffe0;00418a30;00418e50;00419620;004198c0
+0042b268,73,string," %s(%d) : T_ARRAY::get_used : illegal index %d, array %s[%d] of type %s
+",00401780;0040dbe0;0040fef0
+0042b2b4,73,string," %s(%d) : T_ARRAY::new array %s[0..%d] of type %s : not enough elements
+",00401870;0040de2c;0040ffe0;00418a30;004198c0
+0042b300,62,string," %s(%d) : T_ARRAY::get_new %s[%d] of type %s not initialized
+",00401870;0040dde0;0040ffe0;00418a30;004198c0
+0042b340,8,string,msg.cpp,00401b20
+0042b348,24,string," %s(%d) : paint rerout
+",00401b20
+0042b360,8,string,msg.cpp,00401b20
+0042b368,27,string," %s(%d) : DESTROY MESSAGE
+",00401b20
+0042b384,8,string,msg.cpp,00401b20
+0042b38c,24,string," %s(%d) : QUIT MESSAGE
+",00401b20
+0042b3a4,8,string,msg.cpp,00401f50
+0042b3ac,76,string, %s(%d) : (set_message_funtion) trying to set unknow message handler (%d),00401f50
+0042b4e0,78,string,request failed because resources (like priority level) were already allocated,00401f90
+0042b530,34,string,specified format is not supported,00401f90
+0042b554,43,string,invalid parameters passed to this function,00401f90
+0042b580,63,string,this function is not valid for the current state of the object,00401f90
+0042b5c0,39,string,no sound driver is installed/available,00401f90
+0042b5e8,35,string,object doesn't support aggregation,00401f90
+0042b60c,54,string,not enough memory free for the direct sound subsystem,00401f90
+0042b644,64,string,caller doesn't have the priority level needed for this function,00401f90
+0042b684,55,string,unitialized error ; call the initialize function first,00401f90
+0042b6bc,44,string,this function is not supported at this time,00401f90
+0042b6e8,19,string,error unidentified,00401f90
+0042b6fc,53,string," %s(%d) : not enough memory to retrieve driver info
+",004020e0
+0042b734,8,string,"%s, %s
+",00402160
+0042b73c,9,string,SB16.VXD,00402160
+0042b748,22,string,"sb16 driver found %d
+",00402160
+0042b768,27,string,"secondary driver found %d
+",00402160
+0042b784,10,string,sound.cpp,004022a0
+0042b790,44,string," %s(%d) : error creating sound buffer (%s)
+",004022a0
+0042b7bc,10,string,sound.cpp,00402377
+0042b7c8,37,string," %s(%d) : error setting format (%s)
+",00402377
+0042b7f0,10,string,sound.cpp,004022a0
+0042b7fc,52,string," %s(%d) : error starting primary sound buffer (%s)
+",004022a0
+0042b830,10,string,sound.cpp,004023e0
+0042b83c,44,string," %s(%d) : error creating sound buffer (%s)
+",004023e0
+0042b868,10,string,sound.cpp,004023e0
+0042b874,37,string," %s(%d) : error setting format (%s)
+",004023e0
+0042b89c,10,string,sound.cpp,004023e0
+0042b8a8,52,string," %s(%d) : error starting primary sound buffer (%s)
+",004023e0
+0042b8dc,12,string,sound.cpp,00402520
+0042b8e8,44,string," %s(%d) : error creating sound buffer (%s)
+",00402520
+0042b914,12,string,sound.cpp,004025e9
+0042b920,44,string," %s(%d) : error creating sound buffer (%s)
+",004025e9
+0042b94c,12,string,sound.cpp,004026c1
+0042b958,48,string," %s(%d) : error creating 3d sound buffer (%s)
+",004026c1
+0042b988,12,string,sound.cpp,004026ef
+0042b994,48,string," %s(%d) : error duplicating sound buffer (%s)
+",004026ef
+0042b9c4,12,string,sound.cpp,00402730
+0042b9d0,52,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",00402730
+0042ba04,12,string,sound.cpp,00402730
+0042ba10,48,string," %s(%d) : getting sound status failed %d (%s)
+",00402730
+0042ba40,12,string,sound.cpp,004027d0
+0042ba4c,52,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",004027d0
+0042ba80,12,string,sound.cpp,004027d0
+0042ba8c,48,string," %s(%d) : getting sound status failed %d (%s)
+",004027d0
+0042babc,12,string,sound.cpp,004027d0
+0042bac8,48,string," %s(%d) : error releasing sound buffer (%s)
+",004027d0
+0042baf8,12,string,sound.cpp,004027d0
+0042bb04,48,string," %s(%d) : error releasing sound buffer (%s)
+",004027d0
+0042bb34,12,string,"%d used %d
+",00402a2f
+0042bb40,12,string,"%d used %d
+",00402a79
+0042bb4c,16,string,"deleting %d
+",00402adb
+0042bb5c,12,string,sound.cpp,00402b60
+0042bb68,48,string," %s(%d) : error releasing sound buffer (%s)
+",00402b60
+0042bb98,22,string,"Using 11025, 8, mono
+",00402c00
+0042bbb0,22,string,"Using 22050, 8, mono
+",00402c00
+0042bbc8,25,string,"Using 22050, 16, stereo
+",00402c00
+0042bbe4,31,string,"Attempting to use sb16 driver
+",00402cac
+0042bc04,10,string,sound.cpp,00402cac
+0042bc10,44,string," %s(%d) : error creating sound object (%s)
+",00402cac
+0042bc3c,41,string,"Attempting to use sb16 driver succesful
+",00402cac
+0042bc68,36,string,"Attempting to use secondary driver
+",00402cac
+0042bc8c,10,string,sound.cpp,00402cac
+0042bc98,44,string," %s(%d) : error creating sound object (%s)
+",00402cac
+0042bcc4,56,string,"Attempting to use secondary (unknown) driver succesful
+",00402cac
+0042bcfc,22,string,"Using default driver
+",00402cac
+0042bd14,10,string,sound.cpp,00402cac
+0042bd20,44,string," %s(%d) : error creating sound object (%s)
+",00402cac
+0042bd4c,40,string,"Default driver init failure : No sound
+",00402cac
+0042bd74,10,string,sound.cpp,00402e14
+0042bd80,45,string," %s(%d) : error setting the coop level (%s)
+",00402e14
+0042bdb0,10,string,sound.cpp,00402e14
+0042bdbc,53,string," %s(%d) : not enough memory to create sound buffers
+",00402e14
+0042bdf4,45,string," %s(%d) : error illegal sound mode selected
+",00402e14
+0042be24,7,string,STEREO,00402e14
+0042be34,37,string,"setting sound format %dHz %dbits %s
+",00402e14
+0042be5c,31,string,"Attempting to use sb16 driver
+",00402f60
+0042be7c,10,string,sound.cpp,00402f60
+0042be88,44,string," %s(%d) : error creating sound object (%s)
+",00402f60
+0042beb4,41,string,"Attempting to use sb16 driver succesful
+",00402f60
+0042bee0,36,string,"Attempting to use secondary driver
+",00402f60
+0042bf04,10,string,sound.cpp,00402f60
+0042bf10,44,string," %s(%d) : error creating sound object (%s)
+",00402f60
+0042bf3c,56,string,"Attempting to use secondary (unknown) driver succesful
+",00402f60
+0042bf74,22,string,"Using default driver
+",00402f60
+0042bf8c,10,string,sound.cpp,00402f60
+0042bf98,44,string," %s(%d) : error creating sound object (%s)
+",00402f60
+0042bfc4,40,string,"Default driver init failure : No sound
+",004030be
+0042bfec,10,string,sound.cpp,004030ef
+0042bff8,45,string," %s(%d) : error setting the coop level (%s)
+",004030ef
+0042c028,10,string,sound.cpp,004030be
+0042c034,53,string," %s(%d) : not enough memory to create sound buffers
+",004030be
+0042c06c,12,string,"sound init
+",004030be
+0042c078,45,string," %s(%d) : error illegal sound mode selected
+",004030be
+0042c0a8,26,string,"setting 3d output format
+",004030be
+0042c0c4,7,string,STEREO,004030be
+0042c0d4,37,string,"setting sound format %dHz %dbits %s
+",004030be
+0042c0fc,17,string,"query interface
+",004030be
+0042c110,10,string,sound.cpp,004030be
+0042c11c,58,string," %s(%d) : could not query interface for 3d listener (%s)
+",004030be
+0042c158,6,string,"done
+",004030be
+0042c160,12,string,sound.cpp,
+0042c16c,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c198,12,string,sound.cpp,
+0042c1a4,72,string," %s(%d) : attempt at setting buffer %d to illegal sound frequency %dHz
+",
+0042c1ec,12,string,sound.cpp,
+0042c1f8,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c228,12,string,sound.cpp,
+0042c234,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c260,12,string,sound.cpp,
+0042c26c,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c29c,12,string,sound.cpp,
+0042c2a8,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c2d4,12,string,sound.cpp,
+0042c2e0,64,string," %s(%d) : attempt at setting buffer %d to illegal volume %dDb
+",
+0042c320,12,string,sound.cpp,
+0042c32c,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c35c,12,string,sound.cpp,
+0042c368,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c394,12,string,sound.cpp,
+0042c3a0,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c3d0,12,string,sound.cpp,
+0042c3dc,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c408,12,string,sound.cpp,
+0042c414,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042c450,12,string,sound.cpp,
+0042c45c,52,string," %s(%d) : attempt at setting buffer %d to pan %dDb
+",
+0042c490,12,string,sound.cpp,
+0042c49c,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c4cc,12,string,sound.cpp,
+0042c4d8,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c504,12,string,sound.cpp,
+0042c510,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042c54c,12,string,sound.cpp,
+0042c558,48,string," %s(%d) : sound buffer index illegal %d (%s)
+",
+0042c588,12,string,sound.cpp,
+0042c594,48,string," %s(%d) : error locking sound buffer (%d) (%s)
+",
+0042c5c4,12,string,sound.cpp,
+0042c5d0,52,string," %s(%d) : error unlocking sound buffer (%d) (%s)
+",
+0042c60c,20,string,"file        : %s
+",
+0042c620,20,string,"bufferlength:%d
+",
+0042c634,20,string,"samplerate  :%d
+",
+0042c65c,28,string,"align       :%d stereo %d
+",
+0042c678,12,string,sound.cpp,
+0042c684,40,string," %s(%d) : error playing sound %d (%s)
+",
+0042c6ac,12,string,sound.cpp,
+0042c6b8,40,string," %s(%d) : error playing sound %d (%s)
+",
+0042c6e0,20,string,"new buffer used %d
+",
+0042c6f4,12,string,sound.cpp,
+0042c700,32,string," %s(%d) : duplicate buffers
+",
+0042c720,20,string,"duplicate used %d
+",
+0042c734,12,string,sound.cpp,
+0042c740,40,string," %s(%d) : error playing sound %d (%s)
+",
+0042c768,20,string,"new buffer used %d
+",
+0042c77c,12,string,sound.cpp,
+0042c788,32,string," %s(%d) : duplicate buffers
+",
+0042c7a8,20,string,"duplicate used %d
+",
+0042c7bc,12,string,sound.cpp,
+0042c7c8,40,string," %s(%d) : error playing sound %d (%s)
+",
+0042c7f0,20,string,"new buffer used %d
+",
+0042c804,12,string,sound.cpp,
+0042c810,32,string," %s(%d) : duplicate buffers
+",
+0042c830,20,string,"duplicate used %d
+",
+0042c844,12,string,sound.cpp,
+0042c850,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c87c,12,string,sound.cpp,
+0042c888,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042c8c4,12,string,sound.cpp,
+0042c8d0,48,string," %s(%d) : error setting sound position %d (%s)
+",
+0042c900,12,string,sound.cpp,
+0042c90c,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c938,12,string,sound.cpp,
+0042c944,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042c980,12,string,sound.cpp,
+0042c98c,48,string," %s(%d) : error setting sound position%d (%s)
+",
+0042c9bc,12,string,sound.cpp,
+0042c9c8,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042c9f4,12,string,sound.cpp,
+0042ca00,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042ca3c,12,string,sound.cpp,
+0042ca48,48,string," %s(%d) : error setting sound velocity %d (%s)
+",
+0042ca78,12,string,sound.cpp,
+0042ca84,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042cab0,12,string,sound.cpp,
+0042cabc,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042caf8,12,string,sound.cpp,
+0042cb04,48,string," %s(%d) : error setting sound velocity %d (%s)
+",
+0042cb34,12,string,sound.cpp,
+0042cb40,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042cb6c,12,string,sound.cpp,
+0042cb78,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042cbb4,12,string,sound.cpp,
+0042cbc0,48,string," %s(%d) : error getting sound position %d (%s)
+",
+0042cbf0,12,string,sound.cpp,
+0042cbfc,44,string," %s(%d) : sound buffer index illegal %d
+",
+0042cc28,12,string,sound.cpp,
+0042cc34,60,string," %s(%d) : type sound buffer %d index illegal for panning 
+",
+0042cc70,12,string,sound.cpp,
+0042cc7c,48,string," %s(%d) : error getting sound position %d (%s)
+",
+0042ccac,12,string,sound.cpp,
+0042ccb8,40,string," %s(%d) : error set listener position
+",
+0042cce0,12,string,sound.cpp,
+0042ccec,40,string," %s(%d) : error set listener position
+",
+0042cd14,12,string,sound.cpp,
+0042cd20,40,string," %s(%d) : error set listener position
+",
+0042cd48,12,string,sound.cpp,
+0042cd54,40,string," %s(%d) : error set listener velocity
+",
+0042cd7c,12,string,sound.cpp,
+0042cd88,40,string," %s(%d) : error getting position (%s)
+",
+0042cdb0,12,string,sound.cpp,
+0042cdbc,40,string," %s(%d) : error getting velocity (%s)
+",
+0042cde4,12,string,sound.cpp,
+0042cdf0,40,string," %s(%d) : error get listener position
+",
+0042ce18,12,string,sound.cpp,
+0042ce24,40,string," %s(%d) : error get listener velocity
+",
+0042ce4c,12,string,sound.cpp,
+0042ce58,44,string," %s(%d) : error set listener orientation
+",
+0042ce84,12,string,sound.cpp,
+0042ce90,44,string," %s(%d) : error set listener orientation
+",
+0042cebc,12,string,sound.cpp,
+0042cec8,44,string," %s(%d) : error set listener orientation
+",
+0042cef4,12,string,sound.cpp,
+0042cf00,44,string," %s(%d) : error set listener orientation
+",
+0042cf2c,12,string,sound.cpp,
+0042cf38,44,string," %s(%d) : error set listener orientation
+",
+0042cf64,12,string,sound.cpp,
+0042cf70,44,string," %s(%d) : error set listener orientation
+",
+0042cf9c,24,string,"new 3d buffer used %d
+",
+0042cfb4,12,string,sound.cpp,
+0042cfc0,40,string," %s(%d) : error playing sound %d (%s)
+",
+0042cfe8,12,string,sound.cpp,
+0042cff4,44,string," %s(%d) : error setting position %d (%s)
+",
+0042d020,12,string,sound.cpp,
+0042d02c,44,string," %s(%d) : error setting position %d (%s)
+",
+0042d058,12,string,sound.cpp,
+0042d064,44,string," %s(%d) : error setting position %d (%s)
+",
+0042d090,12,string,sound.cpp,
+0042d09c,44,string," %s(%d) : error setting position %d (%s)
+",
+0042d0c8,12,string,sound.cpp,
+0042d0d4,56,string," %s(%d) : sound buffer %d type %d was already playing
+",
+0042d10c,24,string,"new 3d buffer used %d
+",
+0042d124,12,string,sound.cpp,
+0042d130,52,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",
+0042d164,12,string,sound.cpp,
+0042d170,48,string," %s(%d) : getting sound status failed %d (%s)
+",
+0042d1a0,12,string,sound.cpp,
+0042d1ac,48,string," %s(%d) : error releasing sound buffer (%s)
+",
+0042d1dc,12,string,dd_surf.cpp,00404e60
+0042d1e8,45,string," %s(%d) : could not create dd2 surface <%s>
+",00404e60
+0042d218,12,string,dd_surf.cpp,00404e60
+0042d224,45,string," %s(%d) : could not create dd2 surface <%s>
+",00404e60
+0042d254,12,string,dd_surf.cpp,00405210
+0042d260,48,string," %s(%d) : error could not attach surface <%s>
+",00405210
+0042d290,12,string,dd_surf.cpp,0040527b
+0042d29c,51,string," %s(%d) : this surface is not a palette surface..
+",0040527b
+0042d2d0,12,string,dd_surf.cpp,0040527b
+0042d2dc,44,string," %s(%d) : error could not set palette <%s>
+",0040527b
+0042d308,12,string,dd_surf.cpp,00405326
+0042d314,39,string," %s(%d) : could not lock surface (%s)
+",00405326
+0042d33c,12,string,dd_surf.cpp,00405360
+0042d348,39,string," %s(%d) : could not lock surface (%s)
+",00405360
+0042d370,12,string,dd_surf.cpp,004053a0
+0042d37c,43,string," %s(%d) : error getting capabilities <%s>
+",004053a0
+0042d3a8,12,string,dd_surf.cpp,004053e0
+0042d3b4,44,string," %s(%d) : error setting SRC color key <%s>
+",004053e0
+0042d3e0,12,string,dd_surf.cpp,00405420
+0042d3ec,44,string," %s(%d) : error getting SRC color key <%s>
+",00405420
+0042d418,12,string,dd_surf.cpp,00405490
+0042d424,48,string," %s(%d) : error setting DEST color key <%s>
+",00405490
+0042d454,12,string,dd_surf.cpp,004054d0
+0042d460,45,string," %s(%d) : error getting DEST color key <%s>
+",004054d0
+0042d490,12,string,dd_surf.cpp,00405540
+0042d49c,31,string," %s(%d) : blitting error <%s>
+",00405540
+0042d4bc,12,string,dd_surf.cpp,00405600
+0042d4c8,31,string," %s(%d) : blitting error <%s>
+",00405600
+0042d4e8,12,string,dd_surf.cpp,004058b1
+0042d4f4,31,string," %s(%d) : blitting error <%s>
+",004058b1
+0042d52c,12,string,dd_surf.cpp,00405989
+0042d538,80,string," %s(%d) : error unrecognized file format <%s> (only support for BMP,PCX,TGA
+",00405989
+0042d5a0,12,string,dd_surf.cpp,00405a31
+0042d5ac,80,string," %s(%d) : error unrecognized file format <%s> (only support for BMP,PCX,TGA
+",00405a31
+0042d5fc,12,string,dd_surf.cpp,00405b30
+0042d608,32,string," %s(%d) : restore error <%s>
+",00405b30
+0042d628,12,string,dd_surf.cpp,00405b90
+0042d634,34,string," %s(%d) : Set Clipper error <%s>
+",00405b90
+0042d659,11,string," Surface
+",
+0042d664,20,string,"------------------
+",00405bd0
+0042d678,17,string," Width     : %d
+",00405bd0
+0042d68c,17,string," Height    : %d
+",00405bd0
+0042d6a0,14,string, Caps      : ,00405bd0
+0042d6b0,16,string, DDSCAPS_ALPHA ,00405bd0
+0042d6c0,22,string, DDSCAPS_ALLOCONLOAD ,00405bd0
+0042d6d8,19,string, DDSCAPS_3DDEVICE ,00405bd0
+0042d6ec,21,string, DDSCAPS_BACKBUFFER ,00405bd0
+0042d704,18,string, DDSCAPS_COMPLEX ,00405bd0
+0042d718,15,string, DDSCAPS_FLIP ,00405bd0
+0042d728,22,string, DDSCAPS_FRONTBUFFER ,00405c9d
+0042d740,18,string, DDSCAPS_HWCODEC ,00405c9d
+0042d754,20,string, DDSCAPS_LIVEVIDEO ,00405c9d
+0042d768,22,string, DDSCAPS_LOCALVIDMEM ,00405c9d
+0042d780,17,string, DDSCAPS_MIPMAP ,00405c9d
+0042d794,16,string, DDSCAPS_MODEX ,00405c9d
+0042d7a4,25,string, DDSCAPS_NONLOCALVIDMEM ,00405c9d
+0042d7c0,25,string, DDSCAPS_OFFSCREENPLAIN ,00405c9d
+0042d7dc,20,string, DDSCAPS_OPTIMIZED ,00405c9d
+0042d7f0,18,string, DDSCAPS_OVERLAY ,00405c9d
+0042d804,16,string, DDSCAPS_OWNDC ,00405c9d
+0042d814,18,string, DDSCAPS_PALETTE ,00405c9d
+0042d828,25,string, DDSCAPS_PRIMARYSURFACE ,00405d98
+0042d844,29,string, DDSCAPS_PRIMARYSURFACELEFT ,00405d98
+0042d864,26,string, DDSCAPS_STANDARDVGAMODE ,00405d98
+0042d880,23,string, DDSCAPS_SYSTEMMEMORY ,00405d98
+0042d898,18,string, DDSCAPS_TEXTURE ,00405d98
+0042d8ac,22,string, DDSCAPS_VIDEOMEMORY ,00405d98
+0042d8c4,20,string, DDSCAPS_VIDEOPORT ,00405d98
+0042d8d8,18,string, DDSCAPS_VISIBLE ,00405d98
+0042d8ec,20,string, DDSCAPS_WRITEONLY ,00405d98
+0042d900,18,string, DDSCAPS_ZBUFFER ,00405d98
+0042d918,18,string," Modex     : Yes
+",00405d98
+0042d92c,18,string," VGA (std) : Yes
+",00405d98
+0042d940,18,string," System    : Yes
+",00405d98
+0042d954,18,string," Video     : Yes
+",00405d98
+0042d968,18,string," Texture   : Yes
+",00405d98
+0042d97c,18,string," ZBuffered : Yes
+",00405d98
+0042d990,18,string," Palettized: Yes
+",00405d98
+0042d9a4,18,string," Alpha     : Yes
+",00405d98
+0042d9b8,18,string," Primary   : Yes
+",00405d98
+0042d9cc,17,string," Src key   : No
+",00405d98
+0042d9e0,20,string," Src key   : %d-%d
+",00405d98
+0042d9f4,17,string," Dest key  : No
+",00405d98
+0042da08,20,string," Dest key  : %d-%d
+",00405d98
+0042da1c,21,string,"
+------------------
+",00405d98
+0042da34,12,string,dd_surf.cpp,00406410
+0042da40,40,string," %s(%d) : error flipping surfaces <%s>
+",00406410
+0042da68,12,string,dd_surf.cpp,00406460
+0042da74,51,string," %s(%d) : this surface is not a palette surface..
+",00406460
+0042daa8,12,string,dd_surf.cpp,00406460
+0042dab4,44,string," %s(%d) : error could not set palette <%s>
+",00406460
+0042dae0,12,string,dd_surf.cpp,0040659e
+0042daec,51,string," %s(%d) : unable to create attached surface (%s).
+",0040659e
+0042db20,12,string,dd_surf.cpp,0040659e
+0042db2c,51,string," %s(%d) : unable to create attached surface (%s).
+",0040659e
+0042db60,12,string,dd_surf.cpp,0040659e
+0042db6c,45,string," %s(%d) : could not create dd2 surface <%s>
+",0040659e
+0042db9c,24,string,<unknown application>,00406a94
+0042dbb5,23,string," Exit sound object
+",
+0042dbcd,15,string," Exit palette
+",
+0042dbdd,15,string," Exit primary
+",
+0042dbed,15,string," Exit object
+",
+0042dbfd,11,string," Exit wnd
+",
+0042dc10,11,string,hwinfo.cpp,00406b50
+0042dc1c,68,string," s(%d) : error attempting to find cdrom before drive list was made
+",00406b50
+0042dc60,11,string,hwinfo.cpp,00406ba0
+0042dc6c,57,string," %s(%d) : error not enough memory to allocate a palette
+",00406ba0
+0042dcb0,18,string,"%s = UNAVAILABLE
+",00406ba0
+0042dcc4,18,string,"%s = UNAVAILABLE
+",00406ba0
+0042dcd8,14,string,"%s = NETWORK
+",00406ba0
+0042dce8,12,string,"%s = CDROM
+",00406ba0
+0042dcf4,10,string,"%s = HDD
+",00406ba0
+0042dd00,10,string,"%s = RAM
+",00406ba0
+0042dd0c,13,string,"%s = FLOPPY
+",00406ba0
+0042dd1c,28,string,"Getting system information
+",00406d30
+0042dd38,20,string,"Computername = %s
+",00406d30
+0042dd4c,16,string,"Username = %s
+",00406d30
+0042dd5c,36,string,"Total Physical Memory     : %d Kb
+",00406d30
+0042dd80,36,string,"Available Physical Memory : %d Kb
+",00406d30
+0042dda4,32,string,"Memory Load (of total)    : %d
+",00406d30
+0042ddc4,28,string,"386 processor installed
+",00406d30
+0042dde0,28,string,"486 processor installed
+",00406d30
+0042ddfc,32,string,"Pentium processor installed
+",00406d30
+0042de1c,32,string,"Unknown processor installed
+",00406d30
+0042de3c,24,string,"Startup = Normal Boot
+",00406d30
+0042de54,28,string,"Startup = Safe Mode Boot
+",00406d30
+0042de70,40,string,"Startup = Safe Mode Boot With Network
+",00406d30
+0042de98,20,string,"Mouse is present
+",00406d30
+0042deac,20,string,"Network is present
+",00406d30
+0042dec0,44,string,"Windows 95 thinks this is a slow machine
+",00406ee9
+0042deec,53,string," %s(%d) : not enough memory to retrieve driver info
+",00406f70
+0042df24,8,string,"%s, %s
+",00406ff0
+0042df34,22,string,"3dfx driver found %d
+",0040706f
+0042df4c,7,string,DD3Dfx,0040706f
+0042df54,25,string,"dd3ddfx driver found %d
+",004070be
+0042df74,35,string,"Righteous dd3ddfx driver found %d
+",004070be
+0042dfa0,27,string,"secondary driver found %d
+",004070be
+0042dfbc,22,string,"using 3dfx driver %d
+",00407190
+0042dfd4,35,string,"using unknown secondary driver %d
+",00407190
+0042dff8,22,string,"using 3dfx driver %d
+",00407190
+0042e010,35,string,"using unknown secondary driver %d
+",00407190
+0042e034,16,string,"mode %d,%d,%d
+",00407260
+0042e044,28,string,"getting screen mode info
+",004072b0
+0042e060,12,string,hwinfo.cpp,004072b0
+0042e06c,48,string," %s(%d) : could not get mode information (%s)
+",004072b0
+0042e09c,32,string,"done getting screen mode info
+",004072b0
+0042e0bc,12,string,hwinfo.cpp,00407308
+0042e0c8,56,string," %s(%d) : illegal mode index, undefined internal mode
+",00407308
+0042e128,10,string,mouse.cpp,00407350
+0042e134,49,string, %s(%d) : (get_mouse_type) mouse not initialised,00407350
+0042e168,10,string,mouse.cpp,00407380
+0042e174,77,string, %s(%d) : (set_mouse_type) Can't change type if mouse is already initialised,00407380
+0042e1c4,10,string,mouse.cpp,00407380
+0042e1d0,50,string, %s(%d) : (set_mouse_type) Unknow mouse type (%d),00407380
+0042e204,10,string,mouse.cpp,004073d0
+0042e210,61,string, %s(%d) : (init_mouse) Unable to load default windows cursor,004073d0
+0042e250,10,string,mouse.cpp,004073d0
+0042e25c,49,string, %s(%d) : (init_mouse) No mouse_anim initialised,004073d0
+0042e290,10,string,mouse.cpp,004073d0
+0042e29c,39,string," %s(%d) : failed to set color key(%s)
+",004073d0
+0042e2c4,12,string,mouse.cpp,004075c0
+0042e2d0,48,string, %s(%d) : (mouse_on) Mouse is not initialised,004075c0
+0042e300,10,string,mouse.cpp,00407600
+0042e30c,47,string, %s(%d) : (mouse_off) Mouse is not initialised,00407600
+0042e33c,12,string,mouse.cpp,00407640
+0042e348,72,string, %s(%d) : (set_mouse_anim) You can't change the windows default mouse,00407640
+0042e390,12,string,mouse.cpp,00407640
+0042e39c,92,string," %s(%d) : (set_mouse_anim) illegal animation for mouse %d (max %d), current animation %d
+",00407640
+0042e3f8,12,string,mouse.cpp,0040769a
+0042e404,92,string," %s(%d) : (set_mouse_anim) illegal frame nr for mouse %d (max %d), current animation %d
+",0040769a
+0042e460,12,string,mouse.cpp,0040769a
+0042e46c,68,string,"%s(%d) : (set_mouse_anim) image %d used, is out side bounds (%d).
+",0040769a
+0042e4b0,12,string,mouse.cpp,0040769a
+0042e4bc,88,string,"%s(%d) : (set_mouse_anim) mouse image (%d) is trying to dereference a NULL pointer.
+",0040769a
+0042e514,12,string,mouse.cpp,0040769a
+0042e520,80,string,"%s(%d) : (set_mouse_anim) mouse anim is to big max. (width: %d, height: %d).
+",0040769a
+0042e570,12,string,mouse.cpp,0040777b
+0042e57c,52,string, %s(%d) : (get_mouse_anim) Mouse is not initialised,0040777b
+0042e5b0,12,string,mouse.cpp,0040777b
+0042e5bc,56,string, %s(%d) : (get_mouse_anim) windows default mouse active,0040777b
+0042e5f4,12,string,mouse.cpp,0040777b
+0042e600,56,string, %s(%d) : (get_mouse_anim) No mouse animation is set,0040777b
+0042e638,12,string,mouse.cpp,00407804
+0042e644,52,string, %s(%d) : (set_mouse_pos) Mouse is not initialised,00407804
+0042e678,10,string,mouse.cpp,00407850
+0042e684,51,string, %s(%d) : (get_mouse_pos) Mouse is not initialised,00407850
+0042e6b8,12,string,mouse.cpp,004078d0
+0042e6c4,56,string, %s(%d) : (set_mouse_hotspot) Mouse is not initialised,004078d0
+0042e6fc,12,string,mouse.cpp,00407904
+0042e708,56,string, %s(%d) : (get_mouse_hotspot) Mouse is not initialised,00407904
+0042e740,10,string,mouse.cpp,00407b94
+0042e74c,129,string," %s(%d) : (store_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407b99
+0042e7d0,10,string,mouse.cpp,00407ac7
+0042e7dc,129,string," %s(%d) : (store_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407ac7
+0042e860,10,string,mouse.cpp,00407950
+0042e86c,129,string," %s(%d) : (store_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407950
+0042e8f0,10,string,mouse.cpp,00407be0
+0042e8fc,131,string," %s(%d) : (restore_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407be0
+0042e980,10,string,mouse.cpp,00407be0
+0042e98c,131,string," %s(%d) : (restore_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407be0
+0042ea10,10,string,mouse.cpp,00407be0
+0042ea1c,131,string," %s(%d) : (restore_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00407be0
+0042eaa0,12,string,mouse.cpp,00407e60
+0042eaac,48,string, %s(%d) : (draw_mouse) Mouse is not initialised,00407e60
+0042eadc,12,string,mouse.cpp,00407e60
+0042eae8,68,string, %s(%d) : (draw_mouse) You can't change the windows default mouse,00407e60
+0042eb2c,12,string,mouse.cpp,00407e60
+0042eb38,52,string, %s(%d) : (draw_mouse) No mouse animation is set,00407e60
+0042eb6c,10,string,mouse.cpp,00407ef0
+0042eb78,48,string, %s(%d) : (draw_mouse) Mouse is not initialised,00407ef0
+0042eba8,10,string,mouse.cpp,00407ef0
+0042ebb4,66,string, %s(%d) : (draw_mouse) You can't change the windows default mouse,00407ef0
+0042ebf8,10,string,mouse.cpp,00407ef0
+0042ec04,49,string, %s(%d) : (draw_mouse) No mouse animation is set,00407ef0
+0042ec38,12,string,mouse.cpp,00407fa0
+0042ec44,52,string, %s(%d) : (handle_mouse) Mouse is not initialised,00407fa0
+0042ee08,10,string,debug.txt,00408060
+0042ee14,20,string,"Releasing screen
+",00408128
+0042ee28,28,string,"Releasing buffer screen
+",00408128
+0042ee44,28,string,"Releasing buffer screen
+",00408128
+0042ee60,24,string,"Releasing dd object
+",00408128
+0042ee78,12,string,"post quit
+",00408128
+0042ee84,9,string,"[%d] %s
+",00408254
+0042ee98,12,string,initlib.cpp,00408378
+0042eea4,68,string, %s(%d) : error predefined screen mode variable is out of bounds,00408378
+0042eee8,12,string,initlib.cpp,00408378
+0042eef4,44,string, %s(%d) : unknown variable (%d) requested,00408378
+0042ef20,12,string,initlib.cpp,00408448
+0042ef2c,44,string, %s(%d) : unknown variable (%d) requested,00408448
+0042ef58,35,string,the object was already initialized,00408490
+0042ef7c,38,string,trying to blit into a clipped surface,00408490
+0042efa4,43,string,Surface cannot be attached to this surface,00408490
+0042efd0,45,string,Surface cannot be detached from this surface,00408490
+0042f000,36,string,windows cannot create any more DC's,00408490
+0042f024,44,string,primary and 3d surfaces can't be duplicated,00408490
+0042f050,69,string,lock access to this (primary) surface is refused without DCI support,00408490
+0042f098,62,string,page lock will not work on primary surfaces or display memory,00408490
+0042f0d8,64,string,page unlock will not work on primary surfaces or display memory,00408490
+0042f118,35,string,clipper is already monitoring hwnd,00408490
+0042f13c,52,string,no source color key is specified for this operation,00408490
+0042f170,34,string,no support is currently available,00408490
+0042f194,42,string,a DC was already created for this surface,00408490
+0042f1c0,53,string,surface is created by a different direct draw device,00408490
+0042f1f8,35,string,direct draw object already created,00408490
+0042f21c,31,string,exclusive mode was already set,00408490
+0042f23c,61,string,an exception was encountered while performing this operation,00408490
+0042f27c,26,string,undefined error condition,00408490
+0042f298,76,string,the height of the provided rect is not a multiple of the required alignment,00408490
+0042f2e4,110,string,cooperative level for HWND already set. It cannot be reset while the process has surfaces or palettes created,00408490
+0042f354,90,string,dd is prevented from restoring state because of subclassing the HWND dd cooperative level,00408490
+0042f3b0,69,string,"this surface was implicitly created, therefore restore is impossible",00408490
+0042f3f8,79,string,primary surface creation request is incompatible with existing primary surface,00408490
+0042f448,49,string,one or more of the capability bits are incorrect,00408490
+0042f47c,46,string,the clip list is not supported by direct draw,00408490
+0042f4ac,27,string,direct draw invalid gui id,00408490
+0042f4c8,26,string,screen mode not supported,00408490
+0042f4e4,27,string,pointer is not a dd object,00408490
+0042f500,31,string,one or more invalid parameters,00408490
+0042f520,24,string,pixel format is invalid,00408490
+0042f538,47,string,the position of the overlay is no longer legal,00408490
+0042f568,34,string,the provided rectangle is invalid,00408490
+0042f58c,41,string,surface type incompatible with operation,00408490
+0042f5b8,49,string,one or more surfaces of the dd object are locked,00408490
+0042f5ec,59,string,there is more data available than the buffer size can hold,00408490
+0042f628,40,string,no 3-d hardware or emulation is present,00408490
+0042f650,74,string,"surface does not use an 8 bit palette, while the requested operation does",00408490
+0042f69c,45,string,hardware does not support alpha acceleration,00408490
+0042f6cc,31,string,no blitter hardware is present,00408490
+0042f6ec,27,string,clip list is not available,00408490
+0042f708,49,string,no direct draw object is attached to the surface,00408490
+0042f73c,67,string,no color conversion hardware is available to support the operation,00408490
+0042f780,48,string,the surface does not currently have a color key,00408490
+0042f7b0,46,string,no colorkey hardware to support the operation,00408490
+0042f7e0,76,string,the setcooperativelevel must be called before attempting to create anything,00408490
+0042f82c,40,string,no DC has been created for this surface,00408490
+0042f854,54,string,no direct draw raster operation hardware is available,00408490
+0042f88c,75,string,hardware only dd objects not allowed; driver does not support any hardware,00408490
+0042f8d8,68,string,direct draw support is not possible with the current display driver,00408490
+0042f91c,58,string,there is no software emulation for the requested function,00408490
+0042f958,44,string,exclusive mode necessary for this operation,00408490
+0042f984,57,string,(hardware) flipping of visible surfaces is not supported,00408490
+0042f9c0,18,string,no gdi is present,00408490
+0042f9d4,95,string,"clipper notification requires a window handle, or set the hwnd as the coop level window handle",00408490
+0042fa34,57,string,(hardware) no mipmap texture mapping hardware is present,00408490
+0042fa70,54,string,no mirroring hardware is available for this operation,00408490
+0042faa8,74,string,the GetOverlayPosition is called on a overlay without using UpdateOverlay,00408490
+0042faf4,58,string,no overlay hardware is available to support the operation,00408490
+0042fb30,45,string,there was no palette attached to the surface,00408490
+0042fb60,59,string,there is no hardware support for 16- or 256 color palettes,00408490
+0042fb9c,54,string,no appropriate raster operation hardware is available,00408490
+0042fbd4,60,string,no rotation hardware is available to support this operation,00408490
+0042fc10,62,string,no stretching hardware is available to support this operation,00408490
+0042fc50,55,string,the operation requires a 4bit palette for this surface,00408490
+0042fc88,44,string,the operation requires a 4bit index palette,00408490
+0042fcb4,58,string,an overlay component is called from a non-overlay surface,00408490
+0042fcf0,64,string,no texture mapping hardware is present to support the operation,00408490
+0042fd30,65,string,an attempt has been made to flip a surface that can't be flipped,00408490
+0042fd74,29,string,requested item was not found,00408490
+0042fd94,74,string,directdraw object that was create by CoCreateInstance was not initialized,00408490
+0042fde0,60,string,an attempt was made to unlock a surface that was not locked,00408490
+0042fe1c,76,string,an attempt was made to page unlock a surface with no outstanding page locks,00408490
+0042fe68,54,string,the surface being used is not a palette based surface,00408490
+0042fea0,54,string,no vsync hardware available to support this operation,00408490
+0042fed8,57,string,(hardware) no hardware support for zbuffering is present,00408490
+0042ff14,49,string,hardware does not support z ordering of overlays,00408490
+0042ff48,62,string,hardware needed for this operation has already been allocated,00408490
+0042ff88,31,string,application out of free memory,00408490
+0042ffa8,32,string,application out of video memory,00408490
+0042ffc8,43,string,hardware does not support clipped overlays,00408490
+0042fff4,54,string,not more than one color may be active on this overlay,00408490
+0043002c,46,string,GetOverlayPosition called on a hidden overlay,00408490
+0043005c,36,string,palette is locked by another thread,00408490
+00430080,46,string,application already created a primary surface,00408490
+004300b0,46,string,region is too small for GetClipperList method,00408490
+004300e0,52,string,this surface is already attached to another surface,00408490
+00430114,53,string,this surface is already dependent of another surface,00408490
+0043014c,41,string,access to surface denied by other thread,00408490
+00430178,54,string,access to this surface is refused because is obscured,00408490
+004301b0,38,string,the requested surface is not attached,00408490
+004301d8,48,string,the height requested by DirectDraw is too large,00408490
+00430208,71,string,the size requested by DirectDraw is too large. Width and height are ok,00408490
+00430250,47,string,the width requested by DirectDraw is too large,00408490
+00430280,48,string,access to surface denied because memory is gone,00408490
+004302b0,27,string,operation is not supported,00408490
+004302cc,59,string,the FourCC format requested is not supported by DirectDraw,00408490
+00430308,72,string,the bitmask in the pixelformat requested is not supported by DirectDraw,00408490
+00430350,45,string,display is currently in an unsuppported mode,00408490
+00430380,30,string,vertical blank is in progress,00408490
+004303a0,29,string,the video port is not active,00408490
+004303c0,35,string,previous blit is still in progress,00408490
+004303e4,38,string,surface was created in different mode,00408490
+0043040c,41,string,the provided rectangle was not x-aligned,00408490
+00430438,19,string,unidentified error,00408490
+0043044c,12,string,surface.cpp,00408b00
+00430458,39,string," %s(%d) : could not lock surface (%s)
+",00408b00
+00430480,12,string,surface.cpp,00408b70
+0043048c,40,string," %s(%d) : could not lock surface (%s)
+",00408b70
+004304b4,12,string,surface.cpp,00408bd4
+004304c0,44,string," %s(%d) : unidentified focus error (%d).
+",00408bd4
+004304ec,12,string,surface.cpp,00408bd4
+004304f8,40,string," %s(%d) : could not lock surface (%s)
+",00408bd4
+00430520,12,string,surface.cpp,00408cb8
+0043052c,44,string," %s(%d) : unidentified focus error (%d).
+",00408cb8
+00430558,12,string,surface.cpp,00408cb8
+00430564,40,string," %s(%d) : could not lock surface (%s)
+",00408cb8
+0043058c,12,string,surface.cpp,00408db0
+00430598,39,string," %s(%d) : could not lock surface (%s)
+",00408db0
+004305c0,12,string,surface.cpp,00408e30
+004305cc,40,string," %s(%d) : could not lock surface (%s)
+",00408e30
+004305f4,12,string,surface.cpp,00408ea1
+00430600,44,string," %s(%d) : unidentified focus error (%d).
+",00408ea1
+0043062c,12,string,surface.cpp,00408f21
+00430638,44,string," %s(%d) : could not unlock surface (%s)
+",00408f21
+00430664,12,string,surface.cpp,00408f50
+00430670,41,string," %s(%d) : could not unlock surface (%s)
+",00408f50
+0043069c,12,string,surface.cpp,00408fa0
+004306a8,44,string," %s(%d) : could not unlock surface (%s)
+",00408fa0
+004306d4,12,string,surface.cpp,00409030
+004306e0,41,string," %s(%d) : could not create surface (%s)
+",00409030
+0043070c,12,string,surface.cpp,004090b0
+00430718,44,string," %s(%d) : could not create surface (%s)
+",004090b0
+00430744,12,string,surface.cpp,004090b0
+00430750,40,string," %s(%d) : could not get surface2(%s)
+",004090b0
+00430778,12,string,surface.cpp,00409170
+00430784,44,string," %s(%d) : could not create surface (%s)
+",00409170
+004307b0,12,string,surface.cpp,00409200
+004307bc,44,string," %s(%d) : could not create surface (%s)
+",00409200
+004307e8,12,string,surface.cpp,00409200
+004307f4,40,string," %s(%d) : could not get surface2(%s)
+",00409200
+0043081c,12,string,surface.cpp,004092c0
+00430828,44,string," %s(%d) : could not create surface (%s)
+",004092c0
+00430854,12,string,surface.cpp,
+00430860,44,string," %s(%d) : could not create surface (%s)
+",
+0043088c,12,string,surface.cpp,
+00430898,40,string," %s(%d) : could not get surface2(%s)
+",
+004308c0,12,string,surface.cpp,
+004308cc,44,string," %s(%d) : could not create surface (%s)
+",
+004308f8,12,string,surface.cpp,
+00430904,44,string," %s(%d) : could not create surface (%s)
+",
+00430930,12,string,surface.cpp,
+0043093c,40,string," %s(%d) : could not get surface2(%s)
+",
+00430964,12,string,surface.cpp,
+00430970,44,string," %s(%d) : could not create surface (%s)
+",
+0043099c,12,string,surface.cpp,
+004309a8,44,string," %s(%d) : could not create surface (%s)
+",
+004309d4,12,string,surface.cpp,
+004309e0,40,string," %s(%d) : could not get surface2(%s)
+",
+00430a08,12,string,surface.cpp,
+00430a14,44,string," %s(%d) : could not create surface (%s)
+",
+00430a40,12,string,surface.cpp,
+00430a4c,44,string," %s(%d) : could not create surface (%s)
+",
+00430a78,12,string,surface.cpp,
+00430a84,40,string," %s(%d) : could not get surface2(%s)
+",
+00430aac,20,string,"get surface desc
+",
+00430ac0,12,string,surface.cpp,
+00430acc,48,string," %s(%d) : could not get desc of surface (%s)
+",
+00430afc,12,string,surface.cpp,
+00430b08,48,string," %s(%d) : could not get desc of surface (%s)
+",
+00430b38,12,string,surface.cpp,
+00430b44,44,string," %s(%d) : unidentified focus error (%d).
+",
+00430b70,12,string,initlib.cpp,
+00430b7c,32,string, %s(%d) : blitting error (%s).,
+00430b9c,12,string,initlib.cpp,
+00430ba8,32,string, %s(%d) : blitting error (%s).,
+00430bc8,12,string,initlib.cpp,
+00430bd4,32,string, %s(%d) : blitting error (%s).,
+00430bf4,12,string,initlib.cpp,
+00430c00,32,string, %s(%d) : blitting error (%s).,
+00430c20,12,string,initlib.cpp,
+00430c2c,32,string, %s(%d) : blitting error (%s).,
+00430c4c,12,string,initlib.cpp,
+00430c58,32,string, %s(%d) : blitting error (%s).,
+00430c78,12,string,"creating
+",
+00430c84,12,string,initlib.cpp,
+00430c90,52,string, %s(%d) : could not create primary surface (%s).,
+00430cc4,12,string,initlib.cpp,
+00430cd0,52,string," %s(%d) : could not create dd2 surface for screen
+",
+00430d04,12,string,"locking
+",
+00430d10,16,string,"locking inter
+",
+00430d20,16,string,"locking done
+",
+00430d30,24,string,"getting pixel format
+",
+00430d48,12,string,initlib.cpp,
+00430d54,40,string," %s(%d) : failed to set color key(%s)
+",
+00430d7c,16,string,"back screen
+",
+00430d8c,12,string,initlib.cpp,
+00430d98,52,string, %s(%d) : unable to create attached surface (%s).,
+00430dcc,12,string,initlib.cpp,
+00430dd8,52,string, %s(%d) : unable to create attached surface (%s).,
+00430e0c,24,string,"back screen locking
+",
+00430e24,28,string,"back screen locking done
+",
+00430e40,16,string,"back screen
+",
+00430e50,12,string,initlib.cpp,
+00430e5c,52,string, %s(%d) : unable to create attached surface (%s).,
+00430e90,28,string,"back screen locking done
+",
+00430eac,12,string,initlib.cpp,
+00430eb8,40,string," %s(%d) : failed to set color key(%s)
+",
+00430ee0,12,string,initlib.cpp,
+00430eec,52,string, %s(%d) : query interface for surface 1 ptr (%s).,
+00430f20,12,string,initlib.cpp,
+00430f2c,40,string," %s(%d) : failed to set color key(%s)
+",
+00430f54,20,string,"init palette done
+",
+00430f68,24,string,"release buffer screen
+",
+00430f80,24,string,"release back screen
+",
+00430f98,28,string,"release primary surface
+",
+00430fb4,24,string,"*** init xvgalib ***
+",
+00430fcc,24,string,"failure to make window
+",
+00430fe4,16,string,"window defined
+",
+00430ff4,36,string,"starting direct draw driver search
+",
+00431018,20,string,"Finished search
+",
+0043102c,28,string,"create direct draw object
+",
+00431048,12,string,initlib.cpp,
+00431054,44,string, %s(%d) : could not create dd object (%s).,
+00431080,24,string,"set cooperative level
+",
+00431098,12,string,initlib.cpp,
+004310a4,48,string, %s(%d) : could not set cooperative level (%s).,
+004310d4,12,string,initlib.cpp,
+004310e0,52,string, %s(%d) : could not query interface dd object (%s).,
+00431114,24,string,"could not find mode
+",
+0043112c,28,string,"set display mode %dx%dx%d
+",
+00431148,12,string,initlib.cpp,
+00431154,44,string, %s(%d) : could not set display mode (%s).,
+00431180,16,string,"screen update
+",
+00431190,12,string,"init input
+",
+0043119c,16,string,"system info
+",
+004311ac,24,string,"*** init xvgalib ***
+",
+004311c4,24,string,"failure to make window
+",
+004311dc,16,string,"window defined
+",
+004311ec,36,string,"starting direct draw driver search
+",
+00431210,20,string,"Finished search
+",
+00431224,28,string,"create direct draw object
+",
+00431240,12,string,initlib.cpp,
+0043124c,44,string, %s(%d) : could not create dd object (%s).,
+00431278,24,string,"set cooperative level
+",
+00431290,12,string,initlib.cpp,
+0043129c,48,string, %s(%d) : could not set cooperative level (%s).,
+004312cc,12,string,initlib.cpp,
+004312d8,52,string, %s(%d) : could not query interface dd object (%s).,
+0043130c,24,string,"could not find mode
+",
+00431324,28,string,"set display mode %dx%dx%d
+",
+00431340,12,string,initlib.cpp,
+0043134c,44,string, %s(%d) : could not set display mode (%s).,
+00431378,16,string,"screen update
+",
+00431388,12,string,"init input
+",
+00431394,16,string,"system info
+",
+004313a4,12,string,initlib.cpp,
+004313b0,68,string, %s(%d) : error predefined screen mode variable is out of bounds,
+004313f4,12,string,initlib.cpp,
+00431400,36,string," %s(%d) : mode is not available
+",
+00431424,24,string,"Setting display mode
+",
+0043143c,32,string,"Setting display mode: %dx%dx%d
+",
+0043145c,12,string,initlib.cpp,
+00431468,44,string, %s(%d) : could not set display mode (%s).,
+00431494,28,string,"Setting display mode done
+",
+004314b0,12,string,initlib.cpp,
+004314bc,44,string, %s(%d) : could not set display mode (%s).,
+004314e8,11,string,dd_pal.cpp,0040ac30
+004314f4,43,string," %s(%d) : could not create a palette (%s)
+",0040ac30
+00431520,11,string,dd_pal.cpp,0040ad1b
+0043152c,52,string," %s(%d) : the surface is not initialized correctly
+",0040ad1b
+00431560,11,string,dd_pal.cpp,0040ad1b
+0043156c,42,string," %s(%d) : could not set the palette (%s)
+",0040ad1b
+00431598,11,string,dd_pal.cpp,0040ad70
+004315a4,43,string," %s(%d) : illegal palette base entry (%d)
+",0040ad70
+004315d0,11,string,dd_pal.cpp,0040ad70
+004315dc,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0040ad70
+0043161c,11,string,dd_pal.cpp,0040ad70
+00431628,38,string," %s(%d) : could not set entries (%s)
+",0040ad70
+00431650,11,string,dd_pal.cpp,0040ae10
+0043165c,43,string," %s(%d) : illegal palette base entry (%d)
+",0040ae10
+00431688,11,string,dd_pal.cpp,0040ae10
+00431694,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0040ae10
+004316d4,11,string,dd_pal.cpp,0040aea0
+004316e0,43,string," %s(%d) : illegal palette base entry (%d)
+",0040aea0
+0043170c,11,string,dd_pal.cpp,0040aea0
+00431718,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0040aea0
+00431758,12,string,dd_pal.cpp,0040af40
+00431764,40,string," %s(%d) : palette was not initialized
+",0040af40
+0043178c,12,string,dd_pal.cpp,0040af40
+00431798,44,string," %s(%d) : illegal palette base entry (%d)
+",0040af40
+004317c4,12,string,dd_pal.cpp,0040af40
+004317d0,64,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0040af40
+00431810,12,string,dd_pal.cpp,0040af40
+0043181c,40,string," %s(%d) : could not get entries (%s)
+",0040af40
+00431844,12,string,dd_pal.cpp,0040affc
+00431850,40,string," %s(%d) : palette was not initialized
+",0040affc
+00431878,12,string,dd_pal.cpp,0040affc
+00431884,44,string," %s(%d) : illegal palette base entry (%d)
+",0040affc
+004318b0,12,string,dd_pal.cpp,0040affc
+004318bc,64,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0040affc
+004318fc,12,string,dd_pal.cpp,0040affc
+00431908,36,string," %s(%d) : illegal flag value %d
+",0040affc
+0043192c,48,string,(keyispressed) illegal device requested (%d),0040b130
+0043195c,12,string,timer.cpp,0040b1b2
+00431968,68,string," %s(%d) : error not enough memory to allocate timer place holders
+",0040b1b2
+004319ac,20,string,"timer init ok = %d
+",0040b1b2
+004319c0,12,string,timer.cpp,0040b250
+004319cc,68,string," %s(%d) : trying to reference uninitialized timer place holders
+",0040b250
+00431a10,12,string,timer.cpp,0040b2b6
+00431a1c,68,string," %s(%d) : trying to reference uninitialized timer place holders
+",0040b2b6
+00431a60,12,string,timer.cpp,0040b2b6
+00431a6c,48,string," %s(%d) : out of timer place holders max=%d
+",0040b2b6
+00431a9c,16,string,"timer set = %d
+",0040b2b6
+00431ab8,10,string,forms.cpp,0040b4a0
+00431ac4,66,string, %s(%d) : (dispatch_form_message) Unused control type found (%d) ,0040b4fa
+00431b08,10,string,forms.cpp,0040b590
+00431b14,79,string, %s(%d) : (set_control_state) control doesn't existed (%d) nmbofcontrols (%d) ,0040b590
+00431b64,10,string,forms.cpp,0040b590
+00431b70,46,string, %s(%d) : (set_control_state) No active from ,0040b590
+00431ba0,10,string,forms.cpp,0040b590
+00431bac,73,string, %s(%d) : (set_control_state) areabutton control's can't have focus (%d),0040b590
+00431bf8,12,string,forms.cpp,0040b6a0
+00431c04,76,string, %s(%d) : (enable_control) control doesn't existed (%d) nmbofcontrols (%d) ,0040b6a0
+00431c50,12,string,forms.cpp,0040b6a0
+00431c5c,44,string, %s(%d) : (enable_control) No active from ,0040b6a0
+00431c88,12,string,forms.cpp,0040b720
+00431c94,80,string, %s(%d) : (disable_control) control doesn't existed (%d) nmbofcontrols (%d) ,0040b720
+00431ce4,12,string,forms.cpp,0040b720
+00431cf0,44,string, %s(%d) : (disable_control) No active from ,0040b720
+00431d1c,12,string,forms.cpp,0040b7b0
+00431d28,76,string, %s(%d) : (focus_control) control doesn't existed (%d) nmbofcontrols (%d) ,0040b7b0
+00431d74,12,string,forms.cpp,0040b7b0
+00431d80,44,string, %s(%d) : (focus_control) No active from ,0040b7b0
+00431dac,10,string,forms.cpp,0040b830
+00431db8,79,string, %s(%d) : (draw_control_text) control doesn't existed (%d) nmbofcontrols (%d) ,0040b830
+00431e08,10,string,forms.cpp,0040b940
+00431e14,79,string, %s(%d) : (draw_control_text) control doesn't existed (%d) nmbofcontrols (%d) ,0040b940
+00431e64,10,string,forms.cpp,0040b940
+00431e70,99,string, %s(%d) : (draw_control_text) trying to print text with illegal img font (not loaded) control (%d),0040b940
+00431ed4,10,string,forms.cpp,0040bb50
+00431ee0,70,string, %s(%d) : (draw_control_text) invalid text type (%d) for control (%d),0040bb50
+00431f28,10,string,forms.cpp,0040bbe0
+00431f34,70,string, %s(%d) : (draw_control_text) invalid text type (%d) for control (%d),0040bbe0
+00431f7c,10,string,forms.cpp,0040bc50
+00431f88,38,string,%s(%d) : control illegal frame image.,0040bc50
+00431fb0,10,string,forms.cpp,0040bca0
+00431fbc,94,string, %s(%d) : (check_control_position) upper left corner is off screen control (%d) x (%d) y (%d),0040bca0
+0043201c,10,string,forms.cpp,0040bca0
+00432028,99,string," %s(%d) : (check_control_position) width or height is negative or zero, control (%d) w (%d) h (%d)",0040bca0
+0043208c,10,string,forms.cpp,0040bca0
+00432098,113,string, %s(%d) : (check_control_position) lower rigth corner is off screen control (%d) w (%d) h (%d) w+x (%d) h+y (%d),0040bca0
+0043210c,10,string,forms.cpp,0040bd60
+00432118,88,string, %s(%d) : (get_previous_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,0040bd60
+00432170,10,string,forms.cpp,0040bdd0
+0043217c,84,string, %s(%d) : (get_next_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,0040bdd0
+004321d0,10,string,forms.cpp,0040be50
+004321dc,64,string, %s(%d) : (get_old_control_state) control doesn't existed (%d) ,0040be50
+0043221c,10,string,forms.cpp,0040bea0
+00432228,58,string, %s(%d) : (get_control_type) control doesn't existe (%d) ,0040bea0
+00432264,10,string,forms.cpp,0040bef0
+00432270,60,string, %s(%d) : (get_control_state) control doesn't existed (%d) ,0040bef0
+004322ac,10,string,forms.cpp,0040bf40
+004322b8,56,string, %s(%d) : (get_control_x) control doesn't existed (%d) ,0040bf40
+004322f0,10,string,forms.cpp,0040bf90
+004322fc,56,string, %s(%d) : (get_control_x) control doesn't existed (%d) ,0040bf90
+00432334,10,string,forms.cpp,0040bfe0
+00432340,56,string, %s(%d) : (get_control_y) control doesn't existed (%d) ,0040bfe0
+00432378,10,string,forms.cpp,0040c030
+00432384,59,string, %s(%d) : (get_control_index) window isn't a control (%d) ,0040c030
+004323c0,10,string,forms.cpp,0040c080
+004323cc,61,string, %s(%d) : (get_control_pointer) window isn't a control (%d) ,0040c080
+0043240c,10,string,forms.cpp,0040c0e0
+00432418,68,string, %s(%d) : (get_control_pointer) control doesn't exist (%d) max.(%d),0040c0e0
+0043245c,12,string,forms.cpp,0040c120
+00432468,80,string, %s(%d) : (call_help_function) control doesn't existed (%d) nmbofcontrols (%d) ,0040c120
+004324b8,12,string,forms.cpp,0040c120
+004324c4,60,string, %s(%d) : (destroy_form) Unused control type found (%d) ,0040c120
+00432500,12,string,forms.cpp,0040c1c0
+0043250c,60,string, %s(%d) : (destroy_form) Unused control type found (%d) ,0040c1c0
+00432548,12,string,forms.cpp,0040c260
+00432554,60,string, %s(%d) : (destroy_form) Unused control type found (%d) ,0040c260
+00432590,10,string,forms.cpp,0040c360
+0043259c,67,string, %s(%d) : (check_form_key_pressed) Unused control type found (%d) ,0040c360
+004325e0,12,string,forms.cpp,0040c550
+004325ec,52,string, %s(%d) : (handle_form) No active from to handle ,0040c550
+00432620,12,string,fileio.cpp,0040c5f3
+0043262c,68,string," %s(%d) : warning : double call to init_fileio potential error.
+",0040c5f3
+00432674,12,string,fileio.cpp,0040c5f3
+00432680,32,string,%s(%d) : could not open <%s>,0040c5f3
+004326a0,12,string,fileio.cpp,0040c5f3
+004326ac,32,string,%s(%d) : could not open <%s>,0040c5f3
+004326cc,12,string,fileio.cpp,0040c5f3
+004326d8,60,string," %s(%d) : error not enough memory to allocate a file list
+",0040c5f3
+00432714,12,string,fileio.cpp,0040c5f3
+00432720,44,string," %s(%d) : error while reading file list
+",0040c5f3
+00432750,12,string,fileio.cpp,0040c5f3
+0043275c,32,string,%s(%d) : could not open <%s>,0040c5f3
+00432784,8,string,Grootte,0040c5f3
+0043278c,8,string,Bestand,0040c5f3
+00432794,16,string," %-*.*s %-*.*s
+",0040c5f3
+004327a4,52,string,------------------------------------------------,0040c5f3
+004327d8,8,string,"%-*.*s
+",0040c5f3
+004327e0,14,string," %-*.*s %-*d
+",0040c5f3
+004327f0,14,string," %-*.*s %-*d
+",0040c5f3
+00432800,52,string,------------------------------------------------,0040c5f3
+00432834,8,string,"%-*.*s
+",0040c5f3
+0043283c,11,string,fileio.cpp,0040c910
+00432848,31,string,%s(%d) : null ptr assignment !,0040c910
+00432868,11,string,fileio.cpp,0040c910
+00432874,45,string,%s(%d) : fseeking past end or begin of file!,0040c910
+004328a4,11,string,fileio.cpp,0040c910
+004328b0,44,string,"%s(%d) : fseeking past end file! (%d,%d,%d)",0040c910
+004328dc,11,string,fileio.cpp,0040c910
+004328e8,29,string,"%s(%d) : illegal fseek cmd.
+",0040c910
+00432908,12,string,fileio.cpp,0040ca70
+00432914,32,string,%s(%d) : null ptr assignment !,0040ca70
+00432934,12,string,fileio.cpp,0040ca70
+00432940,52,string,%s(%d) : attempt at reading unopened file length,0040ca70
+00432978,11,string,fileio.cpp,0040cb00
+00432984,34,string," %s(%d)  : file open failed [%s]
+",0040cb00
+004329a8,11,string,fileio.cpp,0040cb00
+004329b4,37,string," %s(%d)  : file open succeeded [%s]
+",0040cb00
+004329e0,11,string,fileio.cpp,0040cbbf
+004329ec,34,string," %s(%d)  : file open failed [%s]
+",0040cbbf
+00432a10,11,string,fileio.cpp,0040cbbf
+00432a1c,37,string," %s(%d)  : file open succeeded [%s]
+",0040cbbf
+00432a44,11,string,fileio.cpp,0040cbbf
+00432a50,56,string," %s(%d)  : file open succeeded [%s] %d/%d pos %d %d %d
+",0040cbbf
+00432a88,11,string,fileio.cpp,0040cc70
+00432a94,31,string,%s(%d) : null ptr assignment !,0040cc70
+00432ab4,11,string,fileio.cpp,0040cc70
+00432ac0,23,string," %s(%d)  : file close
+",0040cc70
+00432ad8,11,string,fileio.cpp,0040cc70
+00432ae4,41,string, %s(%d) : unopened resource file access!,0040cc70
+00432b10,12,string,fileio.cpp,0040cd19
+00432b1c,40,string," %s(%d) : failure to free file list
+",0040cd19
+00432b44,10,string,dd_pf.cpp,0040d000
+00432b50,31,string," %s(%d) : get pixel format %s
+",0040d000
+00432b70,10,string,dd_pf.cpp,0040d2c6
+00432b7c,40,string," %s(%d) : unknown pixelformat error %d
+",0040d2c6
+00432ba6,18,string," Pixel Format
+",
+00432bb8,22,string," -------------------
+",0040d401
+00432bd0,14,string,  Flags    : ,0040d401
+00432be0,10,string,DDPF_RGB ,0040d401
+00432bec,12,string,DDPF_ALPHA ,0040d43b
+00432bf8,18,string,DDPF_ALPHAPIXELS ,0040d43b
+00432c0c,17,string,DDPF_COMPRESSED ,0040d43b
+00432c20,13,string,DDPF_FOURCC ,0040d43b
+00432c30,22,string,DDPF_PALETTEINDEXED1 ,0040d43b
+00432c48,22,string,DDPF_PALETTEINDEXED2 ,0040d43b
+00432c60,22,string,DDPF_PALETTEINDEXED4 ,0040d43b
+00432c78,22,string,DDPF_PALETTEINDEXED8 ,0040d43b
+00432c90,24,string,DDPF_PALETTEINDEXEDTO8 ,0040d43b
+00432ca8,15,string,DDPF_RGBTOYUV ,0040d43b
+00432cb8,10,string,DDPF_YUV ,0040d43b
+00432cc4,14,string,DDPF_ZBUFFER ,0040d43b
+00432cd4,14,string,DDPF_ZPIXELS ,0040d43b
+00432ce8,14,string,  Format   : ,0040d43b
+00432cf8,12,string,"Palettized
+",0040d560
+00432d04,8,string,"[RGBA]
+",0040d597
+00432d0c,26,string,"  RGBA     : %d:%d:%d:%d
+",0040d597
+00432d28,7,string,"[RGB]
+",0040d597
+00432d30,23,string,"  RGB      : %d:%d:%d
+",0040d597
+00432d48,24,string,"  ZBuffer  : (%d Bits)
+",0040d597
+00432d60,14,string,"  Compressed
+",0040d597
+00432d70,18,string,"  YUV      : Yes
+",0040d597
+00432d84,18,string,"  FOURCC   : Yes
+",0040d597
+00432d98,22,string," -------------------
+",0040d597
+00432db0,11,string,m_surfaces,0040d680
+00432dbc,9,string,lp_c_dds,0040d680
+00432dc9,31,string," Direct Draw Object Creation
+",
+00432de8,11,string,dd_obj.cpp,0040d8a7
+00432df4,43,string, %s(%d) : could not create dd object (%s).,0040d8a7
+00432e20,11,string,dd_obj.cpp,0040d905
+00432e2c,52,string, %s(%d) : could not query interface dd object (%s).,0040d905
+00432e60,11,string,dd_obj.cpp,0040da30
+00432e6c,45,string," %s(%d) : resolution %dX%dX%d not available
+",0040da30
+00432e9d,35,string," Setting Display Mode %dX%dX%d
+",
+00432ec0,11,string,dd_obj.cpp,0040db10
+00432ecc,73,string," %s(%d) : ?error? setting display mode <%s> trying again width bpp = 16
+",0040db10
+00432f18,11,string,dd_obj.cpp,0040db10
+00432f24,43,string," %s(%d) : error setting display mode <%s>
+",0040db10
+00432f51,31,string," Direct Draw Object Released
+",
+00432f70,11,string,dd_obj.cpp,0040dcf0
+00432f7c,39,string," %s(%d) : error creating surface <%s>
+",0040dcf0
+00432fa4,11,string,dd_obj.cpp,0040dd54
+00432fb0,48,string," %s(%d) : error creating direct3d object <%s>
+",0040dd54
+00432fe0,11,string,dd_obj.cpp,0040dd9a
+00432fec,51,string," %s(%d) : error creating direct draw palette <%s>
+",0040dd9a
+00433021,31,string, Setting Cooperative Level : ,
+00433040,15,string, ALLOW_REBOOT ,0040ded0
+00433050,12,string, EXCLUSIVE ,0040ded0
+0043305c,15,string, ALLOW_MODE_X ,0040ded0
+0043306c,13,string, FULLSCREEN ,0040df1e
+0043307c,9,string, NORMAL ,0040df1e
+00433088,20,string, NO_WINDOW_CHANGES ,0040df1e
+004330a0,11,string,dd_obj.cpp,0040df1e
+004330ac,48,string," %s(%d) : error setting cooperative level <%s>
+",0040df1e
+004330dc,11,string,dd_obj.cpp,0040dfa0
+004330e8,31,string," %s(%d) : create clipper <%s>
+",0040dfa0
+00433108,11,string,dd_obj.cpp,0040dfa0
+00433114,31,string," %s(%d) : create clipper <%s>
+",0040dfa0
+00433134,11,string,dd_pcx.cpp,0040e1f0
+00433140,34,string," %s(%d) : error reading pcx <%s>
+",0040e1f0
+00433166,22,string," Loading PCX <%s>
+",
+0043317c,18,string,"   Width    : %d
+",0040e1f0
+00433190,18,string,"   Height   : %d
+",0040e1f0
+004331a4,11,string,dd_pcx.cpp,0040e3a0
+004331b0,36,string," %s(%d) : could not open pcx <%s>
+",0040e3a0
+004331d4,11,string,dd_pcx.cpp,0040e3a0
+004331e0,36,string," %s(%d) : error reading pcx <%s>
+",0040e3a0
+00433206,22,string," Loading PCX <%s>
+",
+0043321c,20,string,"   Width    : %d
+",0040e3a0
+00433230,20,string,"   Height   : %d
+",0040e3a0
+00433244,11,string,dd_pcx.cpp,0040e650
+00433250,36,string," %s(%d) : could not open pcx <%s>
+",0040e650
+00433274,11,string,dd_tga.cpp,0040e6f0
+00433280,40,string," %s(%d) : could not open TGA file <%s>
+",0040e6f0
+004332aa,18,string," TGA File <%s>
+",
+004332c0,16,string," width   : %d
+",
+004332d4,16,string," height  : %d
+",
+004332e8,16,string," bpp     : %d
+",
+004332f8,11,string,dd_tga.cpp,0040e6f0
+00433304,40,string," %s(%d) : TGA is not 24/32 bit <%s>
+",0040e6f0
+0043332c,11,string,dd_tga.cpp,0040e6f0
+00433338,52,string," %s(%d) : blit_tga could not initialize surface
+",0040e6f0
+0043336c,11,string,dd_tga.cpp,0040ea49
+00433378,40,string," %s(%d) : could not open TGA file <%s>
+",0040ea49
+004333a2,18,string," TGA File <%s>
+",
+004333b8,16,string," width   : %d
+",
+004333cc,16,string," height  : %d
+",
+004333e0,16,string," bpp     : %d
+",
+004333f0,11,string,dd_tga.cpp,0040ea49
+004333fc,40,string," %s(%d) : TGA is not 24/32 bit <%s>
+",0040ea49
+00433424,11,string,dd_tga.cpp,0040ea49
+00433430,36,string," %s(%d) : surface is not created
+",0040ea49
+00433454,11,string,dd_tga.cpp,0040ecd0
+00433460,40,string," %s(%d) : could not open TGA file <%s>
+",0040ecd0
+0043348a,18,string," TGA File <%s>
+",
+004334a0,16,string," width   : %d
+",
+004334b4,16,string," height  : %d
+",
+004334c8,16,string," bpp     : %d
+",
+004334d8,11,string,dd_tga.cpp,0040ed7a
+004334e4,40,string," %s(%d) : TGA is not 24/32 bit <%s>
+",0040ed7a
+0043350c,11,string,dd_tga.cpp,0040efda
+00433518,40,string," %s(%d) : could not open TGA file <%s>
+",0040efda
+00433540,11,string,dd_bmp.cpp,0040f070
+0043354c,36,string, %s(%d) : could not open BMP <%s>.,0040f070
+00433572,22,string," Loading BMP <%s>
+",
+00433588,20,string,"   Width     : %d
+",0040f0d6
+0043359c,20,string,"   Height    : %d
+",0040f0d6
+004335b0,20,string,"   Bpp       : %d
+",0040f0d6
+004335c4,11,string,dd_bmp.cpp,0040f0d6
+004335d0,36,string," %s(%d) : not a 24 bit bmp <%s>
+",0040f0d6
+004335f4,11,string,dd_bmp.cpp,0040f0d6
+00433600,40,string," %s(%d) : illegal width BMP <%s> %d
+",0040f0d6
+00433628,11,string,dd_bmp.cpp,0040f19d
+00433634,40,string," %s(%d) : illegal height BMP <%s> %d
+",0040f19d
+0043365c,11,string,dd_bmp.cpp,0040f19d
+00433668,36,string," %s(%d) : error blitting bmp <%s>
+",0040f19d
+0043368c,11,string,dd_bmp.cpp,0040f377
+00433698,36,string, %s(%d) : could not open BMP <%s>.,0040f377
+004336be,22,string," Loading BMP <%s>
+",
+004336d4,20,string,"   Width     : %d
+",0040f377
+004336e8,20,string,"   Height    : %d
+",0040f377
+004336fc,20,string,"   Bpp       : %d
+",0040f377
+00433710,11,string,dd_bmp.cpp,0040f377
+0043371c,36,string," %s(%d) : not a 24 bit bmp <%s>
+",0040f377
+00433740,11,string,dd_bmp.cpp,0040f377
+0043374c,40,string," %s(%d) : illegal width BMP <%s> %d
+",0040f377
+00433774,11,string,dd_bmp.cpp,0040f377
+00433780,40,string," %s(%d) : illegal height BMP <%s> %d
+",0040f377
+004337a8,11,string,dd_bmp.cpp,0040f377
+004337b4,36,string," %s(%d) : error loading bmp <%s>
+",0040f377
+004337d8,11,string,dd_bmp.cpp,0040f600
+004337e4,36,string, %s(%d) : could not open BMP <%s>.,0040f600
+0043380a,22,string," Loading BMP <%s>
+",
+00433820,20,string,"   Width     : %d
+",0040f65c
+00433834,20,string,"   Height    : %d
+",0040f65c
+00433848,20,string,"   Bpp       : %d
+",0040f65c
+0043385c,11,string,dd_bmp.cpp,0040f65c
+00433868,36,string," %s(%d) : not a 24 bit bmp <%s>
+",0040f65c
+0043388c,11,string,dd_bmp.cpp,0040f65c
+00433898,40,string," %s(%d) : illegal width BMP <%s> %d
+",0040f65c
+004338c0,11,string,dd_bmp.cpp,0040f65c
+004338cc,40,string," %s(%d) : illegal height BMP <%s> %d
+",0040f65c
+004338f4,11,string,dd_bmp.cpp,0040f65c
+00433900,36,string," %s(%d) : error creating bmp <%s>
+",0040f65c
+00433924,11,string,dd_bmp.cpp,0040f78c
+00433930,36,string," %s(%d) : error creating bmp <%s>
+",0040f78c
+00433954,11,string,dd_bmp.cpp,0040f8ea
+00433960,36,string, %s(%d) : could not open BMP <%s>.,0040f8ea
+00433984,10,string,m_buffers,0040f980
+00433990,13,string,lp_c_ds_buff,0040f980
+004339a1,31,string," Direct Sound Object Creation
+",
+004339c0,11,string,ds_obj.cpp,0040fb00
+004339cc,43,string, %s(%d) : could not create dd object (%s).,0040fb00
+004339f8,11,string,ds_obj.cpp,0040fc00
+00433a04,44,string," %s(%d) : error creating sound buffer (%s)
+",0040fc00
+00433a30,12,string,ds_obj.cpp,0040fce2
+00433a3c,44,string," %s(%d) : error creating sound buffer (%s)
+",0040fce2
+00433a68,12,string,ds_obj.cpp,0040fce2
+00433a74,40,string," %s(%d) : error setting format (%s)
+",0040fce2
+00433a9f,33,string," Direct Sound Object : re-init
+",
+00433ac2,22,string," Setting Coop Level
+",
+00433ad8,8,string,Stereo,0040fd66
+00433aea,42,string," Setting Output Format %dHz %dBits %s
+",
+00433b16,18,string," Status is OK
+",
+00433b2a,46,string," Deleting all registered buffers %d of %d
+",
+00433b59,31,string," Direct Sound Object Released
+",
+00433b78,11,string,ds_obj.cpp,004100a0
+00433b84,104,string," %s(%d) : trying to set coop level twice for direct sound object (object is already created correctly)
+",004100a0
+00433bf0,32,string, Setting Cooperative Level to ,
+00433c10,15,string, WRITEPRIMARY ,004100a0
+00433c20,12,string, EXCLUSIVE ,004100a0
+00433c2c,11,string, PRIORITY ,004100a0
+00433c38,9,string, NORMAL ,004100a0
+00433c48,11,string,ds_obj.cpp,004100a0
+00433c54,48,string," %s(%d) : error setting cooperative level <%s>
+",004100a0
+00433c84,11,string,dd_wnd.cpp,00410270
+00433c90,45,string," %s(%d) : could not register wnd class <%s>
+",00410270
+00433cc0,11,string,dd_wnd.cpp,004102f0
+00433ccc,47,string," %s(%d) : could not unregister wnd class <%s>
+",004102f0
+00433cfc,11,string,dd_wnd.cpp,00410360
+00433d08,54,string," %s(%d) : error illegal window variable reference %d
+",00410360
+00433d40,11,string,dd_wnd.cpp,00410460
+00433d4c,41,string," %s(%d) : failure to create window <%s>
+",00410460
+00433d78,20,string,<unknown wnd title>,00410550
+00433d8d,31,string," Registring Window Class <%s>
+",
+00433dac,6,string,arial,00410560
+00433db4,22,string,"  Failed to get font
+",00410560
+00433dcd,23,string," Window <%s> Created
+",
+00433de5,23,string," Window <%s> Released
+",
+00433dfc,11,string,dd_wnd.cpp,00410710
+00433e08,41,string," %s(%d) : could not retrieve client HDC
+",00410710
+00433e34,11,string,dd_wnd.cpp,0041075d
+00433e40,41,string," %s(%d) : could not retrieve window HDC
+",0041075d
+00433e6c,28,string,"   error loading font <%s>
+",00410840
+00433e88,37,string," %s(%d) : string is not initialised
+",004102f0;00410460;00410560;00410690;00410b40;00410c90;00419a61;00419b3c;00419ce0;00419f32;00419fa1;0041a060;0041a110;0041a171;0041a1f0;0041a2e1
+00433eb0,34,string,c:\libraries\win95lib\vcold\str.h,004102f0;00410460;00410560;00410690;00410b40;00410c90;00419a61;00419b3c;00419ce0;00419f32;00419fa1;0041a060;0041a110;0041a171;0041a1f0;0041a2e1
+00433ed4,8,string,str.cpp,00410a80
+00433edc,43,string," %s(%d) : assignment to a nul size string
+",00410a80
+00433f08,8,string,str.cpp,00410a80
+00433f10,33,string," %s(%d) : unknown string status
+",00410a80
+00433f34,8,string,str.cpp,00410b40
+00433f3c,49,string," %s(%d) : error assignment to a nul size string
+",00410b40
+00433f70,8,string,str.cpp,00410b40
+00433f78,33,string," %s(%d) : unknown string status
+",00410b40
+00433f9c,8,string,str.cpp,00410c30
+00433fa4,48,string," %s(%d) : this string has not been initialised
+",00410c30
+00433fd4,8,string,str.cpp,00410c30
+00433fdc,42,string," %s(%d) : out of bounds error %d [0..%d]
+",00410c30
+00434008,8,string,str.cpp,00410c90
+00434010,52,string," %s(%d) : error assignment to a nul size string
+",00410c90
+00434044,8,string,str.cpp,00410c90
+0043404c,36,string," %s(%d) : unknown string status
+",00410c90
+00434070,8,string,str.cpp,00410e30
+00434078,49,string," %s(%d) : error assignment to a nul size string
+",00410e30
+004340ac,8,string,str.cpp,00410e30
+004340b4,33,string," %s(%d) : unknown string status
+",00410e30
+004340d8,12,string,pformat.cpp,0041101b
+004340e4,44,string," %s(%d) : error getting hdc of screen (%s)
+",0041101b
+00434110,12,string,pformat.cpp,00411060
+0043411c,44,string," %s(%d) : error getting hdc of screen (%s)
+",00411060
+00434148,12,string,pformat.cpp,004110c2
+00434154,44,string," %s(%d) : error getting hdc of screen (%s)
+",004110c2
+00434180,12,string,pformat.cpp,00411160
+0043418c,44,string," %s(%d) : error getting hdc of screen (%s)
+",00411160
+004341b8,12,string,pformat.cpp,00411291
+004341c4,40,string," %s(%d) : could not set color key (%s)
+",00411291
+004341ec,12,string,pformat.cpp,00411310
+004341f8,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",00411310
+00434230,12,string,pformat.cpp,00411310
+0043423c,70,string,"%s (%d): Translation from 24 bits to 8 bit palettized not supported.
+",00411310
+00434284,12,string,pformat.cpp,00411460
+00434290,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",00411460
+004342c8,19,string,"not yet supported
+",00411460
+004342dc,20,string,"not yet supported
+",
+004342f0,12,string,pformat.cpp,00411610
+004342fc,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",00411610
+00434334,19,string,"not yet supported
+",00411610
+00434348,12,string,pformat.cpp,00411610
+00434354,60,string,"%s (%d): Translation from 24 bits to % bits not supported.
+",00411610
+00434390,20,string,"not yet supported
+",
+004343a4,12,string,pformat.cpp,004117e0
+004343b0,44,string, %s(%d) : unable to get pixelformat (%s).,004117e0
+004343dc,16,string," RGB: %d:%d:%d
+",004119ae
+00434400,64,string," %s(%d) : illegal mem image array index %d (max=%d) (xsize)
+",00411a0e
+00434440,56,string," %s(%d) : get xsize of mem image while not initialized
+",00411a0e
+00434478,44,string," %s(%d) : suspect illegal image xsize %d
+",00411a0e
+004344a4,64,string," %s(%d) : illegal mem image array index %d (max=%d) (ysize)
+",00411a8e
+004344e4,56,string," %s(%d) : get ysize of mem image while not initialized
+",00411aba
+0043451c,44,string," %s(%d) : suspect illegal image ysize %d
+",00411aba
+00434548,60,string," %s(%d) : illegal mem image array index %d (max=%d) (mx)
+",00411b06
+00434584,56,string," %s(%d) : get mx of mem image while not initialized
+",00411b06
+004345bc,60,string," %s(%d) : illegal mem image array index %d (max=%d) (my)
+",00411b65
+004345f8,56,string," %s(%d) : get my of mem image while not initialized
+",00411b65
+00434630,12,string,sprite.cpp,00411c8b
+0043463c,36,string," %s(%d) : illegal sprite index %d
+",00411c8b
+00434660,12,string,sprite.cpp,00411c8b
+0043466c,40,string," %s(%d) : illegal mem image index %d
+",00411c8b
+00434694,12,string,sprite.cpp,00411cf2
+004346a0,36,string," %s(%d) : illegal sprite index %d
+",00411cf2
+004346c4,12,string,sprite.cpp,00411cf2
+004346d0,40,string," %s(%d) : illegal mem image index %d
+",00411cf2
+004346f8,12,string,sprite.cpp,00411df0
+00434704,52,string," %s(%d) : alloc_mem_images : unkown alloc type %d
+",00411df0
+00434738,11,string,sprite.cpp,00411f20
+00434744,51,string," %s(%d) : index out of mem_image array failure %d
+",00411f20
+00434778,11,string,sprite.cpp,00411f20
+00434784,41,string," %s(%d) : illegal mem_xsize ( %d ) = %d
+",00411f20
+004347b0,11,string,sprite.cpp,00411f20
+004347bc,41,string," %s(%d) : illegal mem_ysize ( %d ) = %d
+",00411f20
+004347e8,11,string,sprite.cpp,00411f20
+004347f4,51,string," %s(%d) : error illegal mem image size %d (%d,%d)
+",00411f20
+00434828,11,string,sprite.cpp,00412050
+00434834,39,string," %s(%d) : failed to set color key(%s)
+",00412050
+0043485c,11,string,sprite.cpp,00411f20
+00434868,51,string," %s(%d) : illegal alloc type %d for mem image #%d
+",00411f20
+0043489c,12,string,sprite.cpp,004120e0
+004348a8,52,string," %s(%d) : index out of mem_image array failure %d
+",004120e0
+004348dc,12,string,sprite.cpp,004120e0
+004348e8,52,string," %s(%d) : illegal alloc type %d for mem image #%d
+",004120e0
+0043491c,12,string,sprite.cpp,00412194
+00434928,52,string," %s(%d) : index out of mem_image array failure %d
+",00412194
+0043495c,11,string,sprite.cpp,00412200
+00434968,51,string," %s(%d) : index out of mem_image array failure %d
+",00412200
+0043499c,11,string,sprite.cpp,00412270
+004349a8,51,string," %s(%d) : index out of mem_image array failure %d
+",00412270
+004349e4,11,string,sprite.cpp,0041234a
+004349f0,57,string,%s(%d) : index file seek error (probably wrong index %d),0041234a
+00434a2c,23,string,"converting to 16 bits
+",0041234a
+00434a44,23,string,"converting to 24 bits
+",0041234a
+00434a5c,31,string,"converting 24 bits to 16 bits
+",0041234a
+00434a7c,9,string,"pf none
+",0041234a
+00434a88,28,string,"starting to show images 2
+",004127cf
+00434aa4,20,string,"done show images
+",004127cf
+00434abc,24,string,"%s maxmemimages = %d
+",00412874
+00434ad4,24,string,"%s allocating images
+",00412874
+00434aec,24,string,"%s allocating image %d
+",00412874
+00434b04,28,string,"%s allocating images done
+",00412a49
+00434b28,16,string,clipblit.cpp,00412d50
+00434b38,40,string, %s(%d) : illegal clipping limit top x.,00412d50
+00434b60,16,string,clipblit.cpp,00412d50
+00434b70,40,string, %s(%d) : illegal clipping limit top y.,00412d50
+00434b98,16,string,clipblit.cpp,00412d50
+00434ba8,44,string, %s(%d) : illegal clipping limit bottom x.,00412d50
+00434bd4,16,string,clipblit.cpp,00412d50
+00434be4,44,string, %s(%d) : illegal clipping limit bottom y.,00412d50
+00434c10,16,string,clipblit.cpp,0041309e
+00434c20,32,string, %s(%d) : blitting error (%s).,0041309e
+00434c40,16,string,clipblit.cpp,00413112
+00434c50,32,string, %s(%d) : blitting error (%s).,00413112
+00434c70,16,string,clipblit.cpp,0041300d
+00434c80,32,string, %s(%d) : blitting error (%s).,0041300d
+00434ca0,16,string,clipblit.cpp,00412ea7
+00434cb0,32,string, %s(%d) : blitting error (%s).,00412ea7
+00434cd0,16,string,clipblit.cpp,00412f3a
+00434ce0,32,string, %s(%d) : blitting error (%s).,00412f3a
+00434d00,16,string,clipblit.cpp,00412ea7
+00434d10,32,string, %s(%d) : blitting error (%s).,00412ea7
+00434d30,16,string,clipblit.cpp,00412ec8
+00434d40,44,string," %s(%d) : unidentified focus error (%d).
+",00412ec8
+00434d6c,16,string,clipblit.cpp,004135ad
+00434d7c,32,string, %s(%d) : blitting error (%s).,004135b2
+00434d9c,16,string,clipblit.cpp,00413567
+00434dac,32,string, %s(%d) : blitting error (%s).,0041356c
+00434dcc,16,string,clipblit.cpp,0041350c
+00434ddc,32,string, %s(%d) : blitting error (%s).,00413511
+00434dfc,16,string,clipblit.cpp,00413248
+00434e0c,32,string, %s(%d) : blitting error (%s).,00413248
+00434e2c,16,string,clipblit.cpp,00413248
+00434e3c,32,string, %s(%d) : blitting error (%s).,00413248
+00434e5c,16,string,clipblit.cpp,00413248
+00434e6c,32,string, %s(%d) : blitting error (%s).,00413248
+00434e8c,16,string,clipblit.cpp,00413488
+00434e9c,32,string, %s(%d) : blitting error (%s).,0041348d
+00434ebc,16,string,clipblit.cpp,00413429
+00434ecc,32,string, %s(%d) : blitting error (%s).,0041342e
+00434eec,16,string,clipblit.cpp,004133df
+00434efc,32,string, %s(%d) : blitting error (%s).,004133e4
+00434f1c,16,string,clipblit.cpp,00413228
+00434f2c,44,string," %s(%d) : unidentified focus error (%d).
+",00413228
+00434f58,16,string,clipblit.cpp,004135c7
+00434f68,44,string," %s(%d) : unidentified focus error (%d).
+",004135c7
+00434f94,16,string,clipblit.cpp,004135c7
+00434fa4,36,string," %s(%d) : no clipping limit set
+",004135c7
+00434fc8,16,string,clipblit.cpp,004135c7
+00434fd8,44,string," %s(%d) : unidentified focus error (%d).
+",004135c7
+00435004,16,string,clipblit.cpp,0041381f
+00435014,36,string," %s(%d) : no clipping limit set
+",0041381f
+00435038,13,string,clipblit.cpp,00413970
+00435048,34,string," %s(%d) : illegal array index %d
+",00413970
+0043506c,13,string,clipblit.cpp,00413970
+0043507c,45,string," %s(%d) : blt with unallocated mem image %d
+",00413970
+004350ac,13,string,clipblit.cpp,00413970
+004350bc,42,string," %s(%d) : unidentified focus error (%d).
+",00413970
+004350e8,13,string,clipblit.cpp,00413970
+004350f8,33,string," %s(%d) : no clipping limit set
+",00413970
+0043511c,13,string,clipblit.cpp,00413970
+0043512c,42,string," %s(%d) : unidentified focus error (%d).
+",00413970
+00435158,13,string,clipblit.cpp,00413970
+00435168,33,string," %s(%d) : no clipping limit set
+",00413970
+0043518c,13,string,clipblit.cpp,00413d98
+0043519c,29,string," %s(%d) : had to restore %d
+",00413d98
+004351bc,13,string,clipblit.cpp,00413f7c
+004351cc,96,string," %s(%d) : set mem image (%d) to screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00413f81
+0043522c,13,string,clipblit.cpp,00413ec2
+0043523c,101,string," %s(%d) : set mem image (%d) to back screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00413ec2
+004352a4,13,string,clipblit.cpp,00413e28
+004352b4,103,string," %s(%d) : set mem image (%d) to buffer screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00413e28
+0043531c,13,string,clipblit.cpp,00413fa0
+0043532c,34,string," %s(%d) : illegal array index %d
+",00413fa0
+00435350,13,string,clipblit.cpp,00413fa0
+00435360,45,string," %s(%d) : blt with unallocated mem image %d
+",00413fa0
+00435390,13,string,clipblit.cpp,0041402e
+004353a0,33,string," %s(%d) : no clipping limit set
+",0041402e
+004353c4,59,string," %s(%d) : illegal character index %d (max=%d)
+clipblit.cpp",00414160
+00435400,13,string,clipblit.cpp,00414160
+00435410,33,string," %s(%d) : no clipping limit set
+",00414160
+00435434,13,string,clipblit.cpp,00414160
+00435444,29,string," %s(%d) : had to restore %d
+",00414160
+00435464,13,string,clipblit.cpp,00414160
+00435474,96,string," %s(%d) : set mem image (%d) to screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00414160
+004354d4,13,string,clipblit.cpp,00414160
+004354e4,101,string," %s(%d) : set mem image (%d) to back screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00414160
+0043554c,13,string,clipblit.cpp,004143d1
+0043555c,103,string," %s(%d) : set mem image (%d) to buffer screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",004143d1
+004355c4,60,string," %s(%d) : illegal character index %d (max=%d)
+clipblit.cpp",00414540
+00435600,16,string,clipblit.cpp,00414540
+00435610,32,string," %s(%d) : had to restore %d
+",00414540
+00435630,16,string,clipblit.cpp,00414540
+00435640,96,string," %s(%d) : set mem image (%d) to screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00414540
+004356a0,16,string,clipblit.cpp,00414540
+004356b0,104,string," %s(%d) : set mem image (%d) to back screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00414540
+00435718,16,string,clipblit.cpp,00414540
+00435728,104,string," %s(%d) : set mem image (%d) to buffer screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00414540
+00435790,16,string,clipblit.cpp,00414806
+004357a0,72,string, %s(%d) : DDError: blt_surf_2_surf : getting source surface desc (%s).,00414806
+004357e8,16,string,clipblit.cpp,00414878
+004357f8,72,string, %s(%d) : DDError: blt_surf_2_surf : getting dest surface desc (%s).,00414878
+00435840,16,string,clipblit.cpp,00414878
+00435850,48,string, %s(%d) : blt_surf_2_surf blitting error (%s).,00414878
+004358fc,9,string,help.cpp,00414a5a
+00435908,40,string," %s(%d) : failed to set color key(%s)
+",00414a5a
+00435930,9,string,help.cpp,00414d61
+0043593c,36,string, %s(%d) : help grid blitting error,00414d61
+00435960,9,string,help.cpp,00414b70
+0043596c,36,string, %s(%d) : help grid blitting error,00414b70
+00435990,9,string,help.cpp,00414b70
+0043599c,36,string, %s(%d) : help grid blitting error,00414b70
+004359c0,9,string,help.cpp,00414dac
+004359cc,56,string, %s(%d) : (play_help) empty form or no form is active ,00414dac
+00435a04,9,string,help.cpp,00414dac
+00435a10,52,string, %s(%d) : (play_help) illegal form index found (%d),00414dac
+00435a44,9,string,help.cpp,00414f82
+00435a50,60,string, %s(%d) : (set_help_key) No free key availible max. : %d.,00414f82
+00435a8c,8,string,pal.cpp,00414fce
+00435a94,60,string," %s(%d) : error not enough memory to allocate a palette
+",00414fce
+00435ad0,8,string,pal.cpp,00414fce
+00435ad8,48,string," %s(%d) : 16 bit screen mode -> ignore palette
+",00414fce
+00435b08,8,string,pal.cpp,00414fce
+00435b10,44,string," %s(%d) : could not create a palette (%s)
+",00414fce
+00435b3c,8,string,pal.cpp,00415115
+00435b44,40,string," %s(%d) : palette was not initialized
+",00415115
+00435b6c,8,string,pal.cpp,00415214
+00435b74,44,string," %s(%d) : could not set the palette (%s)
+",00415214
+00435ba0,8,string,pal.cpp,00415115
+00435ba8,44,string," %s(%d) : could not set the palette (%s)
+",00415115
+00435bd4,8,string,pal.cpp,00415115
+00435bdc,44,string," %s(%d) : could not set the palette (%s)
+",00415115
+00435c08,8,string,pal.cpp,00415115
+00435c10,36,string," %s(%d) : unknown focus defined
+",00415115
+00435c34,8,string,pal.cpp,00415240
+00435c3c,40,string," %s(%d) : palette was not initialized
+",00415240
+00435c64,8,string,pal.cpp,00415240
+00435c6c,44,string," %s(%d) : illegal palette base entry (%d)
+",00415240
+00435c98,8,string,pal.cpp,00415240
+00435ca0,64,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",00415240
+00435ce0,8,string,pal.cpp,00415240
+00435ce8,36,string," %s(%d) : could set entries (%s)
+",00415240
+00435d0c,8,string,pal.cpp,004152f6
+00435d14,40,string," %s(%d) : palette was not initialized
+",004152f6
+00435d3c,8,string,pal.cpp,004152f6
+00435d44,44,string," %s(%d) : illegal palette base entry (%d)
+",004152f6
+00435d70,8,string,pal.cpp,004152f6
+00435d78,64,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",004152f6
+00435db8,8,string,pal.cpp,004152f6
+00435dc0,36,string," %s(%d) : could set entries (%s)
+",004152f6
+00435de4,8,string,pal.cpp,004153b6
+00435dec,40,string," %s(%d) : palette was not initialized
+",004153b6
+00435e14,8,string,pal.cpp,004153b6
+00435e1c,44,string," %s(%d) : illegal palette base entry (%d)
+",004153b6
+00435e48,8,string,pal.cpp,004153b6
+00435e50,64,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",00415430
+00435e90,8,string,pal.cpp,00415430
+00435e98,36,string," %s(%d) : illegal flag value %d
+",00415430
+00435ec7,29,string,"?Joystick invalid params
+",
+00435ee4,25,string,"Joystick invalid params
+",00415508
+00435f00,25,string,"Joystick invalid params
+",00415742
+00435f1c,20,string,"Joystick One Found
+",00415759
+00435f30,15,string,"(1)Xbase : %d
+",00415759
+00435f40,15,string,"(1)Ybase : %d
+",00415759
+00435f50,14,string,"(1)Xmin : %d
+",00415759
+00435f60,14,string,"(1)Xmax : %d
+",00415759
+00435f70,14,string,"(1)Ymin : %d
+",00415759
+00435f80,14,string,"(1)Ymax : %d
+",00415759
+00435f90,24,string,"Joystick invalid param
+",00415759
+00435fa8,20,string,"Joystick Two Found
+",00415759
+00435fbc,15,string,"(2)Xbase : %d
+",00415759
+00435fcc,15,string,"(2)Ybase : %d
+",00415759
+00435fdc,14,string,"(2)Xmin : %d
+",00415759
+00435fec,14,string,"(2)Xmax : %d
+",00415759
+00435ffc,14,string,"(2)Ymin : %d
+",00415759
+0043600c,14,string,"(2)Ymax : %d
+",00415759
+0043601c,52,string,"(set_joystick_keys) invalid joystick number (%d)
+",00415ce1
+00436050,56,string,"(set_joystick_keys) invalid joystick key type. (%d)
+",00415dc8
+00436088,76,string,(set_joystick_sencesibility) invalid percentage must be between 0.05 and 1,
+004360d4,56,string,"(get_joystick_position) invalid joystick number (%d)
+",
+0043610c,16,string,controls.cpp,
+0043611c,64,string, %s(%d) : (add_control_to_list) control is already in use (%d).,
+00436288,12,string,font.cpp,
+00436294,40,string," %s(%d) : unidentified focus error.
+",
+004362bc,12,string,font.cpp,
+004362c8,40,string," %s(%d) : unidentified focus error.
+",
+004362f0,12,string,font.cpp,
+004362fc,32,string," %s(%d) : No Free Font index.
+",
+0043631c,12,string,font.cpp,
+00436328,48,string," %s(%d) : Font index out of bounds max (%d).
+",
+00436358,12,string,font.cpp,
+00436364,44,string," %s(%d) : Font index already in use (%d).
+",
+00436390,12,string,font.cpp,00416e58
+0043639c,36,string," %s(%d) : Font illegal thickness.
+",00416e58
+004363c0,12,string,font.cpp,00416ed0
+004363cc,48,string," %s(%d) : Font index out of bounds max (%d).
+",00416ed0
+004363fc,12,string,font.cpp,00416ed0
+00436408,44,string," %s(%d) : Font index already in use (%d).
+",00416ed0
+00436434,12,string,font.cpp,00416f69
+00436440,48,string," %s(%d) : Font index out of bounds max (%d).
+",00416f69
+00436470,12,string,font.cpp,00416f69
+0043647c,36,string," %s(%d) : Font is not loaded (%d).
+",00416f69
+004364a0,12,string,font.cpp,00416fd2
+004364ac,48,string," %s(%d) : Font index out of bounds max (%d).
+",00416fd2
+004364dc,12,string,font.cpp,00417020
+004364e8,48,string," %s(%d) : Font index out of bounds max (%d).
+",00417020
+00436518,12,string,font.cpp,00417020
+00436524,36,string, %s(%d) : illegal bkmode for font,00417020
+00436548,12,string,font.cpp,00417088
+00436554,48,string," %s(%d) : Font index out of bounds max (%d).
+",00417088
+00436590,12,string,ascii.cpp,004171cb
+0043659c,60,string," %s(%d) : set a ascii set first, before querying its color
+",004171cb
+004365d8,12,string,ascii.cpp,004171f6
+004365e4,60,string," %s(%d) : set a ascii set first, before querying its color
+",004171f6
+00436620,12,string,ascii.cpp,00417226
+0043662c,60,string," %s(%d) : set a ascii set first, before querying its color
+",00417226
+00436668,12,string,ascii.cpp,00417256
+00436674,60,string," %s(%d) : set a ascii set first, before querying its color
+",00417256
+004366b0,12,string,ascii.cpp,00417286
+004366bc,44,string," %s(%d) : illegal character reference %d
+",00417286
+004366e8,12,string,ascii.cpp,00417286
+004366f4,52,string," %s(%d) : character not available in this set %d
+",00417286
+00436728,12,string,ascii.cpp,004172f4
+00436734,44,string," %s(%d) : illegal character reference %d
+",004172f4
+00436760,12,string,ascii.cpp,004172f4
+0043676c,52,string," %s(%d) : character not available in this set %d
+",004172f4
+004367a0,10,string,ascii.cpp,004173f0
+004367ac,41,string," %s(%d) : current ascii set not defined
+",004173f0
+004367d8,10,string,ascii.cpp,004173f0
+004367e4,51,string," %s(%d) : index out of mem_image array failure %d
+",004173f0
+00436818,10,string,ascii.cpp,004173f0
+00436824,53,string," %s(%d) : locking ascii char that is unavailable %d
+",004173f0
+0043685c,10,string,ascii.cpp,004174b0
+00436868,41,string," %s(%d) : current ascii set not defined
+",004174b0
+00436894,10,string,ascii.cpp,004174b0
+004368a0,51,string," %s(%d) : index out of mem_image array failure %d
+",004174b0
+004368d4,10,string,ascii.cpp,004174b0
+004368e0,55,string," %s(%d) : unlocking ascii char that is unavailable %d
+",004174b0
+00436918,16,string,"resetting data
+",00417570
+00436928,20,string,"reading init data
+",00417570
+0043693c,24,string,"reading init data done
+",00417570
+00436954,20,string,"resetting types
+",00417570
+00436968,20,string,"reading char data
+",00417570
+0043697c,20,string,"[%d] not available
+",00417570
+00436990,20,string,"[%d] WEL available
+",00417570
+004369a4,32,string,"creating surface %d (%d,%d)
+",00417570
+004369c4,36,string,"color keying surface %d (%d,%d)
+",00417570
+004369e8,12,string,ascii.cpp,00417570
+004369f4,40,string," %s(%d) : failed to set color key(%s)
+",00417570
+00436a1c,36,string,"Reading data to surface %d (%d,%d)
+",00417570
+00436a40,28,string,"Load_new_ascii_set(%s) 
+",00417f62
+00436a5c,64,string,"	Largest buffer size of character set found, %d of char %d.
+",00417f62
+00436a9c,24,string,"	Importing char data
+",00417f62
+00436ab4,32,string,"		Character [%d] not available
+",00417f62
+00436ad4,28,string,"		Character [%d] available
+",00417f62
+00436af0,32,string,"		Creating surface %d (%d,%d)
+",00417f62
+00436b10,12,string,ascii.cpp,00417f62
+00436b1c,40,string," %s(%d) : failed to set color key(%s)
+",00417f62
+00436b44,36,string,"		Data read to surface %d (%d,%d)
+",00417f62
+00436cf8,15,string,c_dd_mode_info,004187f0
+00436d08,12,string,m_mode_list,004187f0
+00436d14,13,string,dd_enmod.cpp,00418970
+00436d24,40,string," %s(%d) : error during enum modes : %s
+",00418970
+00436d58,10,string,Resolutie,00418c10
+00436d80,85,string,------------------------------------------------------------------------------------,00418c10
+00436dd8,8,string,"%-*.*s
+",00418c10
+00436de0,28,string," %4dx%-5d  %-4d (%d:%d:%d)
+",00418c10
+00436dfc,28,string," %4dx%-5d  %-4d Palettized
+",00418c10
+00436e18,85,string,------------------------------------------------------------------------------------,00418c10
+00436e70,8,string,"%-*.*s
+",00418c10
+00436e79,23,string," Resolution %dX%dX%d
+",
+00436e90,65,string," %s(%d) : T_ARRAY(construction) illegal array size %s %s[0..%d]
+",00418e50;00419620
+00437200,10,string,DDCAPS_3D,00419110;00436edc
+0043720c,31,string,Hardware has 3-D acceleration.,00419110;00436ee0
+0043722c,25,string,DDCAPS_ALIGNBOUNDARYDEST,00419110;00436ee8
+00437248,118,string,Overlay destination rectangles must be aligned with the x-axis to the dwAlignBoundaryDest boundaries of the surface. ,00419110;00436eec
+004372c0,24,string,DDCAPS_ALIGNBOUNDARYSRC,
+004372d8,104,string,Source rectangles must be aligned with the x-axis to the dwAlignBoundarySrc boundaries of the surface. ,
+00437340,24,string,DDCAPS_ALIGNSIZEDEST,
+00437358,100,string,"Only overlay destination rectangles whose x-axis sizes, in pixels, are dwAlignSizeDest multiples. ",
+004373bc,20,string,DDCAPS_ALIGNSIZESRC,
+004373d0,100,string,"Only those overlay source rectangles whose x-axis sizes, in pixels, are dwAlignSizeSrc multiples. ",
+00437434,20,string,DDCAPS_ALIGNSTRIDE,
+00437448,108,string,DD will create display memory surfaces that have a stride alignment equal to the dwAlignStrideAlign value. ,
+004374b4,16,string,DDCAPS_ALPHA,
+004374c4,60,string,Hardware supports an alpha channel during blit operations. ,
+00437500,20,string,DDCAPS_BANKSWITCHED,
+00437514,92,string,Hardware is bank-switched and is potentially very slow at random access to display memory. ,
+00437570,12,string,DDCAPS_BLT,
+0043757c,44,string,Hardware is capable of blit operations. ,
+004375a8,20,string,DDCAPS_BLTCOLORFILL,
+004375bc,56,string,Hardware is capable of color filling with a blitter. ,
+004375f4,20,string,DDCAPS_BLTDEPTHFILL,
+00437608,64,string,Hardware is capable of depth filling z-buffers with a blitter. ,
+00437648,20,string,DDCAPS_BLTFOURCC,
+0043765c,72,string,Hardware is capable of color-space conversions during blit operations. ,
+004376a4,16,string,DDCAPS_BLTQUEUE,
+004376b4,56,string,Hardware is capable of asynchronous blit operations. ,
+004376ec,20,string,DDCAPS_BLTSTRETCH,
+00437700,60,string,Hardware is capable of stretching during blit operations. ,
+0043773c,20,string,DDCAPS_CANBLTSYSMEM,
+00437750,60,string,Hardware is capable of blitting to or from system memory. ,
+0043778c,16,string,DDCAPS_CANCLIP,
+0043779c,48,string,Hardware is capable of clipping with blitting. ,
+004377cc,24,string,DDCAPS_CANCLIPSTRETCHED,00436f9c
+004377e4,57,string,Hardware is capable of clipping while stretch blitting. ,00436fa0
+00437820,16,string,DDCAPS_COLORKEY,00436fa8
+00437830,157,string,Supports some form of color key in either overlay or blit operations. More specific color key capability information can be found in the dwCKeyCaps member. ,00436fac
+004378d0,24,string,DDCAPS_COLORKEYHWASSIST,
+004378e8,196,string,"Indicates that the color key is partially hardware assisted. This means that other resources (CPU and/or video memory) might be used. If this bit is not set, full hardware support is in place. ",
+004379ac,12,string,DDCAPS_GDI,
+004379b8,32,string,Hardware is shared with GDI. ,
+004379d8,20,string,DDCAPS_NOHARDWARE,
+004379ec,32,string,There is no hardware support. ,
+00437a0c,16,string,DDCAPS_OVERLAY,
+00437a1c,32,string,Hardware supports overlays. ,
+00437a3c,24,string,DDCAPS_OVERLAYCANTCLIP,
+00437a54,52,string,Hardware supports overlays but cannot clip them. ,
+00437a88,24,string,DDCAPS_OVERLAYFOURCC,
+00437aa0,76,string,Hardware is capable of color-space conversions during overlay operations. ,
+00437aec,24,string,DDCAPS_OVERLAYSTRETCH,
+00437b04,120,string,Overlay hardware is capable of stretching. The dwMinOverlayStretch and dwMaxOverlayStretch members contain valid data.,
+00437b7c,16,string,DDCAPS_PALETTE,
+00437b8c,120,string,DD is capable of creating and supporting DirectDrawPalette objects for more surfaces than only the primary surface. ,
+00437c04,20,string,DDCAPS_PALETTEVSYNC,
+00437c18,88,string,DirectDraw is capable of updating a palette synchronized with the vertical refresh. ,
+00437c70,20,string,DDCAPS_READSCANLINE,
+00437c84,60,string,Hardware is capable of returning the current scan line. ,
+00437cc0,20,string,DDCAPS_STEREOVIEW,
+00437cd4,44,string,Hardware has stereo vision capabilities. ,
+00437d0c,64,string,Hardware is capable of generating a vertical-blank interrupt. ,
+00437d4c,16,string,DDCAPS_ZBLTS,
+00437d5c,56,string,Supports the use of z-buffers with blit operations. ,
+00437d94,20,string,DDCAPS_ZOVERLAYS,
+00437da8,128,string,Supports the use of the IDirectDrawSurface2::UpdateOverlayZOrder method as a z-value for overlays to control their layering. ,
+00437e28,24,string,DDCAPS2_AUTOFLIPOVERLAY,00419110;0043706c
+00437e40,618,string,"The overlay can be automatically flipped to the next surface in the flip chain each time a video port VSYNC occurs, allowing the video port and the overlay to double buffer the video without CPU overhead. This option is only valid when the surface is receiving data from a video port. If the video port data is non-interlaced or non-interleaved, it will flip on every VSYNC. If the data is being interleaved in memory, it will flip on every other VSYNC. If the client is interleaving and skipping fields using IDirectDrawVideoPort::SetSkipFieldPattern, it will flip as soon as both fields are written to the surface. ",00419110;00437070
+004380ac,26,string,DDCAPS2_CANBOBINTERLEAVED,00419110;00437078
+004380c8,373,string,The overlay hardware can display each field individually of an interlaced video stream while it is interleaved in memory without causing any artifacts that might normally occur without special hardware support. This option is only valid when the surface is receiving data from a video port and is only valid when the video is zoomed at least 2X in the vertical direction. ,00419110;0043707c
+00438240,32,string,DDCAPS2_CANBOBNONINTERLEAVED,
+00438260,380,string,The overlay hardware can display each field individually of an interlaced video stream while it is not interleaved in memory without causing any artifacts that might normally occur without special hardware support. This option is only valid when the surface is receiving data from a video port and is only valid when the video is zoomed at least 2X in the vertical direction. ,
+004383dc,24,string,DDCAPS2_CANDROPZ16BIT,
+004383f4,124,string,Sixteen-bit RGBZ values can be converted into sixteen-bit RGB values. (The system does not support eight-bit conversions.) ,
+00438470,20,string,DDCAPS2_CERTIFIED,
+00438484,48,string,Indicates that display hardware is certified. ,
+004384b4,28,string,DDCAPS2_COLORCONTROLPRIMARY,
+004384d0,60,string,"The primary surface contains color controls (gamma, etc.) ",
+0043850c,28,string,DDCAPS2_COLORCONTROLOVERLAY,
+00438528,76,string,"The overlay surface contains color controls (brightness, sharpness, etc.) ",
+00438574,28,string,DDCAPS2_NO2DDURING3DSCENE,
+00438590,244,string,Indicates that 2-D operations such as IDirectDrawSurface2::Blt and IDirectDrawSurface2::Lock cannot be performed on any surfaces that Direct3D is using between calls to the IDirect3DDevice2::BeginScene and IDirect3DDevice2::EndScene methods. ,
+00438684,24,string,DDCAPS2_NONLOCALVIDME,
+0043869c,80,string,Indicates that the display driver supports surfaces in non-local video memory. ,
+004386ec,28,string,DDCAPS2_NONLOCALVIDMEMCAP,
+00438708,192,string,"Indicates that blit capabilities for non-local video memory surfaces differ from local video memory surfaces. If this flag is present, the DDCAPS2_NONLOCALVIDMEM flag will also be present.",
+004387c8,28,string,DDCAPS2_NOPAGELOCKREQUIRE,
+004387e4,88,string,DMA blit operations are supported on system memory surfaces that are not page locked.,
+0043883c,20,string,DDCAPS2_VIDEOPORT,
+00438850,56,string,Indicates that display hardware supports live video. ,
+00438888,20,string,DDCAPS2_WIDESURFACE,
+0043889c,88,string,Indicates that the display surfaces supports surfaces wider than the primary surface.,
+004388f4,19,string,DDCKEYCAPS_DESTBLT,00419110;00437114
+00438908,128,string,Supports transparent blitting with a color key that identifies the replaceable bits of the destination surface for RGB colors. ,00419110;00437118
+00438988,27,string,DDCKEYCAPS_DESTBLTCLRSPACE,00419110;00437120
+004389a4,130,string,Supports transparent blitting with a color space that identifies the replaceable bits of the destination surface for RGB colors. ,00419110;00437124
+00438a28,32,string,DDCKEYCAPS_DESTBLTCLRSPACEYUV,
+00438a48,132,string,Supports transparent blitting with a color space that identifies the replaceable bits of the destination surface for YUV colors. ,
+00438acc,24,string,DDCKEYCAPS_DESTBLTYUV,
+00438ae4,128,string,Supports transparent blitting with a color key that identifies the replaceable bits of the destination surface for YUV colors. ,
+00438b64,24,string,DDCKEYCAPS_DESTOVERLAY,
+00438b7c,124,string,Supports overlaying with color keying of the replaceable bits of the destination surface being overlaid for RGB colors. ,
+00438bf8,32,string,DDCKEYCAPS_DESTOVERLAYCLRSPACE,
+00438c18,76,string,Supports a color space as the color key for the destination of RGB colors. ,
+00438c64,36,string,DDCKEYCAPS_DESTOVERLAYCLRSPACEYUV,
+00438c88,76,string,Supports a color space as the color key for the destination of YUV colors. ,
+00438cd4,32,string,DDCKEYCAPS_DESTOVERLAYONEACTIVE,
+00438cf4,88,string,Supports only one active destination color key value for visible overlay surfaces . ,
+00438d4c,28,string,DDCKEYCAPS_DESTOVERLAYYUV,
+00438d68,124,string,Supports overlaying using color keying  of the replaceable bits of the destination surface being overlaid for YUV colors. ,
+00438de4,28,string,DDCKEYCAPS_NOCOSTOVERLAY,
+00438e00,88,string,Indicates there are no bandwidth trade-offs for using the color key with an overlay. ,
+00438e58,20,string,DDCKEYCAPS_SRCBLT,
+00438e6c,100,string,Supports transparent blitting using the color key for the source with this surface for RGB colors. ,
+00438ed0,28,string,DDCKEYCAPS_SRCBLTCLRSPACE,
+00438eec,100,string,Supports transparent blitting using a color space for the source with this surface for RGB colors. ,
+00438f50,32,string,DDCKEYCAPS_SRCBLTCLRSPACEYUV,
+00438f70,100,string,Supports transparent blitting using a color space for the source with this surface for YUV colors. ,
+00438fd4,24,string,DDCKEYCAPS_SRCBLTYUV,
+00438fec,100,string,Supports transparent blitting using the color key for the source with this surface for YUV colors. ,
+00439050,24,string,DDCKEYCAPS_SRCOVERLAY,
+00439068,100,string,Supports overlaying using the color key for the source with this overlay surface for RGB colors. ,
+004390cc,32,string,DDCKEYCAPS_SRCOVERLAYCLRSPACE,
+004390ec,108,string,Supports overlaying using a color space as the source color key for the overlay surface for RGB colors. ,
+00439158,36,string,DDCKEYCAPS_SRCOVERLAYCLRSPACEYUV,
+0043917c,108,string,Supports overlaying using a color space as the source color key for the overlay surface for YUV colors. ,
+004391e8,32,string,DDCKEYCAPS_SRCOVERLAYONEACTIVE,
+00439208,80,string,Supports only one active source color key value for visible overlay surfaces. ,
+00439258,28,string,DDCKEYCAPS_SRCOVERLAYYUV,
+00439274,100,string,Supports overlaying using the color key for the source with this overlay surface for YUV colors. ,
+004392d8,12,string,dd_caps.cpp,00418fd0
+004392e4,44,string," %s(%d) : error get direct draw caps <%s>
+",00418fd0
+00439310,12,string,dd_caps.cpp,00418fd0
+0043931c,44,string," %s(%d) : error get direct draw caps <%s>
+",00418fd0
+00439348,12,string,dd_caps.cpp,00419060
+00439354,43,string," %s(%d) : error get direct draw caps <%s>
+",00419060
+00439380,12,string,dd_caps.cpp,00419060
+0043938c,43,string," %s(%d) : error get direct draw caps <%s>
+",00419060
+004393b9,35,string," Directdraw Object Caps report
+",
+004393dc,66,string,"----------------------------------------------------------------
+",00419110
+00439422,18,string," Software Caps
+",
+00439434,27,string,"   Vid Mem (free)    : %d
+",00419110
+00439450,27,string,"   Vid Mem (total)   : %d
+",00419110
+0043946c,27,string,"   Stride            : %d
+",00419110
+0043948c,24,string," Software Capabilities
+",
+004394a4,45,string,"     Name                       Explanation
+",00419110
+004394d4,79,string,"     ------------------------------------------------------------------------
+",00419110
+00439524,16,string,"     %-*.*s %s
+",00419110
+00439538,16,string,"     %-*.*s %s
+",00419110
+00439548,16,string,"     %-*.*s %s
+",00419110
+00439558,79,string,"     ------------------------------------------------------------------------
+",00419110
+004395aa,18,string," Hardware Caps
+",
+004395bc,27,string,"   Vid Mem (free)    : %d
+",00419110
+004395d8,27,string,"   Vid Mem (total)   : %d
+",00419110
+004395f4,27,string,"   Stride            : %d
+",00419110
+00439610,27,string,"   Align Destination : %d
+",00419110
+0043962c,27,string,"   Align Source      : %d
+",00419110
+0043964c,24,string," Software Capabilities
+",
+00439664,44,string,"     Name                      Explanation
+",00419110
+00439690,71,string,"     ----------------------------------------------------------------
+",00419110
+004396d8,16,string,"     %-*.*s %s
+",00419110
+004396ec,16,string,"     %-*.*s %s
+",00419110
+004396fc,16,string,"     %-*.*s %s
+",00419110
+0043970c,79,string,"     ------------------------------------------------------------------------
+",00419110
+0043975c,17,string,c_ds_object_info,004194a0
+00439770,14,string,m_object_list,004194a0
+00439780,17,string,c_ds_object_info,00419620
+00439794,14,string,m_object_list,00419620
+004397a4,13,string,ds_enobj.cpp,00419880
+004397b4,40,string," %s(%d) : error during enum modes : %s
+",00419880
+004397e7,49,string," <%s> VXD device found returning GUID (0x%x)
+",
+00439820,8,string,Driver,00419b3c
+00439828,8,string,Device,00419b3c
+0043984c,88,string,------------------------------------------------------------------------------------,00419b3c
+004398a4,8,string,"%-*.*s
+",00419b3c
+004398ac,28,string,"  %-25.25s %-15.15s (0x%x)
+",00419b3c
+004398c8,88,string,------------------------------------------------------------------------------------,00419b3c
+00439920,8,string,"%-*.*s
+",00419b3c
+00439a28,12,string,ds_buff.cpp,00419ce0
+00439a34,44,string," %s(%d) : error creating sound buffer (%s)
+",00419ce0
+00439a60,12,string,ds_buff.cpp,00419e10
+00439a6c,44,string," %s(%d) : error locking sound buffer <%s>
+",00419e10
+00439a98,12,string,ds_buff.cpp,00419e70
+00439aa4,48,string," %s(%d) : error unlocking sound buffer <%s>
+",00419e70
+00439ad4,12,string,ds_buff.cpp,00419ef0
+00439ae0,44,string," %s(%d) : getting sound status failed (%s)
+",00419ef0
+00439b0c,12,string,ds_buff.cpp,00419f32
+00439b18,48,string," %s(%d) : (%s) sound buffer index illegal (%s)
+",00419f32
+00439b48,12,string,ds_buff.cpp,00419fa1
+00439b54,80,string," %s(%d) : attempt at setting (%s) sound buffer to pan %d Db (min=%d,max=%d)
+",00419fa1
+00439ba4,12,string,ds_buff.cpp,00419fa1
+00439bb0,60,string," %s(%d) : error setting (%s) sound buffer pan value(%s)
+",00419fa1
+00439bec,12,string,ds_buff.cpp,0041a060
+00439bf8,77,string," %s(%d) : attempt at setting (%s) sound buffer volume to %d (min=%d,max=%d)
+",0041a060
+00439c48,12,string,ds_buff.cpp,0041a060
+00439c54,61,string," %s(%d) : error setting (%s) sound buffer volume to %d (%s)
+",0041a060
+00439c94,12,string,ds_buff.cpp,0041a110
+00439ca0,56,string," %s(%d) : error getting (%s) sound buffer volume (%s)
+",0041a110
+00439cd8,12,string,ds_buff.cpp,0041a171
+00439ce4,60,string," %s(%d) : error getting (%s) sound buffer frequency (%s)
+",0041a171
+00439d20,12,string,ds_buff.cpp,0041a1f0
+00439d2c,82,string," %s(%d) : attempt at setting (%s) sound buffer frequency to %dHz (min=%d,max=%d)
+",0041a1f0
+00439d80,12,string,ds_buff.cpp,0041a1f0
+00439d8c,72,string," %s(%d) : error setting (%s) sound buffer frequency value to %dHz (%s)
+",0041a1f0
+00439dd4,12,string,ds_buff.cpp,0041a2e1
+00439de0,52,string," %s(%d) : (%s) unknown direct sound buffer flag %d
+",0041a2e1
+00439e14,12,string,ds_buff.cpp,0041a2e1
+00439e20,48,string," %s(%d) : error playing (%s) sound buffer <%s>
+",0041a2e1
+00439e50,12,string,ds_buff.cpp,0041a3f0
+00439e5c,40,string," %s(%d) : error opening wav file [%s]
+",0041a3f0
+00439e87,21,string," WAV FILE REPORT
+",
+00439e9c,24,string,"    File        : %s
+",0041a3f0
+00439eb4,24,string,"    Bufferlength: %d
+",0041a3f0
+00439ecc,24,string,"    Samplerate  : %d
+",0041a3f0
+00439ee4,24,string,"    Bpps        : %d
+",0041a3f0
+00439efc,24,string,"    Align       : %d
+",0041a3f0
+00439f14,24,string,"    Stereo      : %d
+",0041a3f0
+00439f2f,37,string," DSBUFF : deleting previous data.
+",
+00439f54,12,string,ds_buff.cpp,0041a3f0
+00439f60,44,string," %s(%d) : error locking sound buffer (%s)
+",0041a3f0
+00439f8c,12,string,ds_buff.cpp,0041a3f0
+00439f98,52,string," %s(%d) : error reading first data chunk of <%s>
+",0041a3f0
+00439fcc,12,string,ds_buff.cpp,0041a3f0
+00439fd8,52,string," %s(%d) : error reading second data chunk of <%s>
+",0041a3f0
+0043a00c,12,string,ds_buff.cpp,0041a3f0
+0043a018,48,string," %s(%d) : error unlocking sound buffer <%s>
+",0041a3f0
+0043a048,13,string,dd_brush.cpp,0041a6a0
+0043a058,43,string," %s(%d) : unknown stock object referenced
+",0041a6a0
+0043a084,16,string,dd_brush.cpp,0041a710
+0043a094,40,string," %s(%d) : could not create solid brush
+",0041a710
+0043a0be,18,string," Creating Icon
+",
+0043a0d0,12,string,dd_icon.cpp,0041a870
+0043a0dc,31,string," %s(%d) : could load std icon
+",0041a870
+0043a0fe,26,string," Creating Icon by Type
+",
+0043a118,12,string,dd_icon.cpp,0041a8b0
+0043a124,40,string," %s(%d) : warning unknown icon type %d
+",0041a8b0
+0043a14c,12,string,dd_icon.cpp,0041a8b0
+0043a158,35,string," %s(%d) : could not load std icon
+",0041a8b0
+0043a17e,26,string," Creating Icon by Ptr
+",
+0043a198,12,string,dd_icon.cpp,0041a960
+0043a1a4,37,string," %s(%d) : could not load icon image
+",0041a960
+0043a1ce,22,string," Creating Font <%s>
+",
+0043a1e4,12,string,ownedit.cpp,0041ac90
+0043a1f0,64,string, %s(%d) : (set_ownedit_keys_allowed) string to long max. (%d).,0041ac90
+0043a230,84,string,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890.<,/?![]\%$&*+-=>:;' ",0041acf0
+0043a284,12,string,ownedit.cpp,0041ad00
+0043a290,80,string, %s(%d) : (show_cursor) trying to print text with illegal img font (not loaded),0041ad00
+0043a2f4,6,string,%-99s,0041ae90
+0043a300,12,string,ownedit.cpp,0041af50
+0043a30c,85,string, %s(%d) : (show_edit_string) trying to print text with illegal img font (not loaded),0041af50
+0043a368,12,string,ownedit.cpp,0041b100
+0043a374,68,string, %s(%d) : (get_ownedit_box_text) control isn't a owneditbox (%d) ,0041b100
+0043a3b8,12,string,ownedit.cpp,0041b5a5
+0043a3c4,56,string, %s(%d) : (destroy_ownedit_box) no valid window handle.,0041b5a5
+0043a3fc,12,string,ownedit.cpp,0041b5df
+0043a408,100,string, %s(%d) : (create_ownedit_box) number of lines may not be zero or negative and max. (%d) value (%d),0041b5df
+0043a46c,12,string,ownedit.cpp,0041b5df
+0043a478,96,string, %s(%d) : (create_ownedit_box) number of chars may not be zero or negative or higher than %d ,0041b5df
+0043a4d8,12,string,ownedit.cpp,0041b5df
+0043a4e4,88,string, %s(%d) : (create_ownedit_box) trying to print text with illegal img font (not loaded),0041b5df
+0043a53c,8,string,BUTTON,0041b5df
+0043a544,48,string,Unable to create a window for ownedit box (%d),0041b5df
+0043a574,12,string,ownedit.cpp,0041b5df
+0043a580,84,string, %s(%d) : (create_ownedit_box) default string is longer than max (%d) string length,0041b5df
+0043a5d8,12,string,editbox.cpp,0041ba20
+0043a5e4,60,string, %s(%d) : (set_edit_keys_allowed) string to long max. (%d).,0041ba20
+0043a620,84,string,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890.<,/?![]\%$&*+-=>:;' ",0041ba80
+0043a674,12,string,editbox.cpp,0041ba8e
+0043a680,60,string, %s(%d) : (get_edit_box_text) control isn't a editbox (%d) ,0041ba8e
+0043a6bc,12,string,editbox.cpp,0041bb8f
+0043a6c8,80,string, %s(%d) : (destroy_edit_box) edit box not initialised. (call init_edit_box) ,0041bb8f
+0043a718,12,string,editbox.cpp,0041bb8f
+0043a724,56,string, %s(%d) : (destroy_edit_box) no valid window handle.,0041bb8f
+0043a75c,12,string,editbox.cpp,0041bbd9
+0043a768,80,string, %s(%d) : (edit_windows_box) edit box not initialised. (call init_edit_box) ,0041bbd9
+0043a7b8,12,string,editbox.cpp,0041bbd9
+0043a7c4,84,string, %s(%d) : (edit_windows_box) number of lines may not be zero or negative (min. 1),0041bbd9
+0043a818,12,string,editbox.cpp,0041bbd9
+0043a824,76,string, %s(%d) : (edit_windows_box) number of chars may not be zero or negative ,0041bbd9
+0043a878,12,string,editbox.cpp,0041bbd9
+0043a884,84,string, %s(%d) : (edit_windows_box) height of edit box (%d) to small for font height (%d) ,0041bbd9
+0043a8f8,44,string,Unable to create a window for edit box (%d),0041bbd9
+0043a928,16,string,radiobut.cpp,0041c065
+0043a938,56,string, %s(%d) : (destroy_radiobutton) no valid window handle.,0041c065
+0043a970,13,string,radiobut.cpp,0041c0a0
+0043a980,81,string, %s(%d) : (create_radiobutton) not enough button states/frames in anim (5) (%d) ,0041c0a0
+0043a9d4,7,string,BUTTON,0041c0a0
+0043a9dc,47,string,Unable to create a window for radiobutton (%d),0041c0a0
+0043aa0c,13,string,radiobut.cpp,0041c2d0
+0043aa1c,66,string," %s(%d) : (draw_radiobutton) no valid window handle, not in form.",0041c2d0
+0043aa60,16,string,animbuts.cpp,0041c5e5
+0043aa70,56,string, %s(%d) : (destroy_animbutton) no valid window handle.,0041c5e5
+0043aaa8,7,string,BUTTON,0041c620
+0043aab0,46,string,Unable to create a window for animbutton (%d),0041c620
+0043aae0,13,string,animbuts.cpp,0041c970
+0043aaf0,65,string," %s(%d) : (draw_animbutton) no valid window handle, not in form.",0041c970
+0043ab34,16,string,areabuts.cpp,0041cd70
+0043ab44,56,string, %s(%d) : (destroy_areabutton) no valid window handle.,0041cd70
+0043ab7c,13,string,areabuts.cpp,0041cda0
+0043ab8c,79,string, %s(%d) : (create_areabutton) no width or height given width (%d) height (%d).,0041cda0
+0043abdc,7,string,STATIC,0041cda0
+0043abe4,46,string,Unable to create a window for areabutton (%d),0041cda0
+0043ac14,16,string,areabuts.cpp,0041cf4f
+0043ac24,68,string," %s(%d) : (draw_areabutton) no valid window handle, not in form.",0041cf4f
+0043ac68,16,string,tgglbuts.cpp,0041d0d5
+0043ac78,72,string, %s(%d) : (get_togglebutton_togglestate) control doesn't exist (%d) ,0041d0d5
+0043acc0,16,string,tgglbuts.cpp,0041d0d5
+0043acd0,76,string, %s(%d) : (get_togglebutton_togglestate) control isn't a togglebutton (%d) ,0041d0d5
+0043ad1c,13,string,tgglbuts.cpp,0041d140
+0043ad2c,69,string, %s(%d) : (set_togglebutton_togglestate) control doesn't exist (%d) ,0041d140
+0043ad74,13,string,tgglbuts.cpp,0041d140
+0043ad84,76,string, %s(%d) : (get_togglebutton_togglestate) control isn't a togglebutton (%d) ,0041d140
+0043add0,13,string,tgglbuts.cpp,0041d140
+0043ade0,74,string, %s(%d) : (set_togglebutton_togglestate) state doesn't exist (max.) (%d) ,0041d140
+0043ae2c,16,string,tgglbuts.cpp,0041d1d0
+0043ae3c,60,string, %s(%d) : (destroy_togglebutton) no valid window handle.,0041d1d0
+0043ae78,16,string,tgglbuts.cpp,
+0043ae88,108,string, %s(%d) : (create_togglebutton) oneven togglebutton states/frames in anim (NMB_FRAME_STATES*states) (%d) ,
+0043aef4,7,string,BUTTON,0041d200
+0043aefc,48,string,Unable to create a window for togglebutton (%d),0041d200
+0043af2c,13,string,tgglbuts.cpp,0041d390
+0043af3c,67,string," %s(%d) : (draw_togglebutton) no valid window handle, not in form.",0041d390
+0043af80,12,string,buttons.cpp,0041d7a7
+0043af8c,52,string, %s(%d) : (destroy_button) no valid window handle.,0041d7a7
+0043afc0,12,string,buttons.cpp,0041d7e0
+0043afcc,76,string, %s(%d) : (create_button) not enough button states/frames in anim (4) (%d) ,0041d7e0
+0043b018,7,string,BUTTON,0041d7e0
+0043b020,49,string,Unable to create a window for controlbutton (%d),0041d7e0
+0043b054,12,string,buttons.cpp,0041d7e0
+0043b060,68,string, %s(%d) : (create_button) Anim focus needs more frames then 1 (%d) ,0041d7e0
+0043b0a4,12,string,buttons.cpp,0041da20
+0043b0b0,61,string," %s(%d) : (draw_button) no valid window handle, not in form.",0041da20
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

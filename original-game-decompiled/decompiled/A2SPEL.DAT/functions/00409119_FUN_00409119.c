@@ -1,0 +1,24 @@
+
+/* ==== FUN_00409119 @ 00409119 ==== 
+ * signature: longlong __watcall FUN_00409119(longlong * __return_storage_ptr__, undefined4 param_1, uint param_2)
+ * body: 00409119-00409136;0040913a-00409148
+ * unreachable code after a no-return call, not in this C (see unreachable_after_noreturn.csv, disassembly.asm): 00409137-00409139
+ */
+
+longlong * __watcall FUN_00409119(longlong *__return_storage_ptr__,undefined4 param_1,uint param_2)
+
+{
+  byte *in_ECX;
+  undefined4 extraout_EDX;
+  
+  if (DAT_004731e0 == 0) {
+                    /* WARNING: Subroutine does not return */
+    fatal_exit(__return_storage_ptr__,param_1,param_2,in_ECX);
+  }
+  reset_anim_base();
+  add_array_to_anim_base(&DAT_00458a54,(int *)&DAT_00458a14);
+  disable_mem_images((longlong *)&DAT_0047710c,extraout_EDX,param_2);
+  return (longlong *)0x0;
+}
+
+

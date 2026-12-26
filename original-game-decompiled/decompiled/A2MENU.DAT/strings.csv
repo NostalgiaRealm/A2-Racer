@@ -1,0 +1,3160 @@
+address,length,type,value,referenced_from_functions
+0041856b,37,string,0123456789abcdefghijklmnopqrstuvwxyz,00418590
+00420d61,37,string,0123456789abcdefghijklmnopqrstuvwxyz,00420d86
+00425004,7,string,a2.ini,00401010
+0042500b,7,string,a2.ini,00401010
+00425012,6,string,DEBUG,00401010
+00425018,9,string,HELPDESK,00401010
+00425021,7,string,SNDFRT,00401010
+00425028,9,string,HELPDESK,00401010
+00425031,7,string,WINMSG,00401010
+00425038,9,string,HELPDESK,00401010
+00425041,6,string,MOVIE,00401010
+00425047,9,string,HELPDESK,00401010
+00425050,37,string,"Setting Sound lib, BEST AS POSSIBLE
+",0040107b
+00425075,9,string,main.cpp,004010a7
+0042507e,44,string,"%s(%d): SND_INIT_ERROR or SND_FORMAT_ERROR
+",004010ac
+004250aa,9,string,main.cpp,004010c8
+004250b3,44,string,"%s(%d): SND_INIT_ERROR or SND_FORMAT_ERROR
+",004010cd
+004250df,9,string,main.cpp,004010ea
+004250e8,44,string,"%s(%d): SND_INIT_ERROR or SND_FORMAT_ERROR
+",004010ef
+00425114,22,string,"Using 11025, 8, mono
+",00401127
+0042512a,22,string,"Using 22050, 8, mono
+",00401165
+00425140,25,string,"Using 22050, 16, stereo
+",004011a7
+00425159,46,string,"Setting Sound lib, SAFEMODE (11025, 8, MONO)
+",0040107b
+00425187,9,string,main.cpp,004011b0
+00425190,44,string,"%s(%d): SND_INIT_ERROR or SND_FORMAT_ERROR
+",004011b5
+004251bc,22,string,"Using 11025, 8, mono
+",004011fd
+004251d2,22,string,"--------------------
+",00401218
+004251e8,22,string,"- *> WinMain () <* -
+",00401250
+004251fe,22,string,"--------------------
+",0040125d
+00425214,14,string,"Setting guid
+",0040127c
+00425222,29,string,"Setting graphics resolution
+",00401297
+0042523f,9,string,A2-Racer,004012ad
+00425248,17,string,Davilex Software,004012b7
+00425259,49,string,"error : couldn't initialize graphics resolution
+",004012cd
+0042528a,12,string,a2intro.smk,004012e6
+00425296,11,string,a2mrcs.img,004012f2
+004252a1,24,string,"	xvga_init_fileio (%s)
+",004012f7
+004252b9,11,string,a2mrcs.img,00401304
+004252c4,11,string,a2mrcs.ind,00401313
+004252cf,11,string,a2mrcs.img,0040132f
+004252da,9,string,main.cpp,00401339
+004252e3,49,string,"%s(%d) : Unable to initialize resource file %s.
+",0040133e
+00425314,17,string,"Init_controls()
+",0040134b
+00425325,14,string,"Init_sound()
+",0040135d
+00425333,32,string,"Init anims( MI_SURFACE_ALLOC )
+",0040136f
+00425353,21,string,"Use windows95 mouse
+",00401386
+00425368,14,string,"Init_help ()
+",0040139d
+00425376,15,string,"Init_mouse ()
+",004013af
+00425385,11,string,"Done init
+",004013c1
+00425390,6,string,FIRST,004013ce
+00425396,7,string,/FIRST,004013de
+0042539d,27,string,"	disable_all_mem_images()
+",00401424
+004253b8,21,string,"	Xvga_exit_fileio()
+",00401436
+004253cd,20,string,"	Xvga_exit_sound()
+",00401448
+004253e1,18,string,"	exit_xvga_lib()
+",0040145a
+004253f3,10,string,"--------
+",00401464
+004253fd,10,string,"- exit -
+",00401464
+00425407,13,string,"--------
+",00401464
+00425414,13,string,"	Mouse_on()
+",004014c8
+00425421,56,string,"	Clear_screen(), SCREEN, BUFFER_SCREEN and BACK_SCREEN
+",004014c8
+00425459,13,string,"	Init_optie
+",004014c8
+00425466,14,string,"	Init_bedien
+",004014c8
+00425474,19,string,"	Init_slotdbase()
+",004014c8
+00425487,20,string,"	Init_scoredbase()
+",004014c8
+0042549b,15,string,"	init_infio()
+",004014c8
+004254aa,17,string,"	Set_help_key()
+",004014c8
+004254bb,19,string,"	Xvga_load_font()
+",004014c8
+004254ce,12,string,Arial Black,004014c8
+004254da,12,string,Arial Black,004014c8
+004254e6,12,string,Arial Black,004014c8
+004254f2,12,string,Arial Black,004014c8
+004254fe,12,string,Arial Black,004014c8
+0042550a,25,string,"	Xvga_set_font_colors()
+",004014c8
+00425523,25,string,"	Xvga_set_font_bkmode()
+",004014c8
+0042553c,12,string,"	mouse_off
+",004016c9
+00425548,56,string,"	Clear_screen(), SCREEN, BUFFER_SCREEN and BACK_SCREEN
+",004016c9
+00425580,19,string,"	Xvga_free_font()
+",004016c9
+00425593,15,string,"	Save_optie()
+",004016c9
+004255a2,16,string,"	Save_bedien()
+",004016c9
+004255b2,19,string,"	Save_slotdbase()
+",004016c9
+004255c5,20,string,"	Save_scoredbase()
+",004016c9
+004255d9,15,string,"	Save_infio()
+",004016c9
+004255e8,20,string,"	Clear_help_keys()
+",004016c9
+004255ff,35,string,"---------------------------------
+",004017c6
+00425622,35,string,"- *> DEBUG MESSAGES FOR MENU <* -
+",004017d3
+00425645,35,string,"---------------------------------
+",004017e0
+00425668,42,string,"----------------------------------------
+",00401829
+00425692,42,string,"- *> END OF DEBUG MESSAGES FOR MENU <* -
+",
+004256bc,42,string,"----------------------------------------
+",
+004256ee,12,string,bestand.cpp,00401864
+004256fa,62,string,"%s(%d), unable to close file %s while checking its existance.",00401864
+0042573b,12,string,bestand.cpp,0040189c
+00425747,39,string,%s(%d): %s while doing file seek on %s,0040189c
+0042576e,12,string,bestand.cpp,0040189c
+0042577a,43,string,%s(%d): %s while getting file tell from %s,0040189c
+004257a5,12,string,bestand.cpp,0040189c
+004257b1,33,string,%s(%d): %s while closing file %s,0040189c
+004257d5,12,string,bestand.cpp,0040194b
+004257e1,38,string,"%s(%d), %s while reading from file %s",0040194b
+00425807,12,string,bestand.cpp,0040194b
+00425813,33,string,"%s(%d), %s while closing file %s",0040194b
+00425837,12,string,bestand.cpp,004019f0
+00425843,36,string,"%s(%d), %s while writing to file %s",004019f0
+00425867,12,string,bestand.cpp,004019f0
+00425873,33,string,"%s(%d), unable to close file %s",004019f0
+00425894,10,string,optie.cpp,00401aa0
+0042589e,38,string,"
+
+%s(%d): *> LOAD TEMPORARY OPTIE <*
+",00401aa0
+004258c4,10,string,optie.cpp,00401ac7
+004258ce,69,string,"%s(%d): load_tmp_optie():
+ File %s does not exist. Loading aborted.
+",00401acc
+00425913,10,string,optie.cpp,00401bb8
+0042591d,38,string,"
+
+%s(%d): *> SAVE TEMPORARY OPTIE <*
+",00401bb8
+00425943,10,string,optie.cpp,00401be9
+0042594d,48,string,"%s(%d): save_tmp_optie ():
+ Failed writing %s.
+",00401bee
+0042597d,10,string,optie.cpp,00401afe
+00425987,31,string,"
+
+%s(%d) :  *> INIT OPTION <*
+",00401afe
+004259a6,10,string,OPTIE.A2R,00401b16
+004259b0,35,string,"	Creating option file %s
+OPTIE.A2R",00401b24
+004259d3,10,string,OPTIE.A2R,00401b92
+004259dd,23,string,"	Load option files %s
+",00401b97
+004259f4,10,string,OPTIE.A2R,00401ba4
+004259fe,10,string,OPTIE.A2R,00401bb3
+00425a08,11,string,bedien.cpp,00401c00
+00425a13,42,string,"
+
+%s(%d): *> LOAD TEMPORARY BEDIENING <*
+",00401c00
+00425a3d,11,string,bedien.cpp,00401c27
+00425a48,53,string,%s(%d): requested controls file (%s) does not exist.,00401c2c
+00425a7d,11,string,bedien.cpp,00401d49
+00425a88,42,string,"
+
+%s(%d): *> SAVE TEMPORARY BEDIENING <*
+",00401d49
+00425ab2,11,string,bedien.cpp,00401d7a
+00425abd,49,string,"%s(%d): save_tmp_bedien ():
+ Failed writing %s.
+",00401d7f
+00425aee,11,string,bedien.cpp,00401c5e
+00425af9,30,string,"
+
+%s(%d) : *> INIT BEDIEN <*
+",00401c5e
+00425b17,11,string,BEDIEN.A2R,00401c8c
+00425b22,11,string,BEDIEN.A2R,00401c9a
+00425b2d,28,string,"	Creating controls file %s
+",00401cb3
+00425b49,11,string,BEDIEN.A2R,00401d0d
+00425b54,27,string,"Loading controls files %s
+",00401d12
+00425b6f,11,string,BEDIEN.A2R,00401d1f
+00425b7a,11,string,bedien.cpp,00401d30
+00425b85,32,string,"
+
+%s(%d): *> SAVE BEDIENING <*
+",00401d30
+00425ba5,11,string,BEDIEN.A2R,00401d44;00401d49
+00425bb0,65,string,"%s(%d), slot_check_index():
+Unknown slot ( %d of max %d ) given
+",00401d90
+00425bf1,65,string,"%s(%d), slot_check_level():
+Unknown level ( %d of max %d) given
+",00401db2
+00425c32,9,string,slot.cpp,00401dd4
+00425c3b,29,string,"	%s(%d):create_slot (%d,%s)
+",00401dd4
+00425c58,9,string,slot.cpp,00401e01
+00425c61,9,string,slot.cpp,00401e0f
+00425c6a,87,string,"		Seeking the slot that was saved last (0..9), (highest value means the lastest save)
+",00401e14
+00425cc1,9,string,slot.cpp,00401e30
+00425cca,9,string,slot.cpp,00401e5d
+00425cd3,9,string,slot.cpp,00401e85
+00425cdc,26,string,"		Found the last time %d
+",00401e8a
+00425cf6,9,string,slot.cpp,00401e8f
+00425cff,9,string,slot.cpp,00401ed5
+00425d08,9,string,slot.cpp,00401efa
+00425d11,9,string,slot.cpp,00401f28
+00425d1a,9,string,slot.cpp,00401f4e
+00425d23,9,string,slot.cpp,00401f70
+00425d2c,9,string,slot.cpp,00401fa0
+00425d35,9,string,slot.cpp,004020a8
+00425d3e,9,string,slot.cpp,004020bf
+00425d47,9,string,slot.cpp,004020cd
+00425d50,9,string,slot.cpp,004020f0
+00425d59,9,string,slot.cpp,00402101
+00425d62,9,string,slot.cpp,00402125
+00425d6b,9,string,slot.cpp,0040213b
+00425d74,9,string,slot.cpp,0040215a
+00425d7d,9,string,slot.cpp,00402175
+00425d86,9,string,slot.cpp,0040218c
+00425d8f,9,string,slot.cpp,0040219d
+00425d98,9,string,slot.cpp,004021c1
+00425da1,9,string,slot.cpp,004021d7
+00425daa,9,string,slot.cpp,004021f6
+00425db3,9,string,slot.cpp,00402214
+00425dbc,9,string,slot.cpp,0040222b
+00425dc5,9,string,slot.cpp,00401fdc
+00425dce,9,string,slot.cpp,00401ff3
+00425dd7,9,string,slot.cpp,0040200d
+00425de0,9,string,slot.cpp,00402024
+00425de9,9,string,slot.cpp,00402032
+00425df2,9,string,slot.cpp,00402055
+00425dfb,9,string,slot.cpp,00402068
+00425e04,9,string,slot.cpp,00402086
+00425e0d,20,string,		Slot %d created(),00402246
+00425e21,9,string,slot.cpp,00402267
+00425e2a,27,string,"	%s(%d): clear_slot (%d) 
+",00402267
+00425e45,9,string,slot.cpp,00402289
+00425e4e,47,string,"		Reseting the time when the slots were saved
+",00402295
+00425e7d,9,string,slot.cpp,004022b1
+00425e86,9,string,slot.cpp,004022c8
+00425e8f,9,string,slot.cpp,004022ed
+00425e98,9,string,slot.cpp,0040230c
+00425ea1,14,string,"		Done reset
+",00402311
+00425eaf,9,string,slot.cpp,00402323
+00425eb8,9,string,slot.cpp,00402349
+00425ec1,9,string,slot.cpp,0040236f
+00425eca,9,string,slot.cpp,00402466
+00425ed3,9,string,slot.cpp,0040247d
+00425edc,9,string,slot.cpp,00402490
+00425ee5,9,string,slot.cpp,004024ae
+00425eee,9,string,slot.cpp,004024cc
+00425ef7,9,string,slot.cpp,004024e3
+00425f00,9,string,slot.cpp,004024f4
+00425f09,9,string,slot.cpp,00402518
+00425f12,9,string,slot.cpp,00402533
+00425f1b,9,string,slot.cpp,0040254a
+00425f24,9,string,slot.cpp,0040255b
+00425f2d,9,string,slot.cpp,0040257f
+00425f36,9,string,slot.cpp,0040259d
+00425f3f,9,string,slot.cpp,004025b4
+00425f48,9,string,slot.cpp,004025c5
+00425f51,9,string,slot.cpp,004025e9
+00425f5a,9,string,slot.cpp,0040239c
+00425f63,9,string,slot.cpp,004023b3
+00425f6c,9,string,slot.cpp,004023c1
+00425f75,9,string,slot.cpp,004023e4
+00425f7e,9,string,slot.cpp,004023f7
+00425f87,9,string,slot.cpp,00402415
+00425f90,9,string,slot.cpp,00402426
+00425f99,9,string,slot.cpp,00402444
+00425fa2,9,string,slot.cpp,00402601
+00425fab,26,string,"	%s(%d): reset_slot (%d)
+",00402601
+00425fc5,9,string,slot.cpp,00402626
+00425fce,9,string,slot.cpp,00402637
+00425fd7,9,string,slot.cpp,0040265d
+00425fe0,9,string,slot.cpp,00402684
+00425fe9,9,string,slot.cpp,004026ad
+00425ff2,9,string,slot.cpp,004026d6
+00425ffb,9,string,slot.cpp,004027dc
+00426004,9,string,slot.cpp,004027f3
+0042600d,9,string,slot.cpp,00402806
+00426016,9,string,slot.cpp,00402824
+0042601f,9,string,slot.cpp,00402835
+00426028,9,string,slot.cpp,00402859
+00426031,9,string,slot.cpp,0040286f
+0042603a,9,string,slot.cpp,0040288e
+00426043,9,string,slot.cpp,004028a9
+0042604c,9,string,slot.cpp,004028c0
+00426055,9,string,slot.cpp,004028d1
+0042605e,9,string,slot.cpp,004028f5
+00426067,9,string,slot.cpp,0040290b
+00426070,9,string,slot.cpp,0040292a
+00426079,9,string,slot.cpp,00402948
+00426082,9,string,slot.cpp,0040295f
+0042608b,9,string,slot.cpp,00402712
+00426094,9,string,slot.cpp,00402729
+0042609d,9,string,slot.cpp,00402737
+004260a6,9,string,slot.cpp,0040275a
+004260af,9,string,slot.cpp,0040276d
+004260b8,9,string,slot.cpp,0040278b
+004260c1,9,string,slot.cpp,0040279c
+004260ca,9,string,slot.cpp,004027ba
+004260d3,9,string,slot.cpp,00402979
+004260dc,35,string,"	%s(%d): load_tmp_slotdbase (%s) 
+",00402979
+004260ff,9,string,slot.cpp,004029a7
+00426108,72,string,"%s(%d): load_tmp_slotdbase():
+File %s does not exist. Loading aborted.
+",004029ac
+00426150,9,string,slot.cpp,00402b50
+00426159,35,string,"	%s(%d): save_tmp_slotdbase (%s) 
+",00402b50
+0042617c,9,string,slot.cpp,00402b89
+00426185,63,string,"%s(%d): save_tmp_slotdbase():
+Error(%d) while writing file%s.
+",00402b8e
+004261c4,9,string,slot.cpp,004029de
+004261cd,27,string,"	%s(%d): init_slotdbase()
+",004029de
+004261e8,9,string,SLOT.A2R,004029fb
+004261f2,9,string,slot.cpp,00402a14
+004261fb,9,string,slot.cpp,00402a42
+00426204,9,string,slot.cpp,00402a61
+0042620d,9,string,slot.cpp,00402a81
+00426216,9,string,slot.cpp,00402aa0
+0042621f,9,string,slot.cpp,00402abf
+00426228,9,string,slot.cpp,00402ae1
+00426231,9,string,SLOT.A2R,00402b1b
+0042623a,9,string,slot.cpp,00402b34
+00426243,35,string,"	%s(%d): save_slotdbase ( void ) 
+",00402b34
+00426266,9,string,SLOT.A2R,00402b4b;00402b50
+0042626f,9,string,slot.cpp,00402b9f
+00426278,39,string,"	%s(%d): get_last_saved_slot ( void )
+",00402b9f
+0042629f,9,string,slot.cpp,00402bdc
+004262a8,9,string,slot.cpp,00402bfc
+004262b1,9,string,slot.cpp,00402c22
+004262ba,9,string,slot.cpp,00402c46
+004262c3,31,string,"	%s(%d): set_active_slot (%d)
+",00402c46
+004262e2,9,string,slot.cpp,00402c6b
+004262eb,9,string,slot.cpp,00402c7c
+004262f4,9,string,slot.cpp,00402ca4
+004262fd,88,string,"%s(%d): set_active_slot():
+This slot (%d) is not used so it can not be an active slot.
+",00402ca9
+00426355,9,string,slot.cpp,00402cbb
+0042635e,9,string,slot.cpp,00402ce4
+00426367,9,string,slot.cpp,00402d21
+00426370,43,string,"	%s(%d): *> update_active_slot_optie() <*
+",00402d21
+0042639b,9,string,slot.cpp,00402d41
+004263a4,9,string,slot.cpp,00402d55
+004263ad,9,string,slot.cpp,00402d86
+004263b6,88,string,"%s(%d): set_active_slot():
+This slot (%d) is not used so it can not be an active slot.
+",00402d8b
+0042640e,9,string,slot.cpp,00402d9d
+00426417,9,string,slot.cpp,00402dce
+00426420,47,string,"	%s(%d): *> update_active_slot_bediening() <*
+",00402dce
+0042644f,9,string,slot.cpp,00402def
+00426458,9,string,slot.cpp,00402e03
+00426461,9,string,slot.cpp,00402e34
+0042646a,88,string,"%s(%d): set_active_slot():
+This slot (%d) is not used so it can not be an active slot.
+",00402e39
+004264c2,9,string,slot.cpp,00402e4b
+004264cb,9,string,slot.cpp,00402e7e
+004264d4,9,string,slot.cpp,00402e7e
+004264dd,9,string,slot.cpp,00402e7e
+004264e6,8,string,L E E G,00402e7e
+004264ee,9,string,slot.cpp,
+004264f7,9,string,slot.cpp,
+00426500,9,string,slot.cpp,
+0042650a,9,string,slot.cpp,
+00426513,9,string,slot.cpp,
+0042651c,9,string,slot.cpp,
+00426525,9,string,slot.cpp,
+0042652e,9,string,slot.cpp,
+00426537,22,string,%#2.2du%#2.2dm%#2.2ds,
+0042654d,10,string,--u--m--s,
+00426557,9,string,slot.cpp,00403081
+00426560,9,string,slot.cpp,00403081
+00426569,9,string,slot.cpp,00403081
+00426572,9,string,slot.cpp,00403081
+0042657b,9,string,slot.cpp,00403124
+00426584,9,string,slot.cpp,0040329c
+0042658d,9,string,slot.cpp,0040316c
+00426596,9,string,slot.cpp,0040316c
+0042659f,9,string,slot.cpp,004031aa
+004265a8,9,string,slot.cpp,004031aa
+004265b1,9,string,slot.cpp,004031e8
+004265ba,9,string,slot.cpp,004031e8
+004265c3,9,string,slot.cpp,00403226
+004265cc,9,string,slot.cpp,00403226
+004265d5,9,string,slot.cpp,00403261
+004265de,9,string,slot.cpp,00403261
+004265e7,9,string,slot.cpp,0040329c
+004265f0,9,string,slot.cpp,0040329c
+004265fc,63,string,"%s(%d), score_check_index():
+Unknown positie (%d of %d) given
+",00403310
+0042663b,61,string,"%s(%d), score_check_level():
+Unknown level (%d of %d) given
+",00403332
+00426678,10,string,score.cpp,00403354
+00426682,35,string,"	%s(%d): load_tmp_scoredbase (%s)
+",00403354
+004266a5,10,string,score.cpp,00403382
+004266af,74,string,"%s(%d): load_tmp_scoredbase():
+ File %s does not exist. Loading aborted.
+",00403387
+004266f9,10,string,score.cpp,00403487
+00426703,33,string,"	%s(%d):save_tmp_scoredbase(%s)
+",00403487
+00426724,10,string,score.cpp,004034c0
+0042672e,65,string,"%s(%d): save_tmp_scoredbase():
+Error(%d) while writing file %s.
+",004034c5
+0042676f,10,string,score.cpp,004033b9
+00426779,28,string,"	%s(%d): init_scoredbase()
+",004033b9
+00426795,10,string,SCORE.A2R,004033d6
+0042679f,10,string,SCORE.A2R,004033eb
+004267a9,10,string,score.cpp,00403423
+004267b3,10,string,score.cpp,00403437
+004267bd,10,string,score.cpp,00403403
+004267c7,10,string,score.cpp,0040346b
+004267d1,30,string,"	%s(%d): save_scoredbase () 
+",0040346b
+004267ef,10,string,SCORE.A2R,00403482;00403487
+004267f9,10,string,score.cpp,004034d6
+00426803,10,string,score.cpp,00403510
+0042680d,10,string,score.cpp,00403510
+00426817,10,string,score.cpp,004035a2
+00426821,40,string,"	%s(%d): add_new_hiscore ( %s, %d, %d)
+",004035a2
+00426849,35,string,"		Creating sort buffer of hiscore
+",004035c9
+0042686c,10,string,score.cpp,004035e4
+00426876,10,string,score.cpp,00403601
+00426880,29,string,"		Done creating sort buffer
+",0040363f
+0042689d,67,string,"		Done initializing current score to hiscore list and start qsort
+",00403679
+004268e0,40,string,"		Done sorting and now start copy_back
+",004036b8
+00426908,10,string,score.cpp,004036d3
+00426912,10,string,score.cpp,00403720
+0042691c,40,string,"	%s(%d): add_new_levelscore (%s,%d,%d)
+",00403720
+00426944,29,string,"		Creating sort buffer list
+",00403720
+00426961,10,string,score.cpp,00403720
+0042696b,10,string,score.cpp,00403720
+00426975,10,string,score.cpp,00403720
+0042697f,10,string,score.cpp,00403720
+00426989,29,string,"		Done creating sort buffer
+",00403720
+004269a6,71,string,"		Done initializing current score to level score list and start qsort
+",00403720
+004269ed,40,string,"		Done sorting and now start copy_back
+",00403720
+00426a15,10,string,score.cpp,00403720
+00426a1f,13,string,score.cpp,00403720
+00426a2c,10,string,infio.cpp,004038f4
+00426a36,28,string,"
+
+%s(%d): *> LOAD INFIO <*
+",004038f4
+00426a52,10,string,INFIO.INI,004038f4
+00426a5c,10,string,INFIO.INI,004038f4
+00426a66,10,string,infio.cpp,004038f4
+00426a70,48,string,"
+
+%s(%d): *> INFIO_INI_FILE = %d does exist <*
+",004038f4
+00426aa0,10,string,INFIO.INI,004038f4
+00426aaa,11,string,RACE_KLAAR,004038f4
+00426ac4,12,string,ACTIVE_SLOT,004038f4
+00426adf,7,string,ETAPPE,004038f4
+00426aeb,11,string,EINDE_DOOR,004038f4
+00426afb,8,string,POSITIE,004038f4
+00426b08,8,string,RACER_1,004038f4
+00426b15,8,string,RACER_2,004038f4
+00426b22,8,string,RACER_3,004038f4
+00426b2f,8,string,RACER_4,004038f4
+00426b3c,8,string,RACER_5,004038f4
+00426b49,7,string,TIJD_1,004038f4
+00426b55,7,string,TIJD_2,004038f4
+00426b61,7,string,TIJD_3,004038f4
+00426b6d,7,string,TIJD_4,004038f4
+00426b79,7,string,TIJD_5,004038f4
+00426b85,7,string,FINALE,004038f4
+00426b91,10,string,BEDIENING,004038f4
+00426b9b,8,string,CONTROL,004038f4
+00426ba3,10,string,KEY_LINKS,004038f4
+00426bad,8,string,CONTROL,004038f4
+00426bb5,11,string,KEY_RECHTS,004038f4
+00426bc0,8,string,CONTROL,004038f4
+00426bc8,8,string,KEY_GAS,004038f4
+00426bd0,8,string,CONTROL,004038f4
+00426bd8,8,string,KEY_REM,004038f4
+00426be0,8,string,CONTROL,004038f4
+00426be8,11,string,KEY_ACTIE1,004038f4
+00426bf3,8,string,CONTROL,004038f4
+00426bfb,11,string,KEY_ACTIE2,004038f4
+00426c06,8,string,CONTROL,004038f4
+00426c0e,7,string,GELUID,004038f4
+00426c15,7,string,OPTION,004038f4
+00426c1c,10,string,RESOLUTIE,004038f4
+00426c26,7,string,OPTION,004038f4
+00426c32,7,string,OPTION,004038f4
+00426c39,13,string,DISPLAY_MODE,004038f4
+00426c46,7,string,OPTION,004038f4
+00426c4d,8,string,HORIZON,004038f4
+00426c55,7,string,OPTION,004038f4
+00426c5c,9,string,DASHBORD,004038f4
+00426c65,7,string,OPTION,004038f4
+00426c6c,7,string,DETAIL,004038f4
+00426c73,7,string,OPTION,004038f4
+00426c7a,7,string,CAMERA,004038f4
+00426c81,7,string,OPTION,004038f4
+00426c88,8,string,VMUZIEK,004038f4
+00426c90,7,string,OPTION,004038f4
+00426c97,8,string,VEFFECT,004038f4
+00426c9f,7,string,OPTION,004038f4
+00426ca6,10,string,INFIO.INI,004038f4
+00426cb0,10,string,infio.cpp,004038f4
+00426cba,52,string,"
+
+%s(%d): *> INFIO_INI_FILE = %d does NOT exist <*
+",004038f4
+00426cee,10,string,INFIO.INI,004038f4
+00426cf8,10,string,infio.cpp,00403c46
+00426d02,28,string,"
+
+%s(%d): *> SAVE INFIO <*
+",00403c46
+00426d1e,10,string,INFIO.INI,00403c46
+00426d28,11,string,RACE_KLAAR,00403c46
+00426d42,12,string,ACTIVE_SLOT,00403c46
+00426d5d,7,string,ETAPPE,00403c46
+00426d69,11,string,EINDE_DOOR,00403c46
+00426d79,8,string,POSITIE,00403c46
+00426d86,8,string,RACER_1,00403c46
+00426d93,8,string,RACER_2,00403c46
+00426da0,8,string,RACER_3,00403c46
+00426dad,8,string,RACER_4,00403c46
+00426dba,8,string,RACER_5,00403c46
+00426dc7,7,string,TIJD_1,00403c46
+00426dd3,7,string,TIJD_2,00403c46
+00426ddf,7,string,TIJD_3,00403c46
+00426deb,7,string,TIJD_4,00403c46
+00426df7,7,string,TIJD_5,00403c46
+00426e03,7,string,FINALE,00403c46
+00426e0f,10,string,BEDIENING,00403c46
+00426e19,8,string,CONTROL,00403c46
+00426e21,10,string,KEY_LINKS,00403c46
+00426e2b,8,string,CONTROL,00403c46
+00426e33,11,string,KEY_RECHTS,00403c46
+00426e3e,8,string,CONTROL,00403c46
+00426e46,8,string,KEY_GAS,00403c46
+00426e4e,8,string,CONTROL,00403c46
+00426e56,8,string,KEY_REM,00403c46
+00426e5e,8,string,CONTROL,00403c46
+00426e66,11,string,KEY_ACTIE1,00403c46
+00426e71,8,string,CONTROL,00403c46
+00426e79,11,string,KEY_ACTIE2,00403c46
+00426e84,8,string,CONTROL,00403c46
+00426e8c,7,string,GELUID,00403c46
+00426e93,7,string,OPTION,00403c46
+00426e9a,10,string,RESOLUTIE,00403c46
+00426ea4,7,string,OPTION,00403c46
+00426eb0,7,string,OPTION,00403c46
+00426eb7,13,string,DISPLAY_MODE,00403c46
+00426ec4,7,string,OPTION,00403c46
+00426ecb,8,string,HORIZON,00403c46
+00426ed3,7,string,OPTION,00403c46
+00426eda,9,string,DASHBORD,00403c46
+00426ee3,7,string,OPTION,00403c46
+00426eea,7,string,DETAIL,00403c46
+00426ef1,7,string,OPTION,00403c46
+00426ef8,7,string,CAMERA,00403c46
+00426eff,7,string,OPTION,00403c46
+00426f06,8,string,VMUZIEK,00403c46
+00426f0e,7,string,OPTION,00403c46
+00426f15,8,string,VEFFECT,00403c46
+00426f1d,7,string,OPTION,00403c46
+00426f24,10,string,infio.cpp,00403f9c
+00426f2e,29,string,"
+
+%s(%d) : *> INIT INFIO <*
+",00403f9c
+00426f4b,10,string,INFIO.INI,00403f9c
+00426f55,10,string,INFIO.INI,00403f9c
+00426f5f,25,string,"	Creating infio file %s
+",00403f9c
+00426f78,10,string,INFIO.INI,00403f9c
+00426f82,23,string,"Loading infio file %s
+",00403f9c
+00426f99,9,string,Etappe 1,
+00426fa2,9,string,Etappe 2,00432da0
+00426fab,9,string,Etappe 3,00432da4
+00426fb4,9,string,Etappe 4,00432da8
+00426fbd,9,string,Etappe 5,00432dac
+00426fc6,9,string,Etappe 6,00432db0
+00426fcf,11,string,Uitgereden,00432db4
+00426fda,11,string,Uitgereden,00432db8
+00426fe5,11,string,Uitgereden,00432dbc
+00426ff0,11,string,Uitgereden,00432dc0
+00426ffc,17,string,"snd_buffer = %d
+",00404155
+0042700d,26,string,"not busy snd_buffer = %d
+",00404155
+00427027,11,string,m_main.cpp,00404196
+00427032,6,string,%-16s,00404196
+00427038,11,string,m_main.cpp,
+00427048,11,string,m_main.cpp,
+00427058,12,string,Toetsenbord,
+00427064,9,string,Joypad 1,
+0042706d,6,string,Stuur,
+00427073,9,string,Onbekend,
+0042707f,15,string,3D Accelerator,00404292
+0042708e,10,string,320 x 200,00404292
+00427098,10,string,640 x 480,00404292
+004270a2,9,string,Onbekend,00404292
+004270ae,25,string,"
+
+ *> DISPLAY_INFO %d<*
+",004042ea
+004270c7,24,string,"*> END DISPLAY_INFO <*
+",004043ad
+004270df,60,string,"%s(%d), mm_af_image() : Could not load frame %d of ANIM %d
+",004043be
+0042711b,11,string,m_main.cpp,00404400
+00427126,11,string,m_main.cpp,00404400
+00427131,11,string,m_main.cpp,00404400
+0042713c,11,string,m_main.cpp,00404400
+00427147,11,string,m_main.cpp,00404400
+00427152,11,string,m_main.cpp,00404400
+0042715d,11,string,m_main.cpp,00404564
+00427168,62,string,"%s(%d): mm_animate_map ()
+Illegal level (%d of max %d) given
+",00404564
+004271a6,21,string,"
+
+LEVEL SHOWN = %d
+
+",00404564
+004271bb,11,string,m_main.cpp,004045a6
+004271c6,10,string,hoofd.pcx,00404610
+004271d0,10,string,hoofd.pcx,00404610
+004271da,13,string,"Use config 
+",00404610
+004271e7,11,string,m_main.cpp,00404651
+004271f2,37,string,"%s(%d) : Could not load mm_menu_cfg
+",00404656
+00427217,18,string,"reset anim base 
+",00404663
+00427229,12,string,"hide mouse
+",00404675
+00427235,14,string,"mouse hidden
+",00404687
+00427243,12,string,"wipes done
+",004046ad
+0042724f,11,string,m_main.cpp,004046bf
+0042725a,15,string,"activate form
+",004046f8
+00427269,10,string,"end open
+",0040470f
+00427273,35,string,"mm_close_screen ( ) ,destroy form
+",00404724
+00427296,15,string,"Wait finished
+",00404744
+004272a5,16,string,"form destroyed
+",00404756
+004272b5,43,string,"exit () mm_close_screen ( ) ,destroy form
+",0040478c
+004272e0,10,string,SCORE.TMP,00404798
+004272ea,11,string,m_main.cpp,00404798
+004272f5,11,string,m_main.cpp,00404798
+00427300,11,string,m_main.cpp,00404798
+0042730b,11,string,m_main.cpp,00404798
+00427316,11,string,m_main.cpp,00404798
+00427321,11,string,m_main.cpp,00404798
+0042732c,10,string,SCORE.TMP,00404798
+00427336,10,string,SCORE.TMP,00404798
+00427340,11,string,m_main.cpp,004048df
+0042734b,11,string,m_main.cpp,004048df
+00427356,11,string,m_main.cpp,004048df
+00427361,11,string,m_main.cpp,004048df
+0042736c,11,string,m_main.cpp,004048df
+00427377,11,string,m_main.cpp,004048df
+00427382,11,string,m_main.cpp,00404a74
+0042738d,11,string,click3.wav,00404af1
+00427398,11,string,click3.wav,00404af1
+004273a3,11,string,click1.wav,00404af1
+004273ae,11,string,click1.wav,00404af1
+004273b9,11,string,click1.wav,00404af1
+004273c4,11,string,click1.wav,00404af1
+004273cf,11,string,click1.wav,00404af1
+004273da,11,string,m_main.cpp,00404af1
+004273e5,11,string,click1.wav,00404af1
+004273f0,11,string,click1.wav,00404af1
+004273fb,10,string,MM_07.wav,00404af1
+00427405,124,string,"De huidige race wordt afgelast. Alle coureurs worden geacht opnieuw te beginnen.
+Weet je zeker dat je opnieuw wil beginnen?",00404af1
+00427481,11,string,click1.wav,00404af1
+0042748c,10,string,MM_06.wav,00404af1
+00427496,54,string,Weet je zeker dat je de huidige race wil onderbreken?,00404af1
+00427514,10,string,speed.wav,00432fb4
+0042751e,11,string,energy.wav,00432fb8
+00427529,11,string,jammin.wav,00432fbc
+00427534,10,string,moody.wav,00432fc0
+0042753e,10,string,disco.wav,00432fc4
+00427548,11,string,speed2.wav,00432fc8
+00427554,12,string,m_start.cpp,00404f10
+00427560,77,string,"%s(%d), mst_draw_selected_slot_info () :
+Could not load frame %d of ANIM %d
+",00404f10
+004275ad,12,string,m_start.cpp,00404f10
+004275b9,6,string,%-16s,00404f10
+004275bf,12,string,m_start.cpp,
+004275cb,6,string,%-16s,
+004275d1,12,string,m_start.cpp,00405001
+004275e1,12,string,m_start.cpp,
+004275f2,12,string,m_start.cpp,00405090
+004275fe,46,string,"%s(%d): mst_draw_slot_info(%d), initializing
+",00405090
+0042762c,12,string,m_start.cpp,00405090
+00427638,68,string,"%s(%d), mst_draw_slot_info () :
+Could not load frame %d of ANIM %d
+",00405090
+0042767c,12,string,m_start.cpp,00405090
+00427688,12,string,m_start.cpp,00405090
+00427694,12,string,m_start.cpp,00405090
+004276a0,34,string,"	%d>, naam %s, level %d, tijd %d
+",00405090
+004276c2,12,string,m_start.cpp,00405090
+004276ce,14,string,"	printing %s
+",00405090
+004276dc,12,string,m_start.cpp,00405090
+004276e8,6,string,%-16s,00405090
+004276ee,12,string,m_start.cpp,
+004276fa,6,string,%-16s,
+00427700,12,string,m_start.cpp,00405258
+00427710,12,string,m_start.cpp,00405258
+00427721,12,string,m_start.cpp,004052e8
+0042772d,40,string,"%s(%d): mst_print_slot(), initializing
+",004052e8
+00427755,12,string,m_start.cpp,004052e8
+00427761,42,string,"%s(%d): mst_print_slot(), end slot print
+",004052e8
+0042778b,12,string,m_start.cpp,0040537f
+00427797,40,string,"%s(%d): mst_print_slot(), initializing
+",0040537f
+004277bf,12,string,m_start.cpp,0040537f
+004277cb,42,string,"%s(%d): mst_print_slot(), end slot print
+",0040537f
+004277f5,12,string,LOGO256.PCX,00405429
+00427801,13,string,algintro.wav,00405429
+0042780e,12,string,m_start.cpp,004054d9
+0042781a,41,string,"%s(%d): mst_open_screen(), initializing
+",004054d9
+00427843,12,string,NSPEL_1.PCX,004054d9
+0042784f,12,string,m_start.cpp,004054d9
+0042785b,55,string,"%s(%d): mst_open_screen(), Could not load mc_menu_cfg
+",004054d9
+00427892,12,string,m_start.cpp,004054d9
+0042789e,44,string,"%s(%d): mst_open_screen(), initialize slot
+",004054d9
+004278ca,12,string,m_start.cpp,004054d9
+004278d6,44,string,"%s(%d): mst_open_screen(), initialize form
+",004054d9
+00427902,12,string,m_start.cpp,00405598
+0042790e,42,string,"%s(%d): mst_close_screen(), destroy form
+",00405598
+00427938,21,string,"
+
+ *> START MENU <*
+",004055ed
+0042794d,12,string,m_start.cpp,004055ed
+00427959,11,string,MNS_00.wav,004055ed
+00427964,12,string,m_start.cpp,004055ed
+00427970,11,string,MNS_01.wav,004055ed
+0042797b,51,string,Vul je naam in en wordt lid van de A2 Racing Club!,004055ed
+004279ae,12,string,m_start.cpp,004055ed
+004279ba,23,string,"%s(%d): activate form
+",004055ed
+004279d1,11,string,click1.wav,0040573d
+004279dc,11,string,click3.wav,0040573d
+004279e7,11,string,click3.wav,0040573d
+004279f2,11,string,click3.wav,0040573d
+004279fd,11,string,click1.wav,0040573d
+00427a08,12,string,m_start.cpp,0040573d
+00427a14,11,string,MNS_01.wav,0040573d
+00427a1f,51,string,Vul je naam in en wordt lid van de A2 Racing Club!,0040573d
+00427a52,31,string,"MSTART SET ACTIVE SLOT %d<*%d
+",0040573d
+00427a71,12,string,m_start.cpp,0040573d
+00427a7d,11,string,click1.wav,0040573d
+00427a88,11,string,MNS_02.wav,0040573d
+00427a93,12,string,m_start.cpp,0040573d
+00427a9f,37,string,Wil je deze speler '%s' verwijderen?,0040573d
+00427ac4,11,string,click1.wav,0040573d
+00427af4,60,string,"%s(%d), mm_af_image() : Could not load frame %d of ANIM %d
+",00405ab8
+00427b30,13,string,m_bedien.cpp,00405afa
+00427b3d,13,string,m_bedien.cpp,00405b39
+00427b4a,13,string,m_bedien.cpp,00405c96
+00427b5c,13,string,m_bedien.cpp,00405dac
+00427b69,13,string,m_bedien.cpp,00405f26
+00427b76,13,string,m_bedien.cpp,00405f8d
+00427b83,25,string,"Kies nu een toets voor:
+",00405fec
+00427b9c,6,string,%s %s,00405fec
+00427ba2,11,string,click1.wav,00405fec
+00427bad,11,string,click3.wav,00405fec
+00427bb8,10,string,MC_09.wav,00405fec
+00427bc2,65,string,"Deze toets, <%s>, is eerder gedefinieerd. Kies een andere toets.",00405fec
+00427c03,10,string,MC_10.wav,00405fec
+00427c0d,27,string,De toetsen zijn ingesteld.,00405fec
+00427c2b,13,string,m_bedien.cpp,004061fb
+00427c38,53,string,%s(%d) : illegal keyboard frame image %d of ANIM %d.,004061fb
+00427c6d,13,string,m_bedien.cpp,0040629a
+00427c7a,53,string,%s(%d) : illegal joystick frame %d image of ANIM %d.,0040629a
+00427caf,13,string,m_bedien.cpp,0040631e
+00427cbc,50,string,%s(%d) : illegal wheel frame %d image of ANIM %d.,0040631e
+00427cee,13,string,m_bedien.cpp,004063f8
+00427cfb,13,string,m_bedien.cpp,004063f8
+00427d08,11,string,bedien.pcx,00406491
+00427d13,13,string,m_bedien.cpp,00406491
+00427d20,37,string,"%s(%d) : Could not load mc_menu_cfg
+",00406491
+00427d45,35,string,"mc_close_screen ( ), destroy form
+",00406527
+00427d68,13,string,m_bedien.cpp,0040654d
+00427d75,36,string,"
+
+%s(%d) : *> START MENU BEDIEN <*
+",0040654d
+00427d99,13,string,m_bedien.cpp,00406588
+00427da6,44,string,"%s(%d): joystick available %d, joystick %d
+",0040658d
+00427dd2,11,string,BEDIEN.TMP,004065a1
+00427ddd,11,string,click3.wav,0040660a
+00427de8,11,string,click3.wav,00406646
+00427df3,11,string,click1.wav,00406669
+00427dfe,11,string,click1.wav,00406680
+00427e09,11,string,click2.wav,0040684a
+00427e14,11,string,click2.wav,0040669e
+00427e1f,11,string,click2.wav,004066f5
+00427e2a,11,string,click1.wav,0040672a
+00427e35,11,string,click1.wav,0040677b
+00427e40,11,string,BEDIEN.TMP,004065cc
+00427e4b,11,string,BEDIEN.TMP,004065d6
+00427e56,13,string,m_bedien.cpp,004065ea
+00427e63,35,string,"
+
+%s(%d) : *> STOP MENU BEDIEN <*
+",004065ef
+00427f44,9,string,NUMPAD 0,
+00427f4d,9,string,NUMPAD 1,
+00427f56,9,string,NUMPAD 2,
+00427f5f,9,string,NUMPAD 3,
+00427f68,9,string,NUMPAD 4,
+00427f71,9,string,NUMPAD 5,
+00427f7a,9,string,NUMPAD 6,
+00427f83,9,string,NUMPAD 7,
+00427f8c,9,string,NUMPAD 8,
+00427f95,9,string,NUMPAD 9,
+00427fac,7,string,Rechts,
+00427fb9,6,string,SPACE,
+00427fbf,6,string,ENTER,
+00427fc5,6,string,LINKS,00405fec;00433758
+00427fcb,7,string,RECHTS,
+00427fda,7,string,TOETER,
+00427fe7,10,string,MC_05.wav,004337d8
+00427ff1,10,string,MC_06.wav,004337dc
+00427ffb,10,string,MC_07.wav,004337e0
+00428005,10,string,MC_08.wav,004337e4
+00428010,60,string,"%s(%d), mo_af_image() : Could not load frame %d of ANIM %d
+",00406898
+0042804c,13,string,m_opties.cpp,00406919
+00428059,13,string,m_opties.cpp,00406919
+00428066,13,string,m_opties.cpp,00406919
+00428073,13,string,m_opties.cpp,00406919
+00428080,13,string,m_opties.cpp,00406919
+0042808d,13,string,m_opties.cpp,00406919
+0042809a,13,string,m_opties.cpp,00406919
+004280a7,13,string,m_opties.cpp,00406919
+004280b4,13,string,m_opties.cpp,00406919
+004280c1,13,string,m_opties.cpp,00406b09
+004280ce,13,string,m_opties.cpp,00406b09
+004280db,13,string,m_opties.cpp,00406b09
+004280e8,13,string,m_opties.cpp,00406b09
+004280f5,13,string,m_opties.cpp,00406b09
+00428102,13,string,m_opties.cpp,00406c0b
+0042810f,13,string,m_opties.cpp,00406c0b
+0042811c,13,string,m_opties.cpp,00406c0b
+00428129,13,string,m_opties.cpp,00406c0b
+00428136,13,string,m_opties.cpp,00406c0b
+00428143,13,string,m_opties.cpp,00406d12
+00428150,13,string,m_opties.cpp,00406d12
+0042815d,13,string,m_opties.cpp,00406d12
+0042816a,13,string,m_opties.cpp,00406d12
+00428177,13,string,m_opties.cpp,00406d12
+00428184,13,string,m_opties.cpp,00406eb0
+00428191,13,string,m_opties.cpp,00406eb0
+0042819e,13,string,m_opties.cpp,00406eb0
+004281ab,13,string,m_opties.cpp,00406fe2
+004281b8,13,string,m_opties.cpp,00406fe2
+004281c5,13,string,m_opties.cpp,0040707b
+004281d2,13,string,m_opties.cpp,0040707b
+004281df,11,string,Opties.pcx,00407114
+004281ea,13,string,m_opties.cpp,00407114
+004281f7,37,string,"%s(%d) : Could not load mo_menu_cfg
+",00407114
+0042821c,35,string,"mo_close_screen ( ) ,destroy form
+",0040718b
+0042823f,13,string,m_opties.cpp,00407242
+0042824c,35,string,"
+
+%s(%d) : *> STOP MENU OPTIES <*
+",00407242
+0042826f,11,string,Opties.TMP,00407278
+0042827a,11,string,click3.wav,00407369
+00428285,11,string,click3.wav,004073b8
+00428290,11,string,click1.wav,004073d4
+0042829b,11,string,click1.wav,004073fe
+004282a6,11,string,click1.wav,00407410
+004282b1,11,string,click3.wav,0040746f
+004282bc,11,string,click3.wav,004074a3
+004282c7,11,string,click3.wav,004074dc
+004282d2,11,string,click3.wav,00407504
+004282dd,11,string,click3.wav,00407534
+004282e8,11,string,click3.wav,0040755b
+004282f3,11,string,click3.wav,00407597
+004282fe,11,string,click3.wav,004075d8
+00428309,11,string,click3.wav,00407601
+00428314,11,string,click3.wav,0040762c
+0042831f,11,string,click3.wav,00407675
+0042832a,11,string,click3.wav,004076b5
+00428335,11,string,click3.wav,004076f5
+00428340,11,string,click3.wav,00407734
+0042834b,11,string,click3.wav,0040778b
+00428356,11,string,click3.wav,004077c2
+00428361,11,string,click3.wav,00407823
+0042836c,11,string,Opties.TMP,00407369
+00428377,31,string,"Delete temporary options file
+",00407369
+00428396,11,string,Opties.TMP,00407336
+004283a1,13,string,m_opties.cpp,0040734a
+004283ae,35,string,"
+
+%s(%d) : *> STOP MENU OPTIES <*
+",0040734f
+00428404,60,string,"%s(%d), ms_af_image() : Could not load frame %d of ANIM %d
+",00407880
+0042844b,22,string,%#2.2du%#2.2dm%#2.2ds,
+0042846e,22,string,%#2.2du%#2.2dm%#2.2ds,
+00428484,12,string,m_score.cpp,00407b7b
+00428490,12,string,m_score.cpp,00407b7b
+0042849c,12,string,m_score.cpp,00407b7b
+004284a8,12,string,m_score.cpp,00407b7b
+004284b4,12,string,m_score.cpp,00407b7b
+004284c0,10,string,Score.pcx,00407d33
+004284ca,12,string,m_score.cpp,00407d33
+004284d6,37,string,"%s(%d) : Could not load ms_menu_cfg
+",00407d33
+004284fb,10,string,Score.pcx,00407d33
+00428505,23,string,"ms_open_screen ( ) ok
+",00407d33
+0042851c,35,string,"ms_close_screen ( ), destroy form
+",00407dc2
+0042853f,11,string,click1.wav,00407de8
+0042854a,11,string,click3.wav,00407de8
+00428555,11,string,click3.wav,00407de8
+00428560,61,string,"%s(%d), mds_af_image() : Could not load frame %d of ANIM %d
+",00407ed0
+004285de,13,string,m_dscore.cpp,
+004285eb,13,string,m_dscore.cpp,
+004285f8,13,string,m_dscore.cpp,
+0042861b,13,string,m_dscore.cpp,
+00428628,38,string,"%s(%d) : Could not load mds_menu_cfg
+",
+0042864e,24,string,"mds_open_screen ( ) ok
+",
+00428666,36,string,"mds_close_screen ( ), destroy form
+",
+0042868a,14,string,click1.wav,
+00428698,12,string,m_nsplr.cpp,0040845c
+004286a4,77,string,"%s(%d), mns_draw_selected_slot_info () :
+Could not load frame %d of ANIM %d
+",0040845c
+004286f1,12,string,m_nsplr.cpp,0040845c
+004286fd,6,string,%-16s,0040845c
+00428703,12,string,m_nsplr.cpp,
+0042870f,6,string,%-16s,
+00428715,12,string,m_nsplr.cpp,
+00428725,12,string,m_nsplr.cpp,
+00428736,12,string,m_nsplr.cpp,004085cd
+00428742,46,string,"%s(%d): mns_draw_slot_info(%d), initializing
+",004085cd
+00428770,12,string,m_nsplr.cpp,0040861c
+0042877c,68,string,"%s(%d), mns_draw_slot_info () :
+Could not load frame %d of ANIM %d
+",00408621
+004287c0,12,string,m_nsplr.cpp,00408633
+004287cc,12,string,m_nsplr.cpp,00408662
+004287d8,12,string,m_nsplr.cpp,0040868a
+004287e4,34,string,"	%d>, naam %s, level %d, tijd %d
+",004086b3
+00428806,12,string,m_nsplr.cpp,004086fc
+00428812,6,string,%-16s,0040870e
+00428818,12,string,m_nsplr.cpp,
+00428824,6,string,%-16s,
+0042882a,12,string,m_nsplr.cpp,
+0042883a,12,string,m_nsplr.cpp,
+0042884b,12,string,m_nsplr.cpp,004087f4
+00428857,43,string,"%s(%d): mns_reselect_slot(), initializing
+",004087f4
+00428882,12,string,m_nsplr.cpp,0040884c
+0042888e,40,string,"%s(%d): mns_print_slot(), initializing
+",0040884c
+004288b6,12,string,m_nsplr.cpp,004088b8
+004288c2,41,string,"%s(%d): mns_open_screen(), initializing
+",004088b8
+004288eb,12,string,NSPEL_2.PCX,004088d9
+004288f7,12,string,m_nsplr.cpp,004088f6
+00428903,55,string,"%s(%d): mns_open_screen(), Could not load mc_menu_cfg
+",004088fb
+0042893a,12,string,m_nsplr.cpp,00408940
+00428946,42,string,"%s(%d): mns_close_screen(), destroy form
+",00408940
+00428970,29,string,"
+
+ *> NIEUWE SPELER MENU <*
+",00408970
+0042898d,12,string,OPSTART.TMP,00408994
+00428999,11,string,click1.wav,004089ed
+004289a4,11,string,click3.wav,00408a10
+004289af,11,string,click3.wav,00408a4b
+004289ba,11,string,click3.wav,00408a8d
+004289c5,11,string,click1.wav,00408abd
+004289d0,12,string,m_nsplr.cpp,00408ad0
+004289dc,11,string,MNS_01.wav,00408b25
+004289e7,51,string,Vul je naam in en wordt lid van de A2 Racing Club!,00408b33
+00428a1a,12,string,m_nsplr.cpp,00408bd5
+00428a26,11,string,click1.wav,00408bf0
+00428a31,11,string,MNS_02.wav,00408c34
+00428a3c,12,string,m_nsplr.cpp,00408c47
+00428a48,37,string,Wil je deze speler '%s' verwijderen?,00408c59
+00428a6d,11,string,click1.wav,00408cba
+00428a78,12,string,OPSTART.TMP,004089c2
+00428aa8,12,string,m_stand.cpp,00408d7c
+00428ab4,12,string,m_stand.cpp,00408d7c
+00428ac0,12,string,m_stand.cpp,00408d7c
+00428acc,12,string,m_stand.cpp,00408d7c
+00428ad8,12,string,m_stand.cpp,00408d7c
+00428ae4,12,string,m_stand.cpp,00408d7c
+00428af0,12,string,m_stand.cpp,00408d7c
+00428afc,12,string,m_stand.cpp,00408d7c
+00428b08,12,string,m_stand.cpp,00408d7c
+00428b14,12,string,m_stand.cpp,00408d7c
+00428b20,12,string,m_stand.cpp,00408d7c
+00428b2c,12,string,m_stand.cpp,00408d7c
+00428b38,12,string,m_stand.cpp,00408d7c
+00428b44,12,string,m_stand.cpp,00408d7c
+00428b50,12,string,m_stand.cpp,00408d7c
+00428b5c,12,string,m_stand.cpp,00408d7c
+00428b68,12,string,m_stand.cpp,00408d7c
+00428b74,12,string,m_stand.cpp,00408d7c
+00428b80,12,string,m_stand.cpp,00408d7c
+00428b8c,12,string,m_stand.cpp,00408d7c
+00428b98,12,string,m_stand.cpp,00408d7c
+00428ba4,12,string,m_stand.cpp,00408d7c
+00428bb0,12,string,m_stand.cpp,00408d7c
+00428bbc,12,string,m_stand.cpp,00408d7c
+00428bc8,12,string,m_stand.cpp,00408d7c
+00428bda,22,string,%#2.2du%#2.2dm%#2.2ds,00408d7c
+00428bf0,12,string,m_stand.cpp,00409243
+00428bfc,38,string,"%s(%d) : Could not load mdt_menu_cfg
+",00409243
+00428c22,24,string,"mdt_open_screen ( ) ok
+",00409243
+00428c3a,36,string,"mdt_close_screen ( ), destroy form
+",004092da
+00428c5e,11,string,click1.wav,00409325
+00428c69,12,string,Etappe1.pcx,004345f0
+00428c75,12,string,Etappe2.pcx,004345f4
+00428c81,12,string,Etappe3.pcx,004345f8
+00428c8d,12,string,Etappe4.pcx,004345fc
+00428c99,12,string,Etappe5.pcx,00434600
+00428ca5,12,string,Etappe6.pcx,00434604
+00428cb4,11,string,m_clas.cpp,004093b3
+00428cbf,38,string,"	%s(%d): mdc_create_huidige_stand ()
+",004093b3
+00428ce5,11,string,m_clas.cpp,004093b3
+00428cf0,11,string,m_clas.cpp,004093b3
+00428cfb,11,string,m_clas.cpp,004093b3
+00428d06,11,string,m_clas.cpp,004093b3
+00428d11,11,string,m_clas.cpp,004093b3
+00428d1c,11,string,m_clas.cpp,004093b3
+00428d27,11,string,m_clas.cpp,004093b3
+00428d32,71,string,"		Done initializing current score to level score list and start qsort
+",004093b3
+00428d7f,22,string,%#2.2du%#2.2dm%#2.2ds,0040956e
+00428d95,11,string,m_clas.cpp,00409739
+00428da0,12,string,TStand2.pcx,00409739
+00428dac,11,string,TStand.pcx,00409739
+00428db7,11,string,m_clas.cpp,00409739
+00428dc2,38,string,"%s(%d) : Could not load mdc_menu_cfg
+",00409739
+00428de8,24,string,"mdc_open_screen ( ) ok
+",00409739
+00428e00,36,string,"mdc_close_screen ( ), destroy form
+",004097f7
+00428e24,12,string,click1.wav,00409842
+00428e30,33,string,not enough memory for animations,004098a0
+00428e51,10,string,a2mrc.img,004098a0
+00428e5b,37,string,not enough memory for animation data,004098a0
+00428e80,33,string,not enough memory for animations,00409903
+00428ea1,10,string,a2mrc.img,00409903
+00428eab,37,string,not enough memory for animation data,00409903
+00428ed0,13,string,menuanim.cpp,0040994a
+00428edd,42,string, %s(%d) : please call init_anims () first,0040994a
+00428f07,10,string,a2mrc.ind,0040994a
+00428f11,10,string,a2mrc.img,0040994a
+00428f1b,13,string,menuanim.cpp,004099ce
+00428f28,42,string, %s(%d) : please call init_anims () first,004099ce
+00428f52,13,string,menuanim.cpp,00409a11
+00428f5f,42,string, %s(%d) : please call init_anims () first,00409a11
+00428f89,10,string,a2mrc.ind,00409a11
+00428f93,10,string,a2mrc.img,00409a11
+00428f9d,13,string,menuanim.cpp,00409a95
+00428faa,42,string, %s(%d) : please call init_anims () first,00409a95
+00428fd4,13,string,menuanim.cpp,00409ac5
+00428fe1,42,string, %s(%d) : please call init_anims () first,00409ac5
+0042900b,10,string,a2mrc.ind,00409ac5
+00429015,10,string,a2mrc.img,00409ac5
+0042901f,13,string,menuanim.cpp,00409b49
+0042902c,42,string, %s(%d) : please call init_anims () first,00409b49
+00429056,13,string,menuanim.cpp,00409b79
+00429063,42,string, %s(%d) : please call init_anims () first,00409b79
+0042908d,10,string,a2mrc.ind,00409b79
+00429097,10,string,a2mrc.img,00409b79
+004290a1,13,string,menuanim.cpp,00409bfd
+004290ae,42,string, %s(%d) : please call init_anims () first,00409bfd
+004290d8,13,string,menuanim.cpp,00409c2d
+004290e5,42,string, %s(%d) : please call init_anims () first,00409c2d
+0042910f,10,string,a2mrc.ind,00409c2d
+00429119,10,string,a2mrc.img,00409c2d
+00429123,13,string,menuanim.cpp,00409cb1
+00429130,42,string, %s(%d) : please call init_anims () first,00409cb1
+0042915a,13,string,menuanim.cpp,00409ce1
+00429167,42,string, %s(%d) : please call init_anims () first,00409ce1
+00429191,10,string,a2mrc.ind,00409ce1
+0042919b,10,string,a2mrc.img,00409ce1
+004291a5,13,string,menuanim.cpp,00409d65
+004291b2,42,string, %s(%d) : please call init_anims () first,00409d65
+004291dc,13,string,menuanim.cpp,00409d95
+004291e9,42,string, %s(%d) : please call init_anims () first,00409d95
+00429213,10,string,a2mrc.ind,00409d95
+0042921d,10,string,a2mrc.img,00409d95
+00429227,13,string,menuanim.cpp,00409e19
+00429234,42,string, %s(%d) : please call init_anims () first,00409e19
+0042925e,13,string,menuanim.cpp,00409e4a
+0042926b,42,string, %s(%d) : please call init_anims () first,00409e4a
+00429295,10,string,a2mrc.ind,00409e4a
+0042929f,10,string,a2mrc.img,00409e4a
+004292a9,13,string,menuanim.cpp,00409ecd
+004292b6,42,string, %s(%d) : please call init_anims () first,00409ecd
+004292e0,13,string,menuanim.cpp,00409efd
+004292ed,42,string, %s(%d) : please call init_anims () first,00409efd
+00429317,10,string,a2mrc.ind,00409efd
+00429321,10,string,a2mrc.img,00409efd
+0042932b,13,string,menuanim.cpp,00409f81
+00429338,42,string, %s(%d) : please call init_anims () first,00409f81
+00429362,13,string,menuanim.cpp,00409fb2
+0042936f,42,string, %s(%d) : please call init_anims () first,00409fb2
+00429399,10,string,a2mrc.ind,00409fb2
+004293a3,10,string,a2mrc.img,00409fb2
+004293ad,13,string,menuanim.cpp,0040a036
+004293ba,42,string, %s(%d) : please call init_anims () first,0040a036
+004293e4,13,string,menuanim.cpp,0040a066
+004293f1,42,string, %s(%d) : please call init_anims () first,0040a066
+0042941b,10,string,a2mrc.ind,0040a066
+00429425,10,string,a2mrc.img,0040a066
+0042942f,13,string,menuanim.cpp,0040a0ea
+0042943c,42,string, %s(%d) : please call init_anims () first,0040a0ea
+00429466,13,string,menuanim.cpp,0040a119
+00429473,42,string, %s(%d) : please call init_anims () first,0040a119
+0042949d,10,string,a2mrc.ind,0040a119
+004294a7,10,string,a2mrc.img,0040a119
+004294b1,13,string,menuanim.cpp,0040a19d
+004294be,42,string, %s(%d) : please call init_anims () first,0040a19d
+004294e8,12,string,reqwarn.cpp,0040a1d0
+004294f4,54,string,"%s(%d), reqw_open () : Could not load reqwarn_cfg ()
+",0040a1d0
+0042952a,12,string,reqwarn.cpp,0040a1d0
+00429536,59,string,"%s(%d), reqw_open () : Could not load frame %d of ANIM %d
+",0040a1d0
+00429571,31,string,"reqw_close ( ), destroy form
+",0040a2b6
+00429590,17,string,"snd_buffer = %d
+",0040a3a4
+004295a1,23,string,"snd_buffer is busy %d
+",0040a3a4
+004295b8,26,string,"snd_buffer is stopped %d
+",0040a3a4
+004295d2,26,string,"not busy snd_buffer = %d
+",0040a3a4
+004295ec,17,string,"snd_buffer = %d
+",0040a401
+004295fd,26,string,"not busy snd_buffer = %d
+",0040a42c
+00429617,13,string,reqvraag.cpp,0040a433
+00429624,55,string,"%s(%d), reqv_open () : Could not load reqvraag_cfg ()
+",0040a433
+0042965b,13,string,reqvraag.cpp,0040a433
+00429668,59,string,"%s(%d), reqv_open () : Could not load frame %d of ANIM %d
+",0040a433
+004296a3,30,string,"reqv_close ( ), destroy form
+",0040a51f
+004296c1,11,string,click2.wav,0040a571
+004296cc,11,string,click2.wav,0040a571
+004296d8,17,string,"snd_buffer = %d
+",0040a658
+004296e9,23,string,"snd_buffer is busy %d
+",0040a658
+00429700,26,string,"snd_buffer is stopped %d
+",0040a658
+0042971a,26,string,"not busy snd_buffer = %d
+",0040a658
+00429734,17,string,"snd_buffer = %d
+",0040a6b5
+00429745,26,string,"not busy snd_buffer = %d
+",0040a6e0
+0042975f,13,string,reqinput.cpp,0040a6e7
+0042976c,55,string,"%s(%d), reqi_open () : Could not load reqinput_cfg ()
+",0040a6e7
+004297a3,13,string,reqinput.cpp,0040a6e7
+004297b0,59,string,"%s(%d), reqi_open () : Could not load frame %d of ANIM %d
+",0040a6e7
+004297eb,30,string,"reqi_close ( ), destroy form
+",0040a7fd
+00429809,11,string,click2.wav,0040a85e
+00429814,11,string,click2.wav,0040a85e
+0042981f,13,string,reqinput.cpp,0040a85e
+0042982c,23,string,"%s(%d) : buffer = %s
+
+",0040a85e
+00429843,11,string,click2.wav,0040a85e
+0042984e,13,string,reqinput.cpp,0040a85e
+0042985b,41,string,"%s(%d) : ENTER DETECTED for editbox %s
+
+",0040a85e
+00429884,8,string,Speler,
+0042988c,61,string,"	win_printwrapped ( focus=%d, x=%d, y=%d, maxw+%d, str=%s )
+",0040aac3
+004298cb,56,string,"	win_bprintf ( focus=%d, x=%d, y=%d, maxw+%d, str=%s )
+",0040ac58
+00429904,9,string,spel.cpp,0040ad6c
+0042990d,9,string,spel.cpp,0040ad6c
+00429916,9,string,spel.cpp,0040ad6c
+0042991f,9,string,spel.cpp,0040ad6c
+00429928,9,string,spel.cpp,0040ad6c
+00429931,9,string,spel.cpp,0040ad6c
+0042993a,9,string,spel.cpp,0040ad6c
+00429943,9,string,spel.cpp,0040ad6c
+0042994c,9,string,spel.cpp,0040ad6c
+00429955,9,string,spel.cpp,0040ad6c
+0042995e,9,string,spel.cpp,0040ad6c
+00429967,9,string,spel.cpp,0040ad6c
+00429970,9,string,spel.cpp,0040ad6c
+00429979,9,string,spel.cpp,0040ad6c
+00429982,9,string,spel.cpp,0040ad6c
+0042998b,9,string,spel.cpp,0040ad6c
+00429994,9,string,spel.cpp,0040ad6c
+0042999d,9,string,spel.cpp,0040ad6c
+004299a6,9,string,spel.cpp,0040ad6c
+004299af,9,string,spel.cpp,0040ad6c
+004299b8,9,string,spel.cpp,0040ad6c
+004299c1,9,string,spel.cpp,0040ad6c
+004299ca,9,string,spel.cpp,0040ad6c
+004299d3,9,string,spel.cpp,0040ad6c
+004299dc,9,string,spel.cpp,0040ad6c
+004299e5,9,string,spel.cpp,0040ad6c
+004299ee,22,string,"
+
+ *> HANDLE_GAME <*
+",0040b288
+00429a04,9,string,spel.cpp,0040b288
+00429a0d,9,string,spel.cpp,0040b288
+00429a16,9,string,spel.cpp,0040b288
+00429a1f,9,string,spel.cpp,0040b288
+00429a28,9,string,spel.cpp,0040b288
+00429a31,9,string,spel.cpp,0040b288
+00429a3a,9,string,spel.cpp,0040b288
+00429a43,9,string,spel.cpp,0040b288
+00429a4c,9,string,spel.cpp,0040b288
+00429a55,9,string,spel.cpp,0040b288
+00429a5e,9,string,spel.cpp,0040b288
+00429a67,9,string,spel.cpp,0040b288
+00429a70,9,string,spel.cpp,0040b288
+00429a79,9,string,spel.cpp,0040b288
+00429a82,9,string,spel.cpp,0040b288
+00429a8b,9,string,spel.cpp,0040b288
+00429a94,9,string,spel.cpp,0040b288
+00429a9d,9,string,spel.cpp,0040b288
+00429aa6,9,string,spel.cpp,0040b288
+00429aaf,9,string,spel.cpp,0040b288
+00429ab8,9,string,spel.cpp,0040b288
+00429ac1,9,string,spel.cpp,0040b288
+00429aca,9,string,spel.cpp,0040b288
+00429ad3,9,string,spel.cpp,0040b288
+00429adc,9,string,spel.cpp,0040b288
+00429ae5,9,string,spel.cpp,0040b288
+00429aee,9,string,spel.cpp,0040b288
+00429af7,9,string,rock.wav,0040b288
+00429b00,9,string,spel.cpp,0040b288
+00429b09,25,string,"	slot[%d].tijd[%d] = %d
+",0040b288
+00429b22,9,string,spel.cpp,0040b288
+00429b2b,9,string,spel.cpp,0040b288
+00429b34,9,string,spel.cpp,0040b288
+00429b3d,9,string,spel.cpp,0040b288
+00429b46,26,string,"	Level score added at %d
+",0040b288
+00429b60,29,string,"	Local Level Menu Displayed
+",0040b288
+00429b7d,9,string,spel.cpp,0040b288
+00429b86,13,string,"	Last Level
+",0040b288
+00429b93,9,string,spel.cpp,0040b288
+00429b9c,9,string,spel.cpp,0040b288
+00429ba5,9,string,spel.cpp,0040b288
+00429bae,9,string,spel.cpp,0040b288
+00429bb7,25,string,"	Last Level added at %d
+",0040b288
+00429bd0,13,string,Jeroen Lutos,00435a18
+00429bdd,12,string,Gijs Comara,00435a1c
+00429be9,13,string,Rudolf Porge,00435a20
+00429bf6,14,string,Richard Viber,00435a24
+00429c04,13,string,Brian Jakuar,00435a28
+00429c14,17,string,"snd_buffer = %d
+",0040b945
+00429c25,23,string,"snd_buffer is busy %d
+",0040b970
+00429c3c,26,string,"snd_buffer is stopped %d
+",0040b985
+00429c56,26,string,"not busy snd_buffer = %d
+",0040b993
+00429c70,17,string,"snd_buffer = %d
+",0040ba82
+00429c81,26,string,"not busy snd_buffer = %d
+",0040bac1
+00429c9b,17,string,"snd_buffer = %d
+",0040bad9
+00429cac,24,string,"snd_buffer is busy %d
+",0040bad9
+00429cc4,12,string,inifile.cpp,0040bbc8
+00429cd0,59,string,(set_ini_filename) %s(%d) : filename has incorrect lenght.,0040bbc8
+00429d0d,12,string,inifile.cpp,0040bbc8;0040bc91
+00429d19,76,string,"(write_ini_string_setting) %s(%d) : No ini file set, use set_ini_filename .",0040bc91
+00429d65,12,string,inifile.cpp,0040bcc3
+00429d71,75,string,"(write_ini_value_setting) %s(%d) : No ini file set, use set_ini_filename .",0040bcc3
+00429dbc,12,string,inifile.cpp,0040bd13
+00429dc8,74,string,"(read_ini_value_setting) %s(%d) : No ini file set, use set_ini_filename .",0040bd13
+00429e12,12,string,inifile.cpp,0040bd47
+00429e1e,78,string,"(read_ini_string_setting) %s(%d) : No ini file set, use set_ini_filename .",0040bd47
+00429e70,10,string,debug.txt,0040bd8c
+00429e7a,18,string,"Releasing screen
+",0040be73
+00429e8c,25,string,"Releasing buffer screen
+",0040becb
+00429ea5,25,string,"Releasing buffer screen
+",0040becb
+00429ebe,21,string,"Releasing dd object
+",0040becb
+00429ed3,11,string,"post quit
+",0040bf53
+00429ede,9,string,"[%d] %s
+",0040bf81
+00429eec,12,string,initlib.cpp,0040c02d
+00429ef8,35,string," %s(%d) : error flipping surfaces
+",0040c02d
+00429f1b,12,string,initlib.cpp,0040c02d
+00429f27,31,string, %s(%d) : blitting error (%s).,0040c02d
+00429f46,12,string,initlib.cpp,0040c125
+00429f52,65,string, %s(%d) : error predefined screen mode variable is out of bounds,0040c125
+00429f93,12,string,initlib.cpp,0040c125
+00429f9f,42,string, %s(%d) : unknown variable (%d) requested,0040c125
+00429fc9,12,string,initlib.cpp,0040c168
+00429fd5,42,string, %s(%d) : unknown variable (%d) requested,0040c168
+00429fff,35,string,direct draw object already created,0040c195
+0042a022,31,string,exclusive mode was already set,0040c195
+0042a041,26,string,undefined error condition,0040c195
+0042a05b,110,string,cooperative level for HWND already set. It cannot be reset while the process has surfaces or palettes created,0040c195
+0042a0c9,90,string,dd is prevented from restoring state because of subclassing the HWND dd cooperative level,0040c195
+0042a123,69,string,"this surface was implicitly created, therefore restore is impossible",0040c195
+0042a168,79,string,primary surface creation request is incompatible with existing primary surface,0040c195
+0042a1b7,49,string,one or more of the capability bits are incorrect,0040c195
+0042a1e8,27,string,direct draw invalid gui id,0040c195
+0042a203,26,string,screen mode not supported,0040c195
+0042a21d,27,string,pointer is not a dd object,0040c195
+0042a238,31,string,one or more invalid parameters,0040c195
+0042a257,24,string,pixel format is invalid,0040c195
+0042a26f,41,string,surface type incompatible with operation,0040c195
+0042a298,49,string,one or more surfaces of the dd object are locked,0040c195
+0042a2c9,74,string,"surface does not use an 8 bit palette, while the requested operation does",0040c195
+0042a313,45,string,hardware does not support alpha acceleration,0040c195
+0042a340,76,string,the setcooperativelevel must be called before attempting to create anything,0040c195
+0042a38c,75,string,hardware only dd objects not allowed; driver does not support any hardware,0040c195
+0042a3d7,58,string,there is no software emulation for the requested function,0040c195
+0042a411,44,string,exclusive mode necessary for this operation,0040c195
+0042a43d,57,string,(hardware) flipping of visible surfaces is not supported,0040c195
+0042a476,57,string,(hardware) no mipmap texture mapping hardware is present,0040c195
+0042a4af,45,string,there was no palette attached to the surface,0040c195
+0042a4dc,59,string,there is no hardware support for 16- or 256 color palettes,0040c195
+0042a517,54,string,the surface being used is not a palette based surface,0040c195
+0042a54d,57,string,(hardware) no hardware support for zbuffering is present,0040c195
+0042a586,62,string,hardware needed for this operation has already been allocated,0040c195
+0042a5c4,31,string,application out of free memory,0040c195
+0042a5e3,32,string,application out of video memory,0040c195
+0042a603,46,string,application already created a primary surface,0040c195
+0042a631,41,string,access to surface denied by other thread,0040c195
+0042a65a,48,string,access to surface denied because memory is gone,0040c195
+0042a68a,27,string,operation is not supported,0040c195
+0042a6a5,45,string,display is currently in an unsuppported mode,0040c195
+0042a6d2,35,string,previous blit is still in progress,0040c195
+0042a6f5,38,string,surface was created in different mode,0040c195
+0042a71b,19,string,unidentified error,0040c195
+0042a72e,12,string,initlib.cpp,0040c47d
+0042a73a,39,string," %s(%d) : could not lock surface (%s)
+",0040c47d
+0042a761,12,string,initlib.cpp,0040c530
+0042a76d,42,string," %s(%d) : unidentified focus error (%d).
+",0040c530
+0042a797,12,string,initlib.cpp,0040c548
+0042a7a3,39,string," %s(%d) : could not lock surface (%s)
+",0040c548
+0042a7ca,12,string,initlib.cpp,0040c5a7
+0042a7d6,42,string," %s(%d) : unidentified focus error (%d).
+",0040c5a7
+0042a800,12,string,initlib.cpp,0040c5a7
+0042a80c,39,string," %s(%d) : could not lock surface (%s)
+",0040c5a7
+0042a833,12,string,initlib.cpp,0040c67d
+0042a83f,39,string," %s(%d) : could not lock surface (%s)
+",0040c67d
+0042a866,12,string,initlib.cpp,0040c6e1
+0042a872,42,string," %s(%d) : unidentified focus error (%d).
+",0040c6e1
+0042a89c,12,string,initlib.cpp,0040c6e1
+0042a8a8,41,string," %s(%d) : could not unlock surface (%s)
+",0040c6e1
+0042a8d1,12,string,initlib.cpp,0040c776
+0042a8dd,41,string," %s(%d) : could not unlock surface (%s)
+",0040c776
+0042a906,12,string,initlib.cpp,0040c7a8
+0042a912,41,string," %s(%d) : could not create surface (%s)
+",0040c7a8
+0042a93b,12,string,initlib.cpp,0040c828
+0042a947,41,string," %s(%d) : could not create surface (%s)
+",0040c828
+0042a970,12,string,initlib.cpp,0040c8a3
+0042a97c,41,string," %s(%d) : could not create surface (%s)
+",0040c8a3
+0042a9a5,12,string,initlib.cpp,0040c91c
+0042a9b1,41,string," %s(%d) : could not create surface (%s)
+",0040c91c
+0042a9da,12,string,initlib.cpp,0040c9ab
+0042a9e6,41,string," %s(%d) : could not create surface (%s)
+",0040c9ab
+0042aa0f,12,string,initlib.cpp,0040ca38
+0042aa1b,41,string," %s(%d) : could not create surface (%s)
+",0040ca38
+0042aa44,12,string,initlib.cpp,0040cad6
+0042aa50,46,string," %s(%d) : could not get desc of surface (%s)
+",0040cad6
+0042aa7e,12,string,initlib.cpp,0040cb3e
+0042aa8a,42,string," %s(%d) : unidentified focus error (%d).
+",0040cb3e
+0042aab4,12,string,initlib.cpp,0040cbe5
+0042aac0,31,string, %s(%d) : blitting error (%s).,0040cbe5
+0042aadf,12,string,initlib.cpp,0040cc30
+0042aaeb,31,string, %s(%d) : blitting error (%s).,0040cc30
+0042ab0a,12,string,initlib.cpp,0040cc72
+0042ab16,31,string, %s(%d) : blitting error (%s).,0040cc72
+0042ab35,10,string,"creating
+",0040cd2b
+0042ab3f,12,string,initlib.cpp,0040cd94
+0042ab4b,49,string, %s(%d) : could not create primary surface (%s).,0040cd99
+0042ab7c,9,string,"locking
+",0040cda6
+0042ab85,15,string,"locking inter
+",0040cdd8
+0042ab94,14,string,"locking done
+",0040cdf1
+0042aba2,13,string,"back screen
+",0040ccfb
+0042abaf,12,string,initlib.cpp,0040ce84
+0042abbb,50,string, %s(%d) : unable to create attached surface (%s).,0040ce89
+0042abed,21,string,"back screen locking
+",0040ce96
+0042ac02,26,string,"back screen locking done
+",0040cede
+0042ac1c,13,string,"back screen
+",0040ccfb
+0042ac29,26,string,"back screen locking done
+",0040cf43
+0042ac43,19,string,"init palette done
+",0040cf63
+0042ac56,22,string,"getting pixel format
+",0040cfd0
+0042ac6c,23,string,"release buffer screen
+",0040d007
+0042ac83,21,string,"release back screen
+",0040d007
+0042ac98,25,string,"release primary surface
+",0040d007
+0042acb1,22,string,"*** init xvgalib ***
+",0040d097
+0042acc7,24,string,"failure to make window
+",0040d156
+0042acdf,16,string,"window defined
+",0040d16a
+0042acef,36,string,"starting direct draw driver search
+",0040d097
+0042ad13,17,string,"Finished search
+",0040d1b1
+0042ad24,27,string,"create direct draw object
+",0040d1c8
+0042ad3f,12,string,initlib.cpp,0040d1fa
+0042ad4b,43,string, %s(%d) : could not create dd object (%s).,0040d1ff
+0042ad76,23,string,"set cooperative level
+",0040d21f
+0042ad8d,12,string,initlib.cpp,0040d254
+0042ad99,48,string, %s(%d) : could not set cooperative level (%s).,0040d259
+0042adc9,21,string,"could not find mode
+",0040d275
+0042adde,27,string,"set display mode %dx%dx%d
+",0040d275
+0042adf9,12,string,initlib.cpp,0040d2e0
+0042ae05,43,string, %s(%d) : could not set display mode (%s).,0040d2e5
+0042ae30,15,string,"screen update
+",0040d30c
+0042ae3f,12,string,"init input
+",0040d31e
+0042ae4b,13,string,"system info
+",0040d32b
+0042ae58,12,string,initlib.cpp,0040d349
+0042ae64,65,string, %s(%d) : error predefined screen mode variable is out of bounds,0040d349
+0042aea5,12,string,initlib.cpp,0040d349
+0042aeb1,33,string," %s(%d) : mode is not available
+",0040d349
+0042aed2,22,string,"Setting display mode
+",0040d349
+0042aee8,32,string,"Setting display mode: %dx%dx%d
+",0040d349
+0042af08,12,string,initlib.cpp,0040d349
+0042af14,43,string, %s(%d) : could not set display mode (%s).,0040d349
+0042af3f,27,string,"Setting display mode done
+",0040d349
+0042af5a,12,string,initlib.cpp,0040d473
+0042af66,46,string, %s(%d) : could not set display mode (%s).,0040d473
+0042af94,78,string,request failed because resources (like priority level) were already allocated,0040d4a8
+0042afe2,34,string,specified format is not supported,0040d4a8
+0042b004,43,string,invalid parameters passed to this function,0040d4a8
+0042b02f,63,string,this function is not valid for the current state of the object,0040d4a8
+0042b06e,39,string,no sound driver is installed/available,0040d4a8
+0042b095,35,string,object doesn't support aggregation,0040d4a8
+0042b0b8,54,string,not enough memory free for the direct sound subsystem,0040d4a8
+0042b0ee,64,string,caller doesn't have the priority level needed for this function,0040d4a8
+0042b12e,55,string,unitialized error ; call the initialize function first,0040d4a8
+0042b165,44,string,this function is not supported at this time,0040d4a8
+0042b191,19,string,error unidentified,0040d4a8
+0042b1a4,53,string," %s(%d) : not enough memory to retrieve driver info
+",0040d548
+0042b1d9,8,string,"%s, %s
+",0040d5d1
+0042b1e1,9,string,SB16.VXD,0040d65f
+0042b1ea,22,string,"sb16 driver found %d
+",0040d670
+0042b205,27,string,"secondary driver found %d
+",0040d68f
+0042b220,10,string,sound.cpp,0040d708
+0042b22a,44,string," %s(%d) : error creating sound buffer (%s)
+",0040d708
+0042b256,10,string,sound.cpp,0040d708
+0042b260,37,string," %s(%d) : error setting format (%s)
+",0040d708
+0042b285,10,string,sound.cpp,0040d708
+0042b28f,52,string," %s(%d) : error starting primary sound buffer (%s)
+",0040d708
+0042b2c3,10,string,sound.cpp,0040d821
+0042b2cd,44,string," %s(%d) : error creating sound buffer (%s)
+",0040d821
+0042b2f9,10,string,sound.cpp,0040d821
+0042b303,37,string," %s(%d) : error setting format (%s)
+",0040d821
+0042b328,10,string,sound.cpp,0040d821
+0042b332,52,string," %s(%d) : error starting primary sound buffer (%s)
+",0040d821
+0042b366,10,string,sound.cpp,0040d937
+0042b370,44,string," %s(%d) : error creating sound buffer (%s)
+",0040d937
+0042b39c,10,string,sound.cpp,0040d9f7
+0042b3a6,44,string," %s(%d) : error creating sound buffer (%s)
+",0040d9f7
+0042b3d2,10,string,sound.cpp,0040d9f7
+0042b3dc,47,string," %s(%d) : error creating 3d sound buffer (%s)
+",0040d9f7
+0042b40b,10,string,sound.cpp,0040dae7
+0042b415,47,string," %s(%d) : error duplicating sound buffer (%s)
+",0040dae7
+0042b444,10,string,sound.cpp,0040db28
+0042b44e,49,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",0040db28
+0042b47f,10,string,sound.cpp,0040db28
+0042b489,47,string," %s(%d) : getting sound status failed %d (%s)
+",0040db28
+0042b4b8,10,string,sound.cpp,0040dbbf
+0042b4c2,49,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",0040dbbf
+0042b4f3,10,string,sound.cpp,0040dbbf
+0042b4fd,47,string," %s(%d) : getting sound status failed %d (%s)
+",0040dbbf
+0042b52c,10,string,sound.cpp,0040dbbf
+0042b536,45,string," %s(%d) : error releasing sound buffer (%s)
+",0040dbbf
+0042b563,10,string,sound.cpp,0040dbbf
+0042b56d,45,string," %s(%d) : error releasing sound buffer (%s)
+",0040dbbf
+0042b59a,12,string,"%d used %d
+",0040ddc0
+0042b5a6,12,string,"%d used %d
+",0040de01
+0042b5b2,13,string,"deleting %d
+",0040de54
+0042b5bf,10,string,sound.cpp,0040dec8
+0042b5c9,45,string," %s(%d) : error releasing sound buffer (%s)
+",0040decd
+0042b5f6,31,string,"Attempting to use sb16 driver
+",0040df63
+0042b615,10,string,sound.cpp,0040dfdd
+0042b61f,44,string," %s(%d) : error creating sound object (%s)
+",0040dfe2
+0042b64b,41,string,"Attempting to use sb16 driver succesful
+",0040dffe
+0042b674,36,string,"Attempting to use secondary driver
+",0040df63
+0042b698,10,string,sound.cpp,0040e05c
+0042b6a2,44,string," %s(%d) : error creating sound object (%s)
+",0040e061
+0042b6ce,56,string,"Attempting to use secondary (unknown) driver succesful
+",0040e070
+0042b706,22,string,"Using default driver
+",0040df63
+0042b71c,10,string,sound.cpp,0040e0a5
+0042b726,44,string," %s(%d) : error creating sound object (%s)
+",0040e0aa
+0042b752,40,string,"Default driver init failure : No sound
+",0040e0b9
+0042b77a,10,string,sound.cpp,0040e0d4
+0042b784,45,string," %s(%d) : error setting the coop level (%s)
+",0040e0d4
+0042b7b1,10,string,sound.cpp,0040e0d4
+0042b7bb,53,string," %s(%d) : not enough memory to create sound buffers
+",0040e0d4
+0042b7f0,45,string," %s(%d) : error illegal sound mode selected
+",0040e0d4
+0042b81d,7,string,STEREO,0040e0d4
+0042b829,37,string,"setting sound format %dHz %dbits %s
+",0040e0d4
+0042b84e,14,string,"init smacker
+",0040e0d4
+0042b85c,19,string,"init smacker done
+",0040e246
+0042b86f,31,string,"Attempting to use sb16 driver
+",0040e265
+0042b88e,10,string,sound.cpp,0040e265
+0042b898,44,string," %s(%d) : error creating sound object (%s)
+",0040e265
+0042b8c4,41,string,"Attempting to use sb16 driver succesful
+",0040e265
+0042b8ed,36,string,"Attempting to use secondary driver
+",0040e265
+0042b911,10,string,sound.cpp,0040e265
+0042b91b,44,string," %s(%d) : error creating sound object (%s)
+",0040e265
+0042b947,56,string,"Attempting to use secondary (unknown) driver succesful
+",0040e265
+0042b97f,22,string,"Using default driver
+",0040e265
+0042b995,10,string,sound.cpp,0040e265
+0042b99f,44,string," %s(%d) : error creating sound object (%s)
+",0040e265
+0042b9cb,40,string,"Default driver init failure : No sound
+",0040e265
+0042b9f3,10,string,sound.cpp,0040e265
+0042b9fd,45,string," %s(%d) : error setting the coop level (%s)
+",0040e265
+0042ba2a,10,string,sound.cpp,0040e265
+0042ba34,53,string," %s(%d) : not enough memory to create sound buffers
+",0040e265
+0042ba69,12,string,"sound init
+",0040e265
+0042ba75,45,string," %s(%d) : error illegal sound mode selected
+",0040e265
+0042baa2,26,string,"setting 3d output format
+",0040e265
+0042babc,7,string,STEREO,0040e265
+0042bac8,37,string,"setting sound format %dHz %dbits %s
+",0040e265
+0042baed,17,string,"query interface
+",0040e265
+0042bafe,10,string,sound.cpp,0040e265
+0042bb08,58,string," %s(%d) : could not query interface for 3d listener (%s)
+",0040e265
+0042bb42,14,string,"init smacker
+",0040e265
+0042bb50,19,string,"init smacker done
+",0040e265
+0042bb63,6,string,"done
+",0040e265
+0042bb69,10,string,sound.cpp,0040e5e9
+0042bb73,41,string," %s(%d) : sound buffer index illegal %d
+",0040e5e9
+0042bb9c,10,string,sound.cpp,0040e5e9
+0042bba6,72,string," %s(%d) : attempt at setting buffer %d to illegal sound frequency %dHz
+",0040e5e9
+0042bbee,10,string,sound.cpp,0040e5e9
+0042bbf8,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e5e9
+0042bc26,10,string,sound.cpp,0040e692
+0042bc30,41,string," %s(%d) : sound buffer index illegal %d
+",0040e692
+0042bc59,10,string,sound.cpp,0040e692
+0042bc63,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e692
+0042bc91,10,string,sound.cpp,0040e716
+0042bc9b,41,string," %s(%d) : sound buffer index illegal %d
+",0040e716
+0042bcc4,10,string,sound.cpp,0040e716
+0042bcce,63,string," %s(%d) : attempt at setting buffer %d to illegal volume %dDb
+",0040e716
+0042bd0d,10,string,sound.cpp,0040e716
+0042bd17,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e716
+0042bd45,10,string,sound.cpp,0040e7c0
+0042bd4f,41,string," %s(%d) : sound buffer index illegal %d
+",0040e7c0
+0042bd78,10,string,sound.cpp,0040e7c0
+0042bd82,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e7c0
+0042bdb0,10,string,sound.cpp,0040e83d
+0042bdba,41,string," %s(%d) : sound buffer index illegal %d
+",0040e83d
+0042bde3,10,string,sound.cpp,0040e83d
+0042bded,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040e83d
+0042be28,10,string,sound.cpp,0040e83d
+0042be32,52,string," %s(%d) : attempt at setting buffer %d to pan %dDb
+",0040e83d
+0042be66,10,string,sound.cpp,0040e83d
+0042be70,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e83d
+0042be9e,10,string,sound.cpp,0040e912
+0042bea8,41,string," %s(%d) : sound buffer index illegal %d
+",0040e912
+0042bed1,10,string,sound.cpp,0040e912
+0042bedb,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040e912
+0042bf16,10,string,sound.cpp,0040e912
+0042bf20,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",0040e912
+0042bf4e,10,string,sound.cpp,0040e9b9
+0042bf58,48,string," %s(%d) : error locking sound buffer (%d) (%s)
+",0040e9b9
+0042bf88,10,string,sound.cpp,0040e9b9
+0042bf92,50,string," %s(%d) : error unlocking sound buffer (%d) (%s)
+",0040e9b9
+0042bfc4,6,string,"[%s]
+",0040eac7
+0042bfca,18,string,"file        : %s
+",0040eac7
+0042bfdc,17,string,"bufferlength:%d
+",0040eb54
+0042bfed,17,string,"samplerate  :%d
+",0040eb66
+0042bffe,17,string,"bpps        :%d
+",0040eb7b
+0042c00f,27,string,"align       :%d stereo %d
+",0040eb91
+0042c02a,10,string,sound.cpp,0040ec34
+0042c034,39,string," %s(%d) : error playing sound %d (%s)
+",0040ec34
+0042c05b,10,string,sound.cpp,0040ec34
+0042c065,39,string," %s(%d) : error playing sound %d (%s)
+",0040ec34
+0042c08c,20,string,"new buffer used %d
+",0040ecd3
+0042c0a0,10,string,sound.cpp,0040ecd3
+0042c0aa,29,string," %s(%d) : duplicate buffers
+",0040ecd3
+0042c0c7,19,string,"duplicate used %d
+",0040ecd3
+0042c0da,10,string,sound.cpp,0040ecd3
+0042c0e4,39,string," %s(%d) : error playing sound %d (%s)
+",0040ecd3
+0042c10b,20,string,"new buffer used %d
+",0040eeb3
+0042c11f,10,string,sound.cpp,0040eeb3
+0042c129,29,string," %s(%d) : duplicate buffers
+",0040eeb3
+0042c146,19,string,"duplicate used %d
+",0040eeb3
+0042c159,10,string,sound.cpp,0040eeb3
+0042c163,39,string," %s(%d) : error playing sound %d (%s)
+",0040eeb3
+0042c18a,20,string,"new buffer used %d
+",0040f0a3
+0042c19e,10,string,sound.cpp,0040f0a3
+0042c1a8,29,string," %s(%d) : duplicate buffers
+",0040f0a3
+0042c1c5,19,string,"duplicate used %d
+",0040f0a3
+0042c1d8,10,string,sound.cpp,0040f237
+0042c1e2,41,string," %s(%d) : sound buffer index illegal %d
+",0040f237
+0042c20b,10,string,sound.cpp,0040f237
+0042c215,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f237
+0042c250,10,string,sound.cpp,0040f237
+0042c25a,48,string," %s(%d) : error setting sound position %d (%s)
+",0040f237
+0042c28a,10,string,sound.cpp,0040f2eb
+0042c294,41,string," %s(%d) : sound buffer index illegal %d
+",0040f2eb
+0042c2bd,10,string,sound.cpp,0040f2eb
+0042c2c7,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f2eb
+0042c302,10,string,sound.cpp,0040f2eb
+0042c30c,47,string," %s(%d) : error setting sound position%d (%s)
+",0040f2eb
+0042c33b,10,string,sound.cpp,0040f396
+0042c345,41,string," %s(%d) : sound buffer index illegal %d
+",0040f396
+0042c36e,10,string,sound.cpp,0040f396
+0042c378,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f396
+0042c3b3,10,string,sound.cpp,0040f396
+0042c3bd,48,string," %s(%d) : error setting sound velocity %d (%s)
+",0040f396
+0042c3ed,10,string,sound.cpp,0040f441
+0042c3f7,41,string," %s(%d) : sound buffer index illegal %d
+",0040f441
+0042c420,10,string,sound.cpp,0040f441
+0042c42a,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f441
+0042c465,10,string,sound.cpp,0040f441
+0042c46f,48,string," %s(%d) : error setting sound velocity %d (%s)
+",0040f441
+0042c49f,10,string,sound.cpp,0040f4f2
+0042c4a9,41,string," %s(%d) : sound buffer index illegal %d
+",0040f4f2
+0042c4d2,10,string,sound.cpp,0040f4f2
+0042c4dc,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f4f2
+0042c517,10,string,sound.cpp,0040f4f2
+0042c521,48,string," %s(%d) : error getting sound position %d (%s)
+",0040f4f2
+0042c551,10,string,sound.cpp,0040f5b7
+0042c55b,41,string," %s(%d) : sound buffer index illegal %d
+",0040f5b7
+0042c584,10,string,sound.cpp,0040f5b7
+0042c58e,59,string," %s(%d) : type sound buffer %d index illegal for panning 
+",0040f5b7
+0042c5c9,10,string,sound.cpp,0040f5b7
+0042c5d3,48,string," %s(%d) : error getting sound position %d (%s)
+",0040f5b7
+0042c603,10,string,sound.cpp,0040f65c
+0042c60d,39,string," %s(%d) : error set listener position
+",0040f65c
+0042c634,10,string,sound.cpp,0040f6a8
+0042c63e,39,string," %s(%d) : error set listener position
+",0040f6a8
+0042c665,10,string,sound.cpp,0040f6e7
+0042c66f,39,string," %s(%d) : error set listener position
+",0040f6e7
+0042c696,10,string,sound.cpp,0040f730
+0042c6a0,39,string," %s(%d) : error set listener velocity
+",0040f730
+0042c6c7,10,string,sound.cpp,0040f76d
+0042c6d1,39,string," %s(%d) : error getting position (%s)
+",0040f76d
+0042c6f8,10,string,sound.cpp,0040f7a2
+0042c702,39,string," %s(%d) : error getting velocity (%s)
+",0040f7a2
+0042c729,10,string,sound.cpp,0040f7e2
+0042c733,39,string," %s(%d) : error get listener position
+",0040f7e2
+0042c75a,10,string,sound.cpp,0040f83e
+0042c764,39,string," %s(%d) : error get listener velocity
+",0040f83e
+0042c78b,10,string,sound.cpp,0040f87a
+0042c795,42,string," %s(%d) : error set listener orientation
+",0040f87a
+0042c7bf,10,string,sound.cpp,0040f8c9
+0042c7c9,42,string," %s(%d) : error set listener orientation
+",0040f8c9
+0042c7f3,10,string,sound.cpp,0040f921
+0042c7fd,43,string," %s(%d) : error set listener orientation
+",0040f921
+0042c82d,12,string,$@sound.cpp,
+0042c839,43,string," %s(%d) : error set listener orientation
+",0040f991
+0042c869,12,string,$@sound.cpp,
+0042c875,43,string," %s(%d) : error set listener orientation
+",0040f9f3
+0042c8a5,12,string,$@sound.cpp,
+0042c8b1,42,string," %s(%d) : error set listener orientation
+",0040fa5c
+0042c8db,23,string,"new 3d buffer used %d
+",0040fa96
+0042c8f2,10,string,sound.cpp,0040fa96
+0042c8fc,39,string," %s(%d) : error playing sound %d (%s)
+",0040fa96
+0042c923,10,string,sound.cpp,0040fa96
+0042c92d,42,string," %s(%d) : error setting position %d (%s)
+",0040fa96
+0042c957,10,string,sound.cpp,0040fa96
+0042c961,42,string," %s(%d) : error setting position %d (%s)
+",0040fa96
+0042c98b,10,string,sound.cpp,0040fa96
+0042c995,42,string," %s(%d) : error setting position %d (%s)
+",0040fa96
+0042c9bf,10,string,sound.cpp,0040fa96
+0042c9c9,42,string," %s(%d) : error setting position %d (%s)
+",0040fa96
+0042c9f3,10,string,sound.cpp,0040fa96
+0042c9fd,55,string," %s(%d) : sound buffer %d type %d was already playing
+",0040fa96
+0042ca34,23,string,"new 3d buffer used %d
+",0040fc86
+0042ca4b,10,string,sound.cpp,0040fd0d
+0042ca55,49,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",0040fd0d
+0042ca86,10,string,sound.cpp,0040fd0d
+0042ca90,47,string," %s(%d) : getting sound status failed %d (%s)
+",0040fd0d
+0042cabf,10,string,sound.cpp,0040fd0d
+0042cac9,47,string," %s(%d) : error releasing sound buffer (%s)
+",0040fd0d
+0042caf8,8,string,x:%s\%s,0040fe98
+0042cb02,6,string,x:\%s,0040fe98
+0042cb12,42,string,"fatal error : no program cdrom was found
+",0040fe98
+0042cb3c,36,string,"program installation check failed
+",0040fe98
+0042cb61,9,string,"path=%s
+",0040ff41
+0042cb6c,24,string,"failed goto path=%s
+",0040ffc1
+0042cb84,11,string,fileio.cpp,0040ffe4
+0042cb8f,65,string," %s(%d) : warning : double call to init_fileio potential error.
+",0040ffe4
+0042cbd0,13,string,"init fileio
+",0040ffe4
+0042cbe0,11,string,fileio.cpp,00410039
+0042cbeb,29,string,%s(%d) : could not open <%s>,0041003e
+0042cc08,11,string,fileio.cpp,00410078
+0042cc13,29,string,%s(%d) : could not open <%s>,0041007d
+0042cc30,11,string,fileio.cpp,004100b2
+0042cc3b,59,string," %s(%d) : error not enough memory to allocate a file list
+",004100b7
+0042cc7a,11,string,fileio.cpp,0041017e
+0042cc85,41,string," %s(%d) : error while reading file list
+",00410183
+0042ccb1,11,string,fileio.cpp,00410197
+0042ccbc,29,string,%s(%d) : could not open <%s>,00410197
+0042ccd9,16,string,"%s is %d bytes
+",00410197
+0042cce9,13,string,"fileio done
+",00410197
+0042ccf6,11,string,fileio.cpp,00410259
+0042cd01,31,string,%s(%d) : null ptr assignment !,00410259
+0042cd20,11,string,fileio.cpp,00410259
+0042cd2b,27,string," %s(%d)  : direct fseek 1
+",00410259
+0042cd46,11,string,fileio.cpp,00410259
+0042cd51,27,string," %s(%d)  : direct fseek 2
+",00410259
+0042cd6c,11,string,fileio.cpp,00410259
+0042cd77,45,string,%s(%d) : fseeking past end or begin of file!,00410259
+0042cda4,11,string,fileio.cpp,00410259
+0042cdaf,44,string,"%s(%d) : fseeking past end file! (%d,%d,%d)",00410259
+0042cddb,11,string,fileio.cpp,00410259
+0042cde6,29,string,"%s(%d) : illegal fseek cmd.
+",00410259
+0042ce03,11,string,fileio.cpp,00410360
+0042ce0e,31,string,%s(%d) : null ptr assignment !,00410360
+0042ce2d,11,string,fileio.cpp,00410360
+0042ce38,49,string,%s(%d) : attempt at reading unopened file length,00410360
+0042ce6c,11,string,fileio.cpp,004103d2
+0042ce77,34,string," %s(%d)  : file open failed [%s]
+",004103d2
+0042ce99,11,string,fileio.cpp,004103d2
+0042cea4,37,string," %s(%d)  : file open succeeded [%s]
+",004103d2
+0042cecc,11,string,fileio.cpp,004103d2
+0042ced7,34,string," %s(%d)  : file open failed [%s]
+",004103d2
+0042cef9,11,string,fileio.cpp,004103d2
+0042cf04,37,string," %s(%d)  : file open succeeded [%s]
+",004103d2
+0042cf29,11,string,fileio.cpp,004103d2
+0042cf34,56,string," %s(%d)  : file open succeeded [%s] %d/%d pos %d %d %d
+",004103d2
+0042cf6c,11,string,fileio.cpp,00410500
+0042cf77,31,string,%s(%d) : null ptr assignment !,00410500
+0042cf96,11,string,fileio.cpp,00410500
+0042cfa1,23,string," %s(%d)  : file close
+",00410500
+0042cfb8,11,string,fileio.cpp,00410500
+0042cfc3,41,string, %s(%d) : unopened resource file access!,00410500
+0042cfec,11,string,fileio.cpp,00410575
+0042cff7,37,string," %s(%d) : failure to free file list
+",00410575
+0042d01c,13,string,controls.cpp,004106e9
+0042d029,67,string, %s(%d) : (add_control_to_list) control is already in use (%d).,004106e9
+0042d06c,10,string,mouse.cpp,0041075c
+0042d076,49,string, %s(%d) : (get_mouse_type) mouse not initialised,0041075c
+0042d0a7,10,string,mouse.cpp,0041077f
+0042d0b1,77,string, %s(%d) : (set_mouse_type) Can't change type if mouse is already initialised,0041077f
+0042d0fe,10,string,mouse.cpp,0041077f
+0042d108,50,string, %s(%d) : (set_mouse_type) Unknow mouse type (%d),0041077f
+0042d13a,10,string,mouse.cpp,004107c8
+0042d144,61,string, %s(%d) : (init_mouse) Unable to load default windows cursor,004107c8
+0042d181,10,string,mouse.cpp,004107c8
+0042d18b,49,string, %s(%d) : (init_mouse) No mouse_anim initialised,004107c8
+0042d1bc,10,string,mouse.cpp,00410891
+0042d1c6,46,string, %s(%d) : (mouse_on) Mouse is not initialised,00410891
+0042d1f4,10,string,mouse.cpp,004108ee
+0042d1fe,47,string, %s(%d) : (mouse_off) Mouse is not initialised,004108ee
+0042d22d,10,string,mouse.cpp,00410927
+0042d237,70,string, %s(%d) : (set_mouse_anim) You can't change the windows default mouse,00410927
+0042d27d,10,string,mouse.cpp,00410927
+0042d287,90,string," %s(%d) : (set_mouse_anim) illegal animation for mouse %d (max %d), current animation %d
+",00410927
+0042d2e1,10,string,mouse.cpp,00410927
+0042d2eb,89,string," %s(%d) : (set_mouse_anim) illegal frame nr for mouse %d (max %d), current animation %d
+",00410927
+0042d344,10,string,mouse.cpp,00410927
+0042d34e,67,string,"%s(%d) : (set_mouse_anim) image %d used, is out side bounds (%d).
+",00410927
+0042d391,10,string,mouse.cpp,00410927
+0042d39b,85,string,"%s(%d) : (set_mouse_anim) mouse image (%d) is trying to dereference a NULL pointer.
+",00410927
+0042d3f0,10,string,mouse.cpp,00410a51
+0042d3fa,52,string, %s(%d) : (get_mouse_anim) Mouse is not initialised,00410a51
+0042d42e,10,string,mouse.cpp,00410a51
+0042d438,56,string, %s(%d) : (get_mouse_anim) windows default mouse active,00410a51
+0042d470,10,string,mouse.cpp,00410a51
+0042d47a,53,string, %s(%d) : (get_mouse_anim) No mouse animation is set,00410a51
+0042d4af,10,string,mouse.cpp,00410acd
+0042d4b9,51,string, %s(%d) : (set_mouse_pos) Mouse is not initialised,00410acd
+0042d4ec,10,string,mouse.cpp,00410afd
+0042d4f6,51,string, %s(%d) : (get_mouse_pos) Mouse is not initialised,00410afd
+0042d529,10,string,mouse.cpp,00410b6e
+0042d533,55,string, %s(%d) : (set_mouse_hotspot) Mouse is not initialised,00410b6e
+0042d56a,10,string,mouse.cpp,00410b9f
+0042d574,55,string, %s(%d) : (get_mouse_hotspot) Mouse is not initialised,00410b9f
+0042d5ab,10,string,mouse.cpp,00410bd3
+0042d5b5,48,string, %s(%d) : (draw_mouse) Mouse is not initialised,00410bd3
+0042d5e5,10,string,mouse.cpp,00410bd3
+0042d5ef,66,string, %s(%d) : (draw_mouse) You can't change the windows default mouse,00410bd3
+0042d631,10,string,mouse.cpp,00410cb6
+0042d63b,50,string, %s(%d) : (handle_mouse) Mouse is not initialised,00410cb6
+0042d670,9,string,help.cpp,00410d69
+0042d679,39,string," %s(%d) : failed to set color key(%s)
+",00410d69
+0042d6a0,9,string,help.cpp,00410e84
+0042d6a9,35,string, %s(%d) : help grid blitting error,00410e84
+0042d6cc,9,string,help.cpp,00410e84
+0042d6d5,35,string, %s(%d) : help grid blitting error,00410e84
+0042d6f8,9,string,help.cpp,00410e84
+0042d701,35,string, %s(%d) : help grid blitting error,00410e84
+0042d724,9,string,help.cpp,0041105f
+0042d72d,55,string, %s(%d) : (play_help) empty form or no form is active ,0041105f
+0042d764,9,string,help.cpp,0041105f
+0042d76d,52,string, %s(%d) : (play_help) illegal form index found (%d),0041105f
+0042d7a1,9,string,help.cpp,00411200
+0042d7aa,58,string, %s(%d) : (set_help_key) No free key availible max. : %d.,00411200
+0042d7e4,61,string," %s(%d) : illegal mem image array index %d (max=%d) (xsize)
+",004112f0
+0042d821,56,string," %s(%d) : get xsize of mem image while not initialized
+",004112f0
+0042d859,42,string," %s(%d) : suspect illegal image xsize %d
+",004112f0
+0042d883,61,string," %s(%d) : illegal mem image array index %d (max=%d) (ysize)
+",00411365
+0042d8c0,56,string," %s(%d) : get ysize of mem image while not initialized
+",00411365
+0042d8f8,42,string," %s(%d) : suspect illegal image ysize %d
+",00411365
+0042d922,58,string," %s(%d) : illegal mem image array index %d (max=%d) (mx)
+",004113dc
+0042d95c,53,string," %s(%d) : get mx of mem image while not initialized
+",004113dc
+0042d991,58,string," %s(%d) : illegal mem image array index %d (max=%d) (my)
+",0041142b
+0042d9cb,53,string," %s(%d) : get my of mem image while not initialized
+",0041142b
+0042da00,11,string,sprite.cpp,00411542
+0042da0b,35,string," %s(%d) : illegal sprite index %d
+",00411542
+0042da2e,11,string,sprite.cpp,00411542
+0042da39,38,string," %s(%d) : illegal mem image index %d
+",00411542
+0042da5f,11,string,sprite.cpp,004115a0
+0042da6a,35,string," %s(%d) : illegal sprite index %d
+",004115a0
+0042da8d,11,string,sprite.cpp,004115a0
+0042da98,38,string," %s(%d) : illegal mem image index %d
+",004115a0
+0042dabe,11,string,sprite.cpp,00411677
+0042dac9,51,string," %s(%d) : alloc_mem_images : unkown alloc type %d
+",00411677
+0042dafc,11,string,sprite.cpp,0041177d
+0042db07,51,string," %s(%d) : index out of mem_image array failure %d
+",0041177d
+0042db3a,11,string,sprite.cpp,0041177d
+0042db45,41,string," %s(%d) : illegal mem_xsize ( %d ) = %d
+",0041177d
+0042db6e,11,string,sprite.cpp,0041177d
+0042db79,41,string," %s(%d) : illegal mem_ysize ( %d ) = %d
+",0041177d
+0042dba2,11,string,sprite.cpp,0041177d
+0042dbad,51,string," %s(%d) : error illegal mem image size %d (%d,%d)
+",0041177d
+0042dbe0,11,string,sprite.cpp,0041177d
+0042dbeb,39,string," %s(%d) : failed to set color key(%s)
+",0041177d
+0042dc12,11,string,sprite.cpp,0041177d
+0042dc1d,51,string," %s(%d) : illegal alloc type %d for mem image #%d
+",0041177d
+0042dc50,11,string,sprite.cpp,00411956
+0042dc5b,51,string," %s(%d) : index out of mem_image array failure %d
+",00411956
+0042dc8e,11,string,sprite.cpp,00411956
+0042dc99,51,string," %s(%d) : illegal alloc type %d for mem image #%d
+",00411956
+0042dccc,11,string,sprite.cpp,00411a05
+0042dcd7,51,string," %s(%d) : index out of mem_image array failure %d
+",00411a05
+0042dd0a,11,string,sprite.cpp,00411a56
+0042dd15,51,string," %s(%d) : index out of mem_image array failure %d
+",00411a56
+0042dd48,11,string,sprite.cpp,00411aab
+0042dd53,51,string," %s(%d) : index out of mem_image array failure %d
+",00411aab
+0042dd8c,11,string,sprite.cpp,00411af0
+0042dd97,57,string,%s(%d) : index file seek error (probably wrong index %d),00411af0
+0042ddd0,23,string,"converting to 16 bits
+",00411af0
+0042dde7,23,string,"converting to 24 bits
+",00411af0
+0042ddfe,9,string,"pf none
+",00411af0
+0042de07,27,string,"starting to show images 2
+",00411ea5
+0042de22,18,string,"done show images
+",00411ea5
+0042de37,22,string,"%s maxmemimages = %d
+",00411f5e
+0042de4d,22,string,"%s allocating images
+",00411ff9
+0042de63,24,string,"%s allocating image %d
+",0041216a
+0042de7b,27,string,"%s allocating images done
+",0041203c
+0042de98,9,string,font.cpp,00412443
+0042dea1,37,string," %s(%d) : unidentified focus error.
+",00412443
+0042dec6,9,string,font.cpp,00412974
+0042decf,37,string," %s(%d) : unidentified focus error.
+",00412974
+0042def4,9,string,font.cpp,00412e6f
+0042defd,31,string," %s(%d) : No Free Font index.
+",00412e6f
+0042df1c,9,string,font.cpp,00412eb1
+0042df25,46,string," %s(%d) : Font index out of bounds max (%d).
+",00412eb1
+0042df53,9,string,font.cpp,00412eb1
+0042df5c,43,string," %s(%d) : Font index already in use (%d).
+",00412eb1
+0042df87,9,string,font.cpp,00412f40
+0042df90,46,string," %s(%d) : Font index out of bounds max (%d).
+",00412f40
+0042dfbe,9,string,font.cpp,00412f40
+0042dfc7,36,string," %s(%d) : Font is not loaded (%d).
+",00412f40
+0042dfeb,9,string,font.cpp,00412fa2
+0042dff4,46,string," %s(%d) : Font index out of bounds max (%d).
+",00412fa2
+0042e022,9,string,font.cpp,00412fda
+0042e02b,46,string," %s(%d) : Font index out of bounds max (%d).
+",00412fda
+0042e059,9,string,font.cpp,00412fda
+0042e062,34,string, %s(%d) : illegal bkmode for font,00412fda
+0042e084,9,string,font.cpp,00413043
+0042e08d,47,string," %s(%d) : Font index out of bounds max (%d).
+",00413043
+0042e0bc,8,string,Error 0,00435f20
+0042e0c4,26,string,No such file or directory,00435f24
+0042e0de,22,string,Argument list too big,00435f28
+0042e0f4,18,string,Exec format error,00435f2c
+0042e106,16,string,Bad file number,00435f30
+0042e116,18,string,Not enough memory,00435f34
+0042e128,18,string,Permission denied,00435f38
+0042e13a,12,string,File exists,00435f3c
+0042e146,18,string,Cross-device link,00435f40
+0042e158,17,string,Invalid argument,00435f44
+0042e169,20,string,File table overflow,00435f48
+0042e17d,20,string,Too many open files,00435f4c
+0042e191,24,string,No space left on device,00435f50
+0042e1a9,19,string,Argument too large,00435f54
+0042e1bc,17,string,Result too large,00435f58
+0042e1cd,30,string,Resource deadlock would occur,00435f5c
+0042e1eb,17,string,unknown error,004136b0
+0042e1fc,25,string,"Joystick invalid params
+",00413b10
+0042e215,25,string,"Joystick invalid params
+",00413b10
+0042e22e,25,string,"Joystick invalid params
+",00413c02
+0042e247,20,string,"Joystick One Found
+",00413c02
+0042e25b,15,string,"(1)Xbase : %d
+",00413c02
+0042e26a,15,string,"(1)Ybase : %d
+",00413c02
+0042e279,14,string,"(1)Xmin : %d
+",00413c02
+0042e287,14,string,"(1)Xmax : %d
+",00413c02
+0042e295,14,string,"(1)Ymin : %d
+",00413c02
+0042e2a3,14,string,"(1)Ymax : %d
+",00413c02
+0042e2b1,24,string,"Joystick invalid param
+",00413c02
+0042e2c9,20,string,"Joystick Two Found
+",00413c02
+0042e2dd,15,string,"(2)Xbase : %d
+",00413c02
+0042e2ec,15,string,"(2)Ybase : %d
+",00413c02
+0042e2fb,14,string,"(2)Xmin : %d
+",00413c02
+0042e309,14,string,"(2)Xmax : %d
+",00413c02
+0042e317,14,string,"(2)Ymin : %d
+",00413c02
+0042e325,14,string,"(2)Ymax : %d
+",00413c02
+0042e333,50,string,"(set_joystick_keys) invalid joystick number (%d)
+",004141c8
+0042e365,53,string,"(set_joystick_keys) invalid joystick key type. (%d)
+",004141c8
+0042e39a,75,string,(set_joystick_sencesibility) invalid percentage must be between 0.05 and 1,0041421c
+0042e3ec,56,string,"?(get_joystick_position) invalid joystick number (%d)
+",
+0042e424,48,string,(keyispressed) illegal device requested (%d),00414a8b
+0042e454,8,string,msg.cpp,00414b89
+0042e45c,27,string," %s(%d) : DESTROY MESSAGE
+",00414b89
+0042e477,8,string,msg.cpp,00414b89
+0042e47f,25,string," %s(%d) : QUIT MESSAGE
+",00414b89
+0042e498,13,string,clipblit.cpp,00414cb8
+0042e4a5,40,string, %s(%d) : illegal clipping limit top x.,00414cb8
+0042e4cd,13,string,clipblit.cpp,00414cb8
+0042e4da,40,string, %s(%d) : illegal clipping limit top y.,00414cb8
+0042e502,13,string,clipblit.cpp,00414cb8
+0042e50f,43,string, %s(%d) : illegal clipping limit bottom x.,00414cb8
+0042e53a,13,string,clipblit.cpp,00414cb8
+0042e547,43,string, %s(%d) : illegal clipping limit bottom y.,00414cb8
+0042e572,13,string,clipblit.cpp,00414d4f
+0042e57f,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e59e,13,string,clipblit.cpp,00414d4f
+0042e5ab,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e5ca,13,string,clipblit.cpp,00414d4f
+0042e5d7,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e5f6,13,string,clipblit.cpp,00414d4f
+0042e603,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e622,13,string,clipblit.cpp,00414d4f
+0042e62f,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e64e,13,string,clipblit.cpp,00414d4f
+0042e65b,31,string, %s(%d) : blitting error (%s).,00414d4f
+0042e67a,13,string,clipblit.cpp,00414d4f
+0042e687,42,string," %s(%d) : unidentified focus error (%d).
+",00414d4f
+0042e6b1,13,string,clipblit.cpp,00414f78
+0042e6be,42,string," %s(%d) : unidentified focus error (%d).
+",00414f78
+0042e6e8,13,string,clipblit.cpp,00414f78
+0042e6f5,33,string," %s(%d) : no clipping limit set
+",00414f78
+0042e716,13,string,clipblit.cpp,00414f78
+0042e723,42,string," %s(%d) : unidentified focus error (%d).
+",00414f78
+0042e74d,13,string,clipblit.cpp,00415158
+0042e75a,33,string," %s(%d) : no clipping limit set
+",00415158
+0042e77b,13,string,clipblit.cpp,00415268
+0042e788,34,string," %s(%d) : illegal array index %d
+",00415268
+0042e7aa,13,string,clipblit.cpp,00415268
+0042e7b7,45,string," %s(%d) : blt with unallocated mem image %d
+",00415268
+0042e7e4,13,string,clipblit.cpp,00415268
+0042e7f1,42,string," %s(%d) : unidentified focus error (%d).
+",00415268
+0042e81b,13,string,clipblit.cpp,00415268
+0042e828,33,string," %s(%d) : no clipping limit set
+",00415268
+0042e849,13,string,clipblit.cpp,00415268
+0042e856,42,string," %s(%d) : unidentified focus error (%d).
+",00415268
+0042e880,13,string,clipblit.cpp,00415268
+0042e88d,33,string," %s(%d) : no clipping limit set
+",00415268
+0042e8ae,13,string,clipblit.cpp,00415268
+0042e8bb,29,string," %s(%d) : had to restore %d
+",00415268
+0042e8d8,13,string,clipblit.cpp,00415268
+0042e8e5,54,string," %s(%d) : xvga_screen lost (?) (%d) going to restore
+",00415268
+0042e91b,13,string,clipblit.cpp,004156e4
+0042e928,36,string, %s(%d) : restore xvga_screen (%s).,004156e9
+0042e94c,13,string,clipblit.cpp,00415268
+0042e959,96,string," %s(%d) : set mem image (%d) to screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00415268
+0042e9b9,13,string,clipblit.cpp,00415268
+0042e9c6,59,string," %s(%d) : xvga_back_screen lost (?) (%d) going to restore
+",00415268
+0042ea01,13,string,clipblit.cpp,004157b2
+0042ea0e,41,string, %s(%d) : restore xvga_back_screen (%s).,004157b7
+0042ea37,13,string,clipblit.cpp,00415268
+0042ea44,101,string," %s(%d) : set mem image (%d) to back screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00415268
+0042eaa9,13,string,clipblit.cpp,00415268
+0042eab6,61,string," %s(%d) : xvga_buffer_screen lost (?) (%d) going to restore
+",00415268
+0042eaf3,13,string,clipblit.cpp,00415878
+0042eb00,43,string, %s(%d) : restore xvga_buffer_screen (%s).,0041587d
+0042eb2b,13,string,clipblit.cpp,00415268
+0042eb38,103,string," %s(%d) : set mem image (%d) to buffer screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00415268
+0042eb9f,13,string,clipblit.cpp,
+0042ebac,34,string," %s(%d) : illegal array index %d
+",
+0042ebce,13,string,clipblit.cpp,
+0042ebdb,45,string," %s(%d) : blt with unallocated mem image %d
+",
+0042ec08,13,string,clipblit.cpp,
+0042ec15,35,string," %s(%d) : no clipping limit set
+",
+0042ec38,10,string,rcpcx.cpp,00415dc9
+0042ec42,42,string," %s(%d) : unidentified focus error (%d).
+",00415dc9
+0042ec6c,10,string,rcpcx.cpp,00415fd7
+0042ec76,25,string," %s(%d) : error reading
+",00415fd7
+0042ec8f,10,string,rcpcx.cpp,0041610e
+0042ec99,25,string," %s(%d) : error reading
+",0041610e
+0042ecb2,10,string,rcpcx.cpp,0041610e
+0042ecbc,31,string, %s(%d) : blitting error (%s).,0041610e
+0042ecdb,10,string,rcpcx.cpp,00416333
+0042ece5,25,string," %s(%d) : error reading
+",00416333
+0042ecfe,18,string,"bpl %d, width %d
+",00416333
+0042ed10,10,string,rcpcx.cpp,004164ee
+0042ed1a,25,string," %s(%d) : error reading
+",004164ee
+0042ed33,10,string,rcpcx.cpp,004164ee
+0042ed3d,25,string," %s(%d)  : header read]
+",004164ee
+0042ed56,10,string,rcpcx.cpp,004164ee
+0042ed60,34,string," %s(%d)  : no error header read]
+",004164ee
+0042ed82,24,string,"creating surface %d,%d
+",004164ee
+0042ed9a,21,string,"creation succesfull
+",004164ee
+0042edaf,10,string,rcpcx.cpp,004164ee
+0042edb9,20,string," %s(%d)  : closing
+",004164ee
+0042edcd,10,string,rcpcx.cpp,004166dd
+0042edd7,25,string," %s(%d) : error reading
+",004166dd
+0042edf0,10,string,rcpcx.cpp,004166dd
+0042edfa,25,string," %s(%d)  : header read]
+",004166dd
+0042ee13,10,string,rcpcx.cpp,004166dd
+0042ee1d,34,string," %s(%d)  : no error header read]
+",004166dd
+0042ee3f,24,string,"creating surface %d,%d
+",004166dd
+0042ee57,21,string,"creation succesfull
+",004166dd
+0042ee6c,10,string,rcpcx.cpp,004166dd
+0042ee76,20,string," %s(%d)  : closing
+",004166dd
+0042ee8a,10,string,rcpcx.cpp,004168d8
+0042ee94,25,string," %s(%d) : error reading
+",004168d8
+0042eead,10,string,rcpcx.cpp,004168d8
+0042eeb7,25,string," %s(%d)  : header read]
+",004168d8
+0042eed0,10,string,rcpcx.cpp,004168d8
+0042eeda,34,string," %s(%d)  : no error header read]
+",004168d8
+0042eefc,24,string,"creating surface %d,%d
+",004168d8
+0042ef14,21,string,"creation succesfull
+",004168d8
+0042ef29,10,string,rcpcx.cpp,004168d8
+0042ef33,20,string," %s(%d)  : closing
+",004168d8
+0042ef47,10,string,rcpcx.cpp,00416ad3
+0042ef51,25,string," %s(%d) : error reading
+",00416ad3
+0042ef6a,10,string,rcpcx.cpp,00416ad3
+0042ef74,25,string," %s(%d)  : header read]
+",00416ad3
+0042ef8d,10,string,rcpcx.cpp,00416ad3
+0042ef97,34,string," %s(%d)  : no error header read]
+",00416ad3
+0042efb9,21,string,"creation succesfull
+",00416ad3
+0042efce,25,string,"blitting to destination
+",00416ad3
+0042efe7,10,string,rcpcx.cpp,00416ad3
+0042eff1,31,string," %s(%d) : blitting error (%s)
+",00416ad3
+0042f010,24,string,"Release buffer surface
+",00416ad3
+0042f028,10,string,rcpcx.cpp,00416ad3
+0042f032,20,string," %s(%d)  : closing
+",00416ad3
+0042f046,10,string,rcpcx.cpp,00416d60
+0042f050,25,string," %s(%d)  : header read]
+",00416d60
+0042f069,10,string,rcpcx.cpp,00416d60
+0042f073,34,string," %s(%d)  : no error header read]
+",00416d60
+0042f095,21,string,"creation succesfull
+",00416d60
+0042f0aa,25,string,"blitting to destination
+",00416d60
+0042f0c3,10,string,rcpcx.cpp,00416d60
+0042f0cd,31,string," %s(%d) : blitting error (%s)
+",00416d60
+0042f0ec,24,string,"Release buffer surface
+",00416d60
+0042f104,10,string,rcpcx.cpp,00416d60
+0042f10e,22,string," %s(%d)  : closing
+",00416d60
+0042f124,10,string,wipes.cpp,0041707c
+0042f12e,76,string, %s(%d) : (handle_wipe) incorrect position or size x(%d) y(%d) w(%d) h(%d) ,0041707c
+0042f17a,10,string,wipes.cpp,0041707c
+0042f184,70,string, %s(%d) : (handle_wipe) incorrect size (out side screen) w(%d) h(%d) ,0041707c
+0042f1ca,10,string,wipes.cpp,0041707c
+0042f1d4,71,string, %s(%d) : (handle_wipe) incorrect width (must be 4 aligned w/4) w(%d) ,0041707c
+0042f21c,10,string,forms.cpp,0041731c
+0042f226,66,string, %s(%d) : (dispatch_form_message) Unused control type found (%d) ,0041731c
+0042f268,10,string,forms.cpp,00417404
+0042f272,79,string, %s(%d) : (set_control_state) control doesn't existed (%d) nmbofcontrols (%d) ,00417404
+0042f2c1,10,string,forms.cpp,00417404
+0042f2cb,46,string, %s(%d) : (set_control_state) No active from ,00417404
+0042f2f9,10,string,forms.cpp,00417404
+0042f303,73,string, %s(%d) : (set_control_state) areabutton control's can't have focus (%d),00417404
+0042f34c,10,string,forms.cpp,00417517
+0042f356,76,string, %s(%d) : (enable_control) control doesn't existed (%d) nmbofcontrols (%d) ,00417517
+0042f3a2,10,string,forms.cpp,00417517
+0042f3ac,43,string, %s(%d) : (enable_control) No active from ,00417517
+0042f3d7,10,string,forms.cpp,0041759e
+0042f3e1,77,string, %s(%d) : (disable_control) control doesn't existed (%d) nmbofcontrols (%d) ,0041759e
+0042f42e,10,string,forms.cpp,0041759e
+0042f438,44,string, %s(%d) : (disable_control) No active from ,0041759e
+0042f464,10,string,forms.cpp,0041762a
+0042f46e,75,string, %s(%d) : (focus_control) control doesn't existed (%d) nmbofcontrols (%d) ,0041762a
+0042f4b9,10,string,forms.cpp,0041762a
+0042f4c3,42,string, %s(%d) : (focus_control) No active from ,0041762a
+0042f4ed,10,string,forms.cpp,004176af
+0042f4f7,38,string,%s(%d) : control illegal frame image.,004176af
+0042f51d,10,string,forms.cpp,004176ee
+0042f527,94,string, %s(%d) : (check_control_position) upper left corner is off screen control (%d) x (%d) y (%d),004176ee
+0042f585,10,string,forms.cpp,004176ee
+0042f58f,99,string," %s(%d) : (check_control_position) width or height is negative or zero, control (%d) w (%d) h (%d)",004176ee
+0042f5f2,10,string,forms.cpp,004176ee
+0042f5fc,113,string, %s(%d) : (check_control_position) lower rigth corner is off screen control (%d) w (%d) h (%d) w+x (%d) h+y (%d),004176ee
+0042f66d,10,string,forms.cpp,00417797
+0042f677,88,string, %s(%d) : (get_previous_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,00417797
+0042f6cf,10,string,forms.cpp,004177ff
+0042f6d9,84,string, %s(%d) : (get_next_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,004177ff
+0042f72d,10,string,forms.cpp,0041787c
+0042f737,64,string, %s(%d) : (get_old_control_state) control doesn't existed (%d) ,0041787c
+0042f777,10,string,forms.cpp,004178ca
+0042f781,58,string, %s(%d) : (get_control_type) control doesn't existe (%d) ,004178ca
+0042f7bb,10,string,forms.cpp,00417918
+0042f7c5,60,string, %s(%d) : (get_control_state) control doesn't existed (%d) ,00417918
+0042f801,10,string,forms.cpp,00417966
+0042f80b,56,string, %s(%d) : (get_control_x) control doesn't existed (%d) ,00417966
+0042f843,10,string,forms.cpp,004179b4
+0042f84d,56,string, %s(%d) : (get_control_x) control doesn't existed (%d) ,004179b4
+0042f885,10,string,forms.cpp,00417a01
+0042f88f,56,string, %s(%d) : (get_control_y) control doesn't existed (%d) ,00417a01
+0042f8c7,10,string,forms.cpp,00417a4f
+0042f8d1,59,string, %s(%d) : (get_control_index) window isn't a control (%d) ,00417a4f
+0042f90c,10,string,forms.cpp,00417a99
+0042f916,59,string, %s(%d) : (get_control_index) window isn't a control (%d) ,00417a99
+0042f951,10,string,forms.cpp,00417ad9
+0042f95b,68,string, %s(%d) : (get_control_pointer) control doesn't exist (%d) max.(%d),00417ad9
+0042f99f,10,string,forms.cpp,00417b1c
+0042f9a9,80,string, %s(%d) : (call_help_function) control doesn't existed (%d) nmbofcontrols (%d) ,00417b1c
+0042f9f9,10,string,forms.cpp,00417b1c
+0042fa03,57,string, %s(%d) : (destroy_form) Unused control type found (%d) ,00417b1c
+0042fa3c,10,string,forms.cpp,00417bd4
+0042fa46,57,string, %s(%d) : (destroy_form) Unused control type found (%d) ,00417bd4
+0042fa7f,10,string,forms.cpp,00417c4a
+0042fa89,57,string, %s(%d) : (destroy_form) Unused control type found (%d) ,00417c4a
+0042fac2,10,string,forms.cpp,00417d3e
+0042facc,67,string, %s(%d) : (check_form_key_pressed) Unused control type found (%d) ,00417d3e
+0042fb0f,10,string,forms.cpp,00417e8e
+0042fb19,50,string, %s(%d) : (handle_form) No active from to handle ,00417e8e
+0042fb4c,12,string,editbox.cpp,00417f3e
+0042fb58,60,string, %s(%d) : (set_edit_keys_allowed) string to long max. (%d).,00417f3e
+0042fb94,83,string,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890.<,/?![]%$&*+-=>:;' ",00417f39;00417f3e
+0042fbe7,12,string,editbox.cpp,00417f93
+0042fbf3,60,string, %s(%d) : (get_edit_box_text) control isn't a editbox (%d) ,00417f93
+0042fc2f,12,string,editbox.cpp,00418073
+0042fc3b,77,string, %s(%d) : (destroy_edit_box) edit box not initialised. (call init_edit_box) ,00418073
+0042fc88,12,string,editbox.cpp,00418094
+0042fc94,53,string, %s(%d) : (destroy_edit_box) no valid window handle.,00418094
+0042fcc9,12,string,editbox.cpp,004180c2
+0042fcd5,77,string, %s(%d) : (edit_windows_box) edit box not initialised. (call init_edit_box) ,004180c2
+0042fd22,12,string,editbox.cpp,004180eb
+0042fd2e,82,string, %s(%d) : (edit_windows_box) number of lines may not be zero or negative (min. 1),004180eb
+0042fd80,12,string,editbox.cpp,00418108
+0042fd8c,74,string, %s(%d) : (edit_windows_box) number of chars may not be zero or negative ,00418108
+0042fdda,12,string,editbox.cpp,00418125
+0042fde6,84,string, %s(%d) : (edit_windows_box) height of edit box (%d) to small for font height (%d) ,00418125
+0042fe4e,46,string,Unable to create a window for edit box (%d),00418168
+0042fe7c,32,string,pure virtual function called!,004185f5
+0042fe9c,12,string,ddinput.cpp,00418664
+0042fea8,53,string," %s(%d) : failed to create direct input object (%s)
+",00418664
+0042fedd,12,string,ddinput.cpp,00418664
+0042fee9,31,string," %s(%d) : not yet implemented
+",00418664
+0042ff08,12,string,ddinput.cpp,00418664
+0042ff14,49,string," %s(%d) : failed to create keyboard device (%s)
+",00418664
+0042ff45,12,string,ddinput.cpp,00418664
+0042ff51,66,string," %s(%d) : failed to set data format for the keyboard device (%s)
+",00418664
+0042ff93,12,string,ddinput.cpp,00418664
+0042ff9f,65,string," %s(%d) : failed to set coop level for the keyboard device (%s)
+",00418664
+0042ffe0,12,string,ddinput.cpp,00418664
+0042ffec,54,string," %s(%d) : failed to Acquire the keyboard device (%s)
+",00418664
+00430022,12,string,ddinput.cpp,00418792
+0043002e,57,string," %s(%d) : error input devices have not benn initialized
+",00418792
+00430067,12,string,ddinput.cpp,00418792
+00430073,53,string," %s(%d) : error running keyboard control panel (%s)
+",00418792
+004300a8,12,string,ddinput.cpp,00418792
+004300b4,50,string," %s(%d) : error running mouse control panel (%s)
+",00418792
+004300e6,12,string,ddinput.cpp,00418828
+004300f2,52,string," %s(%d) : error keyboard device wasn't initialized
+",00418828
+00430126,12,string,ddinput.cpp,00418828
+00430132,54,string," %s(%d) : error getting keyboard device state  (%s)
+",00418828
+00430168,10,string,timer.cpp,004188fc
+00430172,67,string," %s(%d) : error not enough memory to allocate timer place holders
+",004188fc
+004301b5,20,string,"timer init ok = %d
+",004188fc
+004301c9,10,string,timer.cpp,00418990
+004301d3,65,string," %s(%d) : trying to reference uninitialized timer place holders
+",00418990
+00430214,10,string,timer.cpp,004189f8
+0043021e,65,string," %s(%d) : trying to reference uninitialized timer place holders
+",004189f8
+0043025f,10,string,timer.cpp,004189f8
+00430269,45,string," %s(%d) : out of timer place holders max=%d
+",004189f8
+00430296,18,string,"timer set = %d
+",004189f8
+004302a8,8,string,pal.cpp,00418bfe
+004302b0,57,string," %s(%d) : error not enough memory to allocate a palette
+",00418bfe
+004302e9,8,string,pal.cpp,00418bfe
+004302f1,48,string," %s(%d) : 16 bit screen mode -> ignore palette
+",00418bfe
+00430321,8,string,pal.cpp,00418bfe
+00430329,43,string," %s(%d) : could not create a palette (%s)
+",00418bfe
+00430354,8,string,pal.cpp,00418cea
+0043035c,39,string," %s(%d) : palette was not initialized
+",00418cea
+00430383,8,string,pal.cpp,00418cea
+0043038b,42,string," %s(%d) : could not set the palette (%s)
+",00418cea
+004303b5,8,string,pal.cpp,00418cea
+004303bd,42,string," %s(%d) : could not set the palette (%s)
+",00418cea
+004303e7,8,string,pal.cpp,00418cea
+004303ef,42,string," %s(%d) : could not set the palette (%s)
+",00418cea
+00430419,8,string,pal.cpp,00418cea
+00430421,33,string," %s(%d) : unknown focus defined
+",00418cea
+00430442,8,string,pal.cpp,00418de3
+0043044a,39,string," %s(%d) : palette was not initialized
+",00418de3
+00430471,8,string,pal.cpp,00418de3
+00430479,43,string," %s(%d) : illegal palette base entry (%d)
+",00418de3
+004304a4,8,string,pal.cpp,00418de3
+004304ac,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",00418de3
+004304e9,8,string,pal.cpp,00418de3
+004304f1,34,string," %s(%d) : could set entries (%s)
+",00418de3
+00430513,8,string,pal.cpp,00418e8c
+0043051b,39,string," %s(%d) : palette was not initialized
+",00418e8c
+00430542,8,string,pal.cpp,00418e8c
+0043054a,43,string," %s(%d) : illegal palette base entry (%d)
+",00418e8c
+00430575,8,string,pal.cpp,00418e8c
+0043057d,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",00418e8c
+004305ba,8,string,pal.cpp,00418e8c
+004305c2,34,string," %s(%d) : could set entries (%s)
+",00418e8c
+004305e4,8,string,pal.cpp,00418f38
+004305ec,39,string," %s(%d) : palette was not initialized
+",00418f38
+00430613,8,string,pal.cpp,00418f38
+0043061b,43,string," %s(%d) : illegal palette base entry (%d)
+",00418f38
+00430646,8,string,pal.cpp,00418f38
+0043064e,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",00418f38
+0043068b,8,string,pal.cpp,00418f38
+00430693,33,string," %s(%d) : illegal flag value %d
+",00418f38
+004306b4,12,string,pformat.cpp,00419020
+004306c0,44,string," %s(%d) : error getting hdc of screen (%s)
+",00419020
+004306ec,12,string,pformat.cpp,0041909d
+004306f8,44,string," %s(%d) : error getting hdc of screen (%s)
+",0041909d
+00430724,12,string,pformat.cpp,004190d5
+00430730,44,string," %s(%d) : error getting hdc of screen (%s)
+",004190d5
+0043075c,12,string,pformat.cpp,00419151
+00430768,44,string," %s(%d) : error getting hdc of screen (%s)
+",00419151
+00430794,12,string,pformat.cpp,0041920d
+004307a0,40,string," %s(%d) : could not set color key (%s)
+",0041920d
+004307c8,12,string,pformat.cpp,00419253
+004307d4,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",00419253
+0043080c,19,string,"not yet supported
+",00419253
+0043081f,19,string,"not yet supported
+",00419253
+00430832,12,string,pformat.cpp,00419388
+0043083e,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",00419388
+00430876,19,string,"not yet supported
+",00419388
+00430889,19,string,"not yet supported
+",00419388
+0043089c,12,string,pformat.cpp,00419528
+004308a8,44,string, %s(%d) : unable to get pixelformat (%s).,00419528
+004308d4,11,string,hwinfo.cpp,00419664
+004308df,68,string," s(%d) : error attempting to find cdrom before drive list was made
+",00419664
+00430923,11,string,hwinfo.cpp,004196d4
+0043092e,57,string," %s(%d) : error not enough memory to allocate a palette
+",004196d4
+0043096c,18,string,"%s = UNAVAILABLE
+",004196d4
+0043097e,18,string,"%s = UNAVAILABLE
+",004196d4
+00430990,14,string,"%s = NETWORK
+",004196d4
+0043099e,12,string,"%s = CDROM
+",004196d4
+004309aa,10,string,"%s = HDD
+",004196d4
+004309b4,10,string,"%s = RAM
+",004196d4
+004309be,13,string,"%s = FLOPPY
+",004196d4
+004309cb,28,string,"Getting system information
+",00419833
+004309e7,19,string,"Computername = %s
+",0041986c
+004309fa,15,string,"Username = %s
+",00419893
+00430a09,35,string,"Total Physical Memory     : %d Kb
+",00419893
+00430a2c,35,string,"Available Physical Memory : %d Kb
+",0041990c
+00430a4f,32,string,"Memory Load (of total)    : %d
+",00419920
+00430a6f,25,string,"386 processor installed
+",00419952
+00430a88,25,string,"486 processor installed
+",00419961
+00430aa1,29,string,"Pentium processor installed
+",00419968
+00430abe,29,string,"Unknown processor installed
+",0041996f
+00430adb,23,string,"Startup = Normal Boot
+",0041997f
+00430af2,26,string,"Startup = Safe Mode Boot
+",00419998
+00430b0c,39,string,"Startup = Safe Mode Boot With Network
+",004199aa
+00430b33,18,string,"Mouse is present
+",004199df
+00430b45,20,string,"Network is present
+",00419a00
+00430b59,42,string,"Windows 95 thinks this is a slow machine
+",00419a00
+00430b83,53,string," %s(%d) : not enough memory to retrieve driver info
+",00419aa7
+00430bb8,8,string,"%s, %s
+",00419b30
+00430bc0,7,string,DD3Dfx,00419bcb
+00430bc7,25,string,"dd3ddfx driver found %d
+",00419bdc
+00430be4,35,string,"Righteous dd3ddfx driver found %d
+",00419c00
+00430c0c,27,string,"secondary driver found %d
+",00419c00
+00430c27,22,string,"using 3dfx driver %d
+",00419ca7
+00430c3d,35,string,"using unknown secondary driver %d
+",00419ca7
+00430c60,22,string,"using 3dfx driver %d
+",00419ca7
+00430c76,35,string,"using unknown secondary driver %d
+",00419ca7
+00430c99,15,string,"mode %d,%d,%d
+",00419d4d
+00430ca8,26,string,"getting screen mode info
+",00419d99
+00430cc2,11,string,hwinfo.cpp,00419dcd
+00430ccd,47,string," %s(%d) : could not get mode information (%s)
+",00419dd2
+00430cfc,31,string,"done getting screen mode info
+",00419ddf
+00430d1b,11,string,hwinfo.cpp,00419df1
+00430d26,55,string," %s(%d) : illegal mode index, undefined internal mode
+",00419df1
+00430d60,12,string,smacker.cpp,00419e88
+00430d6c,48,string, %s(%d) : failed to set directsound for smacker,00419e88
+00430d9c,12,string,smacker.cpp,00419e88
+00430da8,48,string, %s(%d) : failed to set directsound for smacker,00419e88
+00430dd8,12,string,smacker.cpp,0041a019
+00430de4,31,string, %s(%d) : blitting error (%s).,0041a019
+00430e03,12,string,smacker.cpp,0041a0f8
+00430e0f,31,string, %s(%d) : blitting error (%s).,0041a0f8
+00430e2e,12,string,smacker.cpp,0041a273
+00430e3a,55,string, %s(%d) : (playing_smacker) Smacker is not initialised,0041a273
+00430e71,33,string,"failed to open smacker file(%s)
+",0041a273
+00430e92,12,string,smacker.cpp,0041a273
+00430e9e,71,string," %s(%d) : x or y is not on the screen (%d,%d) or illegal size (%d,%d).",0041a273
+00430ee5,12,string,smacker.cpp,0041a273
+00430ef1,68,string," %s(%d) : the smacker is bigger than the screen size (%d,%d,%d,%d).",0041a273
+00430f35,17,string,"closing smacker
+",0041a273
+00430f46,22,string,"closing smacker done
+",0041a273
+00430f5c,12,string,smacker.cpp,0041a431
+00430f68,61,string, %s(%d) : (set_smacker_key) No free key availible max. : %d.,0041a431
+00430fa5,12,string,smacker.cpp,0041a431
+00430fb1,51,string, %s(%d) : (set_smacker_key) Unknow keytype (%d).,0041a431
+00430fe4,12,string,buttons.cpp,0041acde
+00430ff0,51,string, %s(%d) : (destroy_button) no valid window handle.,0041acde
+00431023,12,string,buttons.cpp,0041ad0a
+0043102f,76,string, %s(%d) : (create_button) not enough button states/frames in anim (4) (%d) ,0041ad0a
+0043107b,7,string,BUTTON,0041ad7b
+00431082,49,string,Unable to create a window for controlbutton (%d),0041ad7b
+004310b3,12,string,buttons.cpp,0041ade1
+004310bf,68,string, %s(%d) : (create_button) Anim focus needs more frames then 1 (%d) ,0041ade1
+00431103,12,string,buttons.cpp,0041aeef
+0043110f,61,string," %s(%d) : (draw_button) no valid window handle, not in form.",0041aeef
+0043114c,13,string,tgglbuts.cpp,0041b13a
+00431159,69,string, %s(%d) : (get_togglebutton_togglestate) control doesn't exist (%d) ,0041b13a
+0043119e,13,string,tgglbuts.cpp,0041b13a
+004311ab,76,string, %s(%d) : (get_togglebutton_togglestate) control isn't a togglebutton (%d) ,0041b13a
+004311f7,13,string,tgglbuts.cpp,0041b18c
+00431204,69,string, %s(%d) : (set_togglebutton_togglestate) control doesn't exist (%d) ,0041b18c
+00431249,13,string,tgglbuts.cpp,0041b1b2
+00431256,76,string, %s(%d) : (get_togglebutton_togglestate) control isn't a togglebutton (%d) ,0041b1b2
+004312a2,13,string,tgglbuts.cpp,0041b1d3
+004312af,74,string, %s(%d) : (set_togglebutton_togglestate) state doesn't exist (max.) (%d) ,0041b1d3
+004312f9,13,string,tgglbuts.cpp,0041b21a
+00431306,57,string, %s(%d) : (destroy_togglebutton) no valid window handle.,0041b21a
+0043133f,13,string,tgglbuts.cpp,
+0043134c,106,string, %s(%d) : (create_togglebutton) oneven togglebutton states/frames in anim (NMB_FRAME_STATES*states) (%d) ,
+004313b6,7,string,BUTTON,0041b246
+004313bd,48,string,Unable to create a window for togglebutton (%d),0041b246
+004313ed,13,string,tgglbuts.cpp,0041b386
+004313fa,70,string," %s(%d) : (draw_togglebutton) no valid window handle, not in form.",0041b386
+00431440,13,string,areabuts.cpp,0041b60e
+0043144d,55,string, %s(%d) : (destroy_areabutton) no valid window handle.,0041b60e
+00431484,13,string,areabuts.cpp,0041b63a
+00431491,79,string, %s(%d) : (create_areabutton) no width or height given width (%d) height (%d).,0041b63a
+004314e0,7,string,STATIC,0041b698
+004314e7,46,string,Unable to create a window for areabutton (%d),0041b698
+00431515,13,string,areabuts.cpp,0041b7dc
+00431522,66,string," %s(%d) : (draw_areabutton) no valid window handle, not in form.",0041b7dc
+00431564,13,string,animbuts.cpp,0041b936
+00431571,55,string, %s(%d) : (destroy_animbutton) no valid window handle.,0041b936
+004315a8,7,string,BUTTON,0041b962
+004315af,46,string,Unable to create a window for animbutton (%d),0041b962
+004315dd,13,string,animbuts.cpp,0041bc3c
+004315ea,66,string," %s(%d) : (draw_animbutton) no valid window handle, not in form.",0041bc3c
+0043162c,13,string,radiobut.cpp,0041bfa2
+00431639,56,string, %s(%d) : (destroy_radiobutton) no valid window handle.,0041bfa2
+00431671,13,string,radiobut.cpp,0041bfce
+0043167e,81,string, %s(%d) : (create_radiobutton) not enough button states/frames in anim (5) (%d) ,0041bfce
+004316cf,7,string,BUTTON,0041bfce
+004316d6,47,string,Unable to create a window for radiobutton (%d),0041bfce
+00431705,13,string,radiobut.cpp,0041c1d5
+00431712,66,string," %s(%d) : (draw_radiobutton) no valid window handle, not in form.",0041c1d5
+00431758,51,string,(wipe_vrollbarup) illegal call -> use handle_wipes,0041db24
+0043178b,53,string,(wipe_vrollbardown) illegal call -> use handle_wipes,0041dcce
+004317c0,56,string,(wipe_draw_pixel_grid) illegal call -> use handle_wipes,0041de54
+004317f8,37,string,(wipe_draw_pixel_grid) illegal focus,0041de54
+0043181d,55,string,(wipe_pixelfade_full) illegal call -> use handle_wipes,0041e048
+00431854,55,string,(wipe_scroll_in_left) illegal call -> use handle_wipes,0041e0b4
+0043188b,13,string,wipescrl.cpp,0041e0b4
+00431898,31,string, %s(%d) : blitting error (%s).,0041e0b4
+004318b7,13,string,wipescrl.cpp,0041e0b4
+004318c4,31,string, %s(%d) : blitting error (%s).,0041e0b4
+004318e3,56,string,(wipe_scroll_in_right) illegal call -> use handle_wipes,0041e1c1
+0043191b,29,string,"coordinaten: %d, %d, %d, %d
+",0041e1c1
+00431938,13,string,wipescrl.cpp,0041e22b
+00431945,31,string, %s(%d) : blitting error (%s).,0041e230
+00431964,13,string,wipescrl.cpp,0041e269
+00431971,31,string, %s(%d) : blitting error (%s).,0041e26e
+00431990,54,string,(wipe_scroll_in_top) illegal call -> use handle_wipes,0041e2d5
+004319c6,13,string,wipescrl.cpp,0041e2d5
+004319d3,31,string, %s(%d) : blitting error (%s).,0041e2d5
+004319f2,13,string,wipescrl.cpp,0041e2d5
+004319ff,31,string, %s(%d) : blitting error (%s).,0041e2d5
+00431a1e,57,string,(wipe_scroll_in_bottom) illegal call -> use handle_wipes,0041e3e0
+00431a57,13,string,wipescrl.cpp,0041e3e0
+00431a64,31,string, %s(%d) : blitting error (%s).,0041e3e0
+00431a83,13,string,wipescrl.cpp,0041e3e0
+00431a90,31,string, %s(%d) : blitting error (%s).,0041e3e0
+00431ab0,60,string,(wipe_luxaflex_horizontal) illegal call -> use handle_wipes,0041e4e4
+00431aec,13,string,wipeluxa.cpp,0041e4e4
+00431af9,49,string, %s(%d) : wipe_luxafle_horizontal blitting error,0041e4e4
+00431b2a,13,string,wipeluxa.cpp,0041e4e4
+00431b37,49,string, %s(%d) : wipe_luxafle_horizontal blitting error,0041e4e4
+00431b68,60,string,(wipe_luxaflex_horizontal) illegal call -> use handle_wipes,0041e5f0
+00431ba4,13,string,wipeluxa.cpp,0041e5f0
+00431bb1,49,string, %s(%d) : wipe_luxafle_horizontal blitting error,0041e5f0
+00431be2,13,string,wipeluxa.cpp,0041e5f0
+00431bef,49,string, %s(%d) : wipe_luxafle_horizontal blitting error,0041e5f0
+00431c24,10,string,read from,
+00431c2e,8,string,written,
+00431c36,79,string,"The instruction at %08lx referenced memory at %08lx
+The memory could not be %s",
+00431c85,56,string,An privileged instruction was executed at address %08lx,
+00431cbd,53,string,An illegal instruction was executed at address %08lx,
+00431cf2,59,string,An integer divide by zero was encountered at address %08lx,
+00431d2d,50,string,A stack overflow was encountered at address %08lx,
+00431d5f,71,string,The program encountered a problem at address %08lx and cannot continue,
+00431da6,11,string,user32.dll,
+00431db1,14,string,MessageBoxExA,
+00431dbf,20,string,Application Error: ,
+00431dd3,45,string,"
+
+Click on OK to terminate the application",
+00431e00,48,string,"Not enough memory to allocate file structures
+",00420c0d
+00431e30,36,string,"Floating-point support not loaded
+",00420d4f
+00431e54,23,string,"ABNORMAL TERMINATION
+",004211b9
+00431e6c,7,string,conin$,0042124a
+00431e73,8,string,conout$,0042124a
+00431e7c,37,string,"Thread has no thread-specific data
+",00421343
+00431ee1,6,string,acosh,004366cc
+00431ef0,6,string,log10,004366d8
+00431ef6,6,string,atanh,004366dc
+00431efc,6,string,atan2,004366e0
+00431f07,6,string,dpowi,004366e8
+00431f26,6,string,cotan,00436708
+00431f31,16,string,yE>Domain error,
+00431f41,21,string,Argument singularity,00432178
+00431f56,21,string,Overflow range error,0043217c
+00431f6b,22,string,Underflow range error,00432180
+00431f81,27,string,Total loss of significance,00432184
+00431f9c,29,string,Partial loss of significance,00432188
+00432194,7,string,Jeroen,00403399;004034ab;00403620;00403626;004036fc;0040370a;00407b7b
+004321c0,8,string,David,
+004321ec,8,string,Rogier,
+00432270,8,string,Richard,
+0043229c,8,string,Brian,
+004322f4,8,string,Milan,
+0043234c,7,string,Arnoud,00403720;00407b7b
+00432378,8,string,Peter,
+004323a4,8,string,Rogier,
+004323d0,8,string,Jeroen,
+00432428,8,string,Richard,
+00432480,8,string,Stefan,
+004324ac,8,string,Harry,
+00432504,8,string,Karin,
+00432530,8,string,Johan,
+0043255c,8,string,David,
+00432588,8,string,Brian,
+0043260c,12,string,Stefanie,
+00432638,8,string,Ronald,
+00432690,8,string,Jeroen,
+004326e8,8,string,George,
+0043276c,8,string,Patrick,
+00432798,8,string,Richard,
+004327c4,8,string,Brian,
+004327f0,8,string,Evelyne,
+0043281c,8,string,Milan,
+00432874,8,string,Sander,
+004328cc,8,string,Harry,
+00432950,8,string,Richard,
+0043297c,8,string,Brian,
+00432a58,8,string,Jeroen,
+00432b34,8,string,Frans,
+00432b60,8,string,Bianca,
+00432b8c,8,string,Ingrid,
+00432bb8,8,string,Willem,
+00432be4,8,string,Jeroen,
+00432c10,8,string,David,
+00432c3c,8,string,Rogier,
+00432cc0,8,string,Richard,
+00432cec,8,string,Brian,
+00432d44,8,string,Milan,
+00443528,13,TerminatedCString,ADVAPI32.dll,
+00443535,10,TerminatedCString,WINMM.dll,
+0044353f,10,TerminatedCString,GDI32.dll,
+00443549,11,TerminatedCString,USER32.dll,
+00443554,13,TerminatedCString,KERNEL32.dll,
+00443561,11,TerminatedCString,USER32.DLL,
+0044356c,13,TerminatedCString,smackw32.dll,
+00443579,11,TerminatedCString,DINPUT.dll,
+00443584,13,TerminatedCString,KERNEL32.DLL,
+00443591,11,TerminatedCString,DSOUND.dll,
+0044359c,10,TerminatedCString,DDRAW.dll,
+004435a8,13,TerminatedCString,GetUserNameA,
+004435b8,15,TerminatedCString,joyGetDevCapsA,
+004435ca,14,TerminatedCString,joyGetNumDevs,
+004435da,12,TerminatedCString,joyGetPosEx,
+004435e8,12,TerminatedCString,CreateFontA,
+004435f6,17,TerminatedCString,CreateSolidBrush,
+0044360a,13,TerminatedCString,DeleteObject,
+0044361a,12,TerminatedCString,ExtTextOutA,
+00443628,9,TerminatedCString,GetPixel,
+00443634,22,TerminatedCString,GetTextExtentPoint32A,
+0044364c,13,TerminatedCString,SelectObject,
+0044365c,11,TerminatedCString,SetBkColor,
+0044366a,10,TerminatedCString,SetBkMode,
+00443676,9,TerminatedCString,SetPixel,
+00443682,13,TerminatedCString,SetTextColor,
+00443692,9,TerminatedCString,TextOutA,
+0044369e,11,TerminatedCString,BeginPaint,
+004436ac,16,TerminatedCString,CallWindowProcA,
+004436be,16,TerminatedCString,CreateWindowExA,
+004436d0,15,TerminatedCString,DefWindowProcA,
+004436e2,14,TerminatedCString,DestroyWindow,
+004436f2,17,TerminatedCString,DispatchMessageA,
+00443706,13,TerminatedCString,EnableWindow,
+00443716,9,TerminatedCString,EndPaint,
+00443722,17,TerminatedCString,GetAsyncKeyState,
+00443736,13,TerminatedCString,GetCursorPos,
+00443746,9,TerminatedCString,GetFocus,
+00443752,12,TerminatedCString,GetKeyState,
+00443760,17,TerminatedCString,GetSystemMetrics,
+00443774,15,TerminatedCString,GetWindowLongA,
+00443786,15,TerminatedCString,InvalidateRect,
+00443798,10,TerminatedCString,KillTimer,
+004437a4,12,TerminatedCString,LoadCursorA,
+004437b2,10,TerminatedCString,LoadIconA,
+004437be,12,TerminatedCString,MessageBoxA,
+004437cc,14,TerminatedCString,MessageBoxExA,
+004437dc,13,TerminatedCString,PeekMessageA,
+004437ec,13,TerminatedCString,PostMessageA,
+004437fc,16,TerminatedCString,PostQuitMessage,
+0044380e,15,TerminatedCString,RegisterClassA,
+00443820,13,TerminatedCString,SendMessageA,
+00443830,13,TerminatedCString,SetCursorPos,
+00443840,10,TerminatedCString,SetCursor,
+0044384c,9,TerminatedCString,SetFocus,
+00443858,8,TerminatedCString,SetRect,
+00443862,9,TerminatedCString,SetTimer,
+0044386e,15,TerminatedCString,SetWindowLongA,
+00443880,11,TerminatedCString,ShowCursor,
+0044388e,11,TerminatedCString,ShowWindow,
+0044389c,17,TerminatedCString,TranslateMessage,
+004438b0,13,TerminatedCString,UpdateWindow,
+004438c0,17,TerminatedCString,GetComputerNameA,
+004438d4,14,TerminatedCString,GetDriveTypeA,
+004438e4,22,TerminatedCString,GetPrivateProfileIntA,
+004438fc,25,TerminatedCString,GetPrivateProfileStringA,
+00443918,14,TerminatedCString,GetSystemInfo,
+00443928,13,TerminatedCString,GetTickCount,
+00443938,19,TerminatedCString,GlobalMemoryStatus,
+0044394e,11,TerminatedCString,LocalAlloc,
+0044395c,10,TerminatedCString,LocalFree,
+00443968,13,TerminatedCString,LocalReAlloc,
+00443978,19,TerminatedCString,OutputDebugStringA,
+0044398e,6,TerminatedCString,Sleep,
+00443996,27,TerminatedCString,WritePrivateProfileStringA,
+004439b4,9,TerminatedCString,lstrlenA,
+004439c0,16,TerminatedCString,GetActiveWindow,
+004439d2,10,TerminatedCString,wsprintfA,
+004439de,14,TerminatedCString,_SmackClose@4,
+004439ee,20,TerminatedCString,_SmackColorRemap@16,
+00443a04,16,TerminatedCString,_SmackDoFrame@4,
+00443a16,18,TerminatedCString,_SmackNextFrame@4,
+00443a2a,14,TerminatedCString,_SmackOpen@12,
+00443a3a,28,TerminatedCString,_SmackSoundUseDirectSound@4,
+00443a58,18,TerminatedCString,_SmackToBuffer@28,
+00443a6c,13,TerminatedCString,_SmackWait@4,
+00443a7c,19,TerminatedCString,DirectInputCreateA,
+00443a92,12,TerminatedCString,CloseHandle,
+00443aa0,13,TerminatedCString,CreateEventA,
+00443ab0,12,TerminatedCString,CreateFileA,
+00443abe,13,TerminatedCString,CreateMutexA,
+00443ace,13,TerminatedCString,CreateThread,
+00443ade,12,TerminatedCString,DeleteFileA,
+00443aec,12,TerminatedCString,ExitProcess,
+00443afa,11,TerminatedCString,ExitThread,
+00443b08,10,TerminatedCString,GetCPInfo,
+00443b14,16,TerminatedCString,GetCommandLineA,
+00443b26,15,TerminatedCString,GetConsoleMode,
+00443b38,21,TerminatedCString,GetCurrentDirectoryA,
+00443b50,20,TerminatedCString,GetCurrentProcessId,
+00443b66,19,TerminatedCString,GetCurrentThreadId,
+00443b7c,17,TerminatedCString,GetCurrentThread,
+00443b90,22,TerminatedCString,GetEnvironmentStrings,
+00443ba8,19,TerminatedCString,GetFileAttributesA,
+00443bbe,12,TerminatedCString,GetFileType,
+00443bcc,13,TerminatedCString,GetLastError,
+00443bdc,13,TerminatedCString,GetLocalTime,
+00443bec,19,TerminatedCString,GetModuleFileNameA,
+00443c02,17,TerminatedCString,GetModuleHandleA,
+00443c16,15,TerminatedCString,GetProcAddress,
+00443c28,13,TerminatedCString,GetStdHandle,
+00443c38,23,TerminatedCString,GetTimeZoneInformation,
+00443c52,11,TerminatedCString,GetVersion,
+00443c60,13,TerminatedCString,LoadLibraryA,
+00443c70,18,TerminatedCString,ReadConsoleInputA,
+00443c84,9,TerminatedCString,ReadFile,
+00443c90,13,TerminatedCString,ReleaseMutex,
+00443ca0,22,TerminatedCString,SetConsoleCtrlHandler,
+00443cb8,15,TerminatedCString,SetConsoleMode,
+00443cca,9,TerminatedCString,SetEvent,
+00443cd6,15,TerminatedCString,SetFilePointer,
+00443ce8,13,TerminatedCString,SetStdHandle,
+00443cf8,9,TerminatedCString,TlsAlloc,
+00443d04,8,TerminatedCString,TlsFree,
+00443d0e,12,TerminatedCString,TlsGetValue,
+00443d1c,12,TerminatedCString,TlsSetValue,
+00443d2a,13,TerminatedCString,VirtualAlloc,
+00443d3a,12,TerminatedCString,VirtualFree,
+00443d48,20,TerminatedCString,WaitForSingleObject,
+00443d5e,14,TerminatedCString,WriteConsoleA,
+00443d6e,10,TerminatedCString,WriteFile,
+00443d7a,18,TerminatedCString,DirectSoundCreate,
+00443d8e,22,TerminatedCString,DirectSoundEnumerateA,
+00443da6,17,TerminatedCString,DirectDrawCreate,
+00443dba,21,TerminatedCString,DirectDrawEnumerateA,

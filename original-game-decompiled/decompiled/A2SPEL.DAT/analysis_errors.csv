@@ -1,0 +1,13 @@
+address,category,comment
+0043f234,Bad Instruction,Unable to resolve constructor at 0043f234 (flow from 0043f232)
+0043f1e8,Bad Instruction,Could not follow disassembly flow into non-existing memory at 0000023b (flow from 0043f1e8)
+0043f1f7,Bad Instruction,Could not follow disassembly flow into non-existing memory at 012c3a72 (flow from 0043f1f7)
+0040c2e4,Bad Instruction,Failed to disassemble at 0040c2e4 due to conflicting data at 0040c2e4 (flow from 0040c2e1)
+0040ec58,Bad Instruction,Failed to disassemble at 0040ec58 due to conflicting data at 0040ec58 (flow from 0040ec55)
+0041649c,Bad Instruction,Failed to disassemble at 0041649c due to conflicting data at 0041649c (flow from 0041649a)
+0041cd10,Bad Instruction,Failed to disassemble at 0041cd10 due to conflicting data at 0041cd10 (flow from 0041cd0d)
+0042fc5c,Bad Instruction,Failed to disassemble at 0042fc5c due to conflicting data at 0042fc5c (flow from 0042fc59)
+00431e24,Bad Instruction,Failed to disassemble at 00431e24 due to conflicting data at 00431e24 (flow from 00431e21)
+0042900e,Bad Instruction,Failed to disassemble at 0042900e due to conflicting instruction (flow from 0042900e)
+00429043,Bad Instruction,Failed to disassemble at 00429043 due to conflicting instruction (flow from 00429043)
+0043df30,Bad Instruction,Failed to disassemble at 0043df30 due to conflicting data at 0043df30 (flow from 0043df2d)
