@@ -188,6 +188,7 @@ export function installDirectX(m, host) {
       const id = m.view.getUint32(riid, true);
       if (id !== 0x2CDCD9E0) {   // not IID_IDirect3DTexture: the 3D device
         host.verbose?.('IDirectDrawSurface::QueryInterface ' + id.toString(16));
+        host.renderTarget = self;
         return host.deviceFor(pOut);
       }
       if (!self.texture) {
@@ -204,6 +205,7 @@ export function installDirectX(m, host) {
     }],
     [0x14, 'Blt', 5, (dst, pDst, srcAddr, pSrc, flags, pFx) => {
       const dr = rectOf(pDst, dst);
+      if (srcAddr && dst !== host.primary && m.objects.get(srcAddr) === host.renderTarget) host.viewBlt = [rectOf(pSrc, host.renderTarget), dr];
       if (flags & 0x400) dst.fillRect(...dr, u32[(pFx + 0x50) >> 2]);
       else {
         const src = m.objects.get(srcAddr);
@@ -441,6 +443,7 @@ export function installDirectX(m, host) {
     [0x1C, 'GetPan', 1, get32('pan')],
     [0x20, 'GetFrequency', 1, get32('frequency')],
     [0x24, 'GetStatus', 1, (self, p) => {
+      host.poll();   // loops wait for a sound to end with nothing but this call
       const playing = audio() && !self.primary ? audio().playing(self) : false;
       u32[p >> 2] = playing ? (self.looping ? 5 : 1) : 0;
       return S_OK;

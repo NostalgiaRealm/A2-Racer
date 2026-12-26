@@ -34,10 +34,25 @@ export class Program {
     const flip = this.onFlip;
     this.onFlip = (surface) => {
       this.polls = 0;
-      flip.call(this, surface, this.takeScene());
+      flip.call(this, surface, this.placed(this.takeScene()));
       m.pause('flip');
     };
     return this;
+  }
+
+  /** The 256-colour modes stretch a small 3D picture over the screen: its viewport in screen pixels. */
+  placed(scene) {
+    if (!scene || !this.viewBlt || this.renderTarget === (this.primary && this.primary.back)) return scene;
+    const [[sl, st, sr, sb], [dl, dt, dr, db]] = this.viewBlt;
+    const fx = (dr - dl) / (sr - sl);
+    const fy = (db - dt) / (sb - st);
+    if (fx === 1 && fy === 1 && sl === dl && st === dt) return scene;
+    const map = (v) => v && { ...v, x: dl + (v.x - sl) * fx, y: dt + (v.y - st) * fy, width: v.width * fx, height: v.height * fy, scaleX: v.scaleX * fx, scaleY: v.scaleY * fy };
+    const { viewport } = scene;
+    const one = map(viewport);
+    scene.viewport = one;
+    for (const d of scene.draws) d.viewport = d.viewport === viewport ? one : map(d.viewport);
+    return scene;
   }
 
   /** Called by host functions that waiting loops poll: lets the page run after a while. */

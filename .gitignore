@@ -22,3 +22,5 @@ original-game-decompiled/original/disc/dxsetup/
 
 # Third-party repositories used as reference
 research/
+/evidence/
+/public/src/

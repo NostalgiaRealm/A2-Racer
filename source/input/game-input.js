@@ -29,6 +29,7 @@ export class GameInput {
     this.until = new Map();     // vk -> released, but still seen until this time
     this.seen = new Set();      // ONCE keys already reported for this press
     this.events = [];
+    this.polled = new Map();    // vk -> when the program last looked at it
     this.mouseX = 320;
     this.mouseY = 240;
     this.joyX = 0;
@@ -38,6 +39,7 @@ export class GameInput {
 
   attach(clock) {
     this.clock = clock;
+    this.polled.clear();
     this.clear();
   }
 
@@ -76,7 +78,13 @@ export class GameInput {
     this.events.push({ type: 'mouse', down, button, x, y });
   }
 
+  /** Whether the program is watching a key at the moment. */
+  waitsFor(vk) {
+    return this.clock.seconds - (this.polled.get(vk) ?? -9) < 0.12;
+  }
+
   keyDown(vk) {
+    this.polled.set(vk, this.clock.seconds);
     let on = this.held.has(vk);
     if (!on && this.until.has(vk)) {
       if (this.clock.seconds < this.until.get(vk)) on = true;

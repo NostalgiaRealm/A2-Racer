@@ -119,8 +119,9 @@ export class App {
    */
   newPlayer() {
     if (this.vfs.exists('optie.a2r')) return;
-    // view, sound, resolution, horizon, dashboard, detail, display mode, camera, music, effects
-    const values = new Uint16Array([1, 0, 1, 1, 1, 1, 0, 0, 3, 4]);
+    // view, resolution, sound, display mode, horizon, dashboard, detail, camera, music, effects
+    // (the file is the structure at 0x437220 as init_optie 0x401afe fills it)
+    const values = new Uint16Array([1, 1, 0, 0, 1, 1, 1, 0, 3, 4]);
     this.vfs.add('OPTIE.A2R', new Uint8Array(values.buffer));
   }
 
@@ -355,8 +356,8 @@ export class App {
   }
 
   clearView() {
-    const p = this.program || this.starting;
-    const s = p && p.primary && p.primary.back;
+    const p = this.program;
+    const s = p && p.renderTarget;
     const vp = p && p.scene.viewport;
     if (s && vp) s.fillRect(vp.x, vp.y, vp.x + vp.width, vp.y + vp.height, this.key(p));
   }
@@ -496,6 +497,10 @@ export class App {
         if (['KeyE', 'Escape', 'Enter', 'Space'].includes(e.code)) this.skip();
         return;
       }
+      if (e.code === 'KeyE' && this.canSkip()) {
+        this.skip();
+        return;
+      }
       if (this.mode === 'race' || this.mode === 'menu') this.input.press(vkOf(e.code), charOf(e));
     });
     addEventListener('keyup', (e) => this.input.release(vkOf(e.code)));
@@ -514,6 +519,10 @@ export class App {
     });
     this.canvas.addEventListener('pointerdown', (e) => {
       if (go(e)) return;
+      if (e.pointerType === 'touch' && this.canSkip()) {
+        this.skip();
+        return;
+      }
       if (this.mode === 'menu') {
         try {
           this.canvas.setPointerCapture(e.pointerId);
@@ -585,8 +594,15 @@ export class App {
     for (const r of this.releases) r();
   }
 
+  /** Skippable parts of the menu (jingle, spoken help) wait for Space or Esc without reading a form's Alt key. */
+  canSkip() {
+    if (this.mode === 'film') return true;
+    return this.mode === 'menu' && this.input.waitsFor(0x20) && !this.input.waitsFor(0x12) && !this.input.waitsFor(0x41);
+  }
+
   skip() {
     if (this.endFilm) this.endFilm();
+    else if (this.canSkip()) this.input.tap(0x20);
   }
 
   nextCamera() {
@@ -667,6 +683,10 @@ export class App {
       return;
     }
     const { input } = this;
+    if (this.canSkip()) {
+      if (p.hit.x || p.hit.a || p.hit.b || p.hit.start) this.skip();
+      return;
+    }
     if (p.rx || p.ry) {
       const speed = 420 * dt;
       input.mouseX = Math.max(0, Math.min(639, input.mouseX + p.rx * speed));
@@ -784,13 +804,15 @@ export class App {
     const edit = this.mode === 'menu' && this.program && this.program.windows && this.program.windows.windows.get(this.program.windows.focus)?.cls === 'EDIT';
     const letters = !!edit && (this.lastInput === 'pad' || this.lastInput === 'touch');
     const pointer = this.mode === 'menu' && this.lastInput === 'pad' && !letters && !this.panel.isOpen;
-    const key = [on, state, touch, this.mode, letters, pointer, s.get('showFps'), s.get('muted'), s.get('skipButton'), this.panel.isOpen, this.lastInput].join();
+    const skip = this.canSkip();
+    document.body.dataset.mode = this.mode;
+    const key = [skip, on, state, touch, this.mode, letters, pointer, s.get('showFps'), s.get('muted'), s.get('skipButton'), this.panel.isOpen, this.lastInput].join();
     if (key !== this.controlsKey) {
       this.controlsKey = key;
       $('wheel').hidden = !(touch && drives);
       $('race-buttons').hidden = !(touch && drives);
       $('b-next').hidden = !(touch && state >= 3 && state !== 8);
-      $('b-skip').hidden = !(on && this.mode === 'film' && s.get('skipButton'));
+      $('b-skip').hidden = !(on && skip && s.get('skipButton'));
       $('corner').hidden = !on;
       $('b-mute').textContent = s.get('muted') ? '🔇' : '🔊';
       $('b-mute').setAttribute('aria-label', t(s.get('muted') ? 'unmute' : 'mute'));

@@ -26,6 +26,7 @@ export function installWindows(m, host) {
   const msNow = () => Math.floor(clock.seconds * 1000) >>> 0;
   const DEF_BUTTON = m.makeThunk('BUTTON window procedure', 16, (esp) => buttonProc(...args4(esp)));
   const DEF_EDIT = m.makeThunk('EDIT window procedure', 16, (esp) => editProc(...args4(esp)));
+  const DEF_STATIC = m.makeThunk('STATIC window procedure', 16, () => 0);
   const args4 = (esp) => [windows.get(u32[(esp + 4) >> 2]), u32[(esp + 8) >> 2], u32[(esp + 12) >> 2], u32[(esp + 16) >> 2]];
   const drawItem = m.lowAlloc(48);
   const send = (hwnd, msg, w = 0, l = 0) => {
@@ -45,8 +46,8 @@ export function installWindows(m, host) {
     const hwnd = nextHwnd;
     nextHwnd += 4;
     const win = {
-      hwnd, cls, style, x: x | 0, y: y | 0, w: w | 0, h: h | 0, parent, id, enabled: true, dirty: cls !== 'BUTTON' || true,
-      proc: cls === 'BUTTON' ? DEF_BUTTON : cls === 'EDIT' ? DEF_EDIT : classes.get(cls), text: '', caret: 0, font: 0, limit: 30000,
+      hwnd, cls, style, x: x | 0, y: y | 0, w: w | 0, h: h | 0, parent, id, enabled: true, dirty: true,
+      proc: cls === 'BUTTON' ? DEF_BUTTON : cls === 'EDIT' ? DEF_EDIT : classes.get(cls) || DEF_STATIC, text: '', caret: 0, font: 0, limit: 30000,
     };
     windows.set(hwnd, win);
     if (hwnd === MAIN) {
@@ -134,7 +135,10 @@ export function installWindows(m, host) {
     host.poll();
     return input.keyDown(vk) ? 0xFFFF8000 : 0;
   });
-  m.api(U + 'GetKeyState', 1, (vk) => (input.keyDown(vk) ? 0xFFFF8000 : 0));
+  m.api(U + 'GetKeyState', 1, (vk) => {
+    host.poll();
+    return input.keyDown(vk) ? 0xFFFF8000 : 0;
+  });
 
   // --- messages ----------------------------------------------------------------------------
   const fill = (p, e) => {
