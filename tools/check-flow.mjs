@@ -40,7 +40,9 @@ const pages = async (label) => {
   }
   return seen;
 };
-const slot = () => page.evaluate(() => { const d = a2racer.vfs.read('slot.a2r'); return { size: d.length, name: String.fromCharCode(...d.slice(0, 400)).replace(/[^ -~]+/g, ' ').trim().slice(0, 60) }; });
+/** What the save file says of the first player: name, stage (0-5), money. */
+const slot = () => page.evaluate(() => { const d = a2racer.vfs.read('slot.a2r'); const v = new DataView(d.buffer, d.byteOffset, d.length);
+  return { size: d.length, name: String.fromCharCode(...d.slice(0x3A, 0x5A)).split('\0')[0], money: v.getInt32(0x78, true), stage: v.getInt16(0x5E, true) }; });
 
 await g.toMenu();
 await sleep(600);
@@ -90,11 +92,29 @@ page = g.page;
 await g.toMenu();
 await sleep(2500);
 await shot('reopened');
-c.ok('the saved player is there after reopening', JSON.stringify(await slot()) === JSON.stringify(before), JSON.stringify(await slot()));
+const after = await slot();
+c.ok('the result is still there after closing the page in the menu', after.stage === 1 && JSON.stringify(after) === JSON.stringify(before), JSON.stringify(after));
 await page.keyboard.press('Enter');
 await mainMenu();
 await sleep(400);
 await shot('reopened-main');
+// The page closed on the results: they come back once, and count once.
+await click(109, 146);
+await g.until(() => a2racer.mode === 'race', null, 60000);
+await addPilot(page);
+r = await ride(page, { until: 3, steps: 16000 });
+c.ok('stage 2 reaches the finish', r.why === 'state', JSON.stringify(r));
+await g.until(() => a2racer.mode === 'menu', null, 40000);
+await sleep(1500);
+await page.close();
+g = await open(browser, server.url, { context });
+page = g.page;
+await g.toMenu();
+c.ok('results after closing the page on them', true, 'pages ' + (await pages('again')).join());
+await mainMenu();
+await sleep(700);
+c.ok('stage 2 counted once', (await slot()).stage === 2, JSON.stringify(await slot()));
+await shot('stage3');
 c.ok('no errors after reopening', g.log.length === 0, g.log.join(' | ').slice(0, 800));
 c.end();
 await browser.close();

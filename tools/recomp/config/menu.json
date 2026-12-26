@@ -47,8 +47,21 @@
   "powers_of_ten": {
    "addr": "0x004228df",
    "kind": "text_table"
+  },
+  "hiscore_money": {
+   "addr": "0x004052DD",
+   "kind": "hook",
+   "pop": 0,
+   "reason": "Unused 11-byte function of the original; see the patch at 0x40814C."
   }
  },
  "extra_roots": [],
- "patches": []
+ "patches": [
+  {
+   "addr": "0x0040814C",
+   "original": "e8f2a20000",
+   "replacement": "e88cd1ffff",
+   "reason": "The standings after the last stage have a column \"Geld\" that stayed empty. hiscore_money (JavaScript) prints the stage as before and the money next to it."
+  }
+ ]
 }

@@ -225,13 +225,25 @@ export function installWindows(m, host) {
     } else if (msg === WM.LBUTTONUP) drawButton(win, buttonState(win));
     return 0;
   }
+  // A window's own device context knows only the 20 fixed colours of Windows in a 256-colour mode: the
+  // first and last ten palette entries. The game puts its own colours there, so the red field it asks
+  // for is dark grey on the screen (docs/evidence/original-screens/name.png).
+  const FIXED = [[0, 0, 0], [128, 0, 0], [0, 128, 0], [128, 128, 0], [0, 0, 128], [128, 0, 128], [0, 128, 128], [192, 192, 192], [192, 220, 192], [166, 202, 240],
+    [255, 251, 240], [160, 160, 164], [128, 128, 128], [255, 0, 0], [0, 255, 0], [255, 255, 0], [0, 0, 255], [255, 0, 255], [0, 255, 255], [255, 255, 255]];
+  const fixedIndex = (s, color) => {
+    if (s.format.bits !== 8) return s.nearest(color);
+    const c = [color & 0xFF, (color >> 8) & 0xFF, (color >> 16) & 0xFF];
+    const far = FIXED.map((f) => f.reduce((sum, v, k) => sum + (v - c[k]) ** 2, 0));
+    const k = far.indexOf(Math.min(...far));
+    return k < 10 ? k : 236 + k;
+  };
   const paintEdit = (win) => {
     const s = host.primary;
     if (!s) return;
     const dc = dcOf(s);
     const state = dcs.get(dc);
     const brush = send(win.parent, WM.CTLCOLOREDIT, dc, win.hwnd);
-    s.fillRect(win.x, win.y, win.x + win.w, win.y + win.h, s.nearest((objects.get(brush) || { color: 0 }).color));
+    s.fillRect(win.x, win.y, win.x + win.w, win.y + win.h, fixedIndex(s, (objects.get(brush) || { color: 0 }).color));
     const font = objects.get(win.font) || SYSTEM_FONT;
     const saved = state.mode;
     state.mode = 1;

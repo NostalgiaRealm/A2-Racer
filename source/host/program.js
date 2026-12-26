@@ -32,6 +32,7 @@ export class Program {
     installWindows(m, this);
     installDirectX(m, this);
     if (this.program === 'A2SPEL.DAT') this.repairRace(m);
+    else this.repairMenu(m);
     const flip = this.onFlip;
     this.onFlip = (surface) => {
       this.polls = 0;
@@ -61,6 +62,43 @@ export class Program {
     });
     // The position across the road of a car beside every lane is in the caller's frame.
     m.bindRaw('hook!edge_lane', 0, (esp) => (m.f32[(esp + 0x14) >> 2] >= 0 ? 10 : 0));
+  }
+
+  /** Faults of the original menu that need more than the patches in tools/recomp/config/functions.json. */
+  repairMenu(m) {
+    // win_print_xy(screen, x, y, format, stage name) of the standings after the last stage, whose
+    // column "Geld" stayed empty: the money as mds_print_score 0x407f60 prints it, under its heading.
+    m.bindRaw('hook!hiscore_money', 0, (esp) => {
+      const a = [1, 2, 3, 4, 5].map((k) => m.i32[(esp >> 2) + k]);
+      m.call(0x412443, a);
+      const row = Math.floor((a[2] - 0x9B) / 25);
+      if (row >= 0 && row < 10) m.call(0x40AC58, [a[0], a[1] + 127, a[2], 0x96, 0x4285A4, m.i32[(0x432194 + row * 0x2C + 0x28) >> 2]]);
+      return 0;
+    });
+  }
+
+  /**
+   * The menu wrote its files when it closed, so closing the page lost the last result, new options and
+   * best times. This writes the same files as win_close_menu 0x4016c9 while the main menu is on the
+   * screen. Until then RACE_KLAAR stays 1 in INFIO.INI and the next start shows the results again.
+   */
+  saveMenu() {
+    if (this.program !== 'A2MENU.DAT' || !this.windows) return false;
+    let buttons = 0;
+    for (const w of this.windows.windows.values()) {
+      if (w.cls === 'EDIT') return false;
+      if (w.cls === 'BUTTON' && w.w === 218) buttons++;     // the six choices of the main menu
+    }
+    if (buttons !== 6) return false;
+    const { u8 } = this.machine;
+    for (const [name, at, size] of [['OPTIE.A2R', 0x437220, 0x14], ['BEDIEN.A2R', 0x437238, 0x24], ['SLOT.A2R', 0x43725C, 0xC58], ['SCORE.A2R', 0x432194, 0xC08]]) {
+      const old = this.vfs.read(name);
+      let same = !!old && old.length === size;
+      for (let k = 0; same && k < size; k++) same = old[k] === u8[at + k];
+      if (!same) this.vfs.write(name, u8.slice(at, at + size));
+    }
+    if (Number(this.vfs.iniGet('INFIO.INI', 'GAME', 'RACE_KLAAR') || 0)) this.vfs.iniSet('INFIO.INI', 'GAME', 'RACE_KLAAR', '0');
+    return true;
   }
 
   /** The 256-colour modes stretch a small 3D picture over the screen: its viewport in screen pixels. */

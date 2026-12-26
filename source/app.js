@@ -148,7 +148,7 @@ export class App {
     this.openAudio();
     this.first = true;
     await this.film('a2intro');
-    await this.runMenu();
+    await this.afterRace();
   }
 
   openAudio() {
@@ -298,8 +298,16 @@ export class App {
       this.devBack();
       return;
     }
+    await this.afterRace();
+  }
+
+  /** The menu, with the last film before it after the last stage. Also at a start after the page was closed there. */
+  async afterRace() {
     const ini = (key) => Number(this.vfs.iniGet('INFIO.INI', 'GAME', key) || 0);
-    if (ini('ETAPPE') === 5 && ini('RACE_KLAAR') !== 0 && ini('POSITIE') !== 0) await this.film('a2win');
+    if (ini('RACE_KLAAR') !== 0) {
+      this.first = false;         // ' FIRST' would pass over the results
+      if (ini('ETAPPE') === 5 && ini('POSITIE') !== 0) await this.film('a2win');
+    }
     await this.runMenu();
   }
 
@@ -403,6 +411,10 @@ export class App {
 
   menuFrame(p, dt) {
     p.clock.advance(dt);
+    if (p.clock.seconds > (p.savedAt || 0) + 0.5) {
+      p.savedAt = p.clock.seconds;
+      p.saveMenu();
+    }
     const until = performance.now() + FRAME_MS;
     for (let k = 0; k < 8; k++) {
       const why = p.run();
