@@ -41,6 +41,10 @@ export class GameInput {
     this.clock = clock;
     this.polled.clear();
     this.clear();
+    // Times of the previous program's clock mean nothing here: a P typed in a name paused the race.
+    this.until.clear();
+    this.seen.clear();
+    this.events = [];
   }
 
   press(vk, char = '') {

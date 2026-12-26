@@ -49,7 +49,7 @@ await sleep(600);
 await page.keyboard.press('Space');
 await g.until(() => a2racer.program.windows.windows.get(a2racer.program.windows.focus)?.cls === 'EDIT');
 for (let k = 0; k < 6; k++) await page.keyboard.press('Backspace');
-await page.keyboard.type('Henk', { delay: 40 });
+await page.keyboard.type('Pippo', { delay: 40 });
 await page.keyboard.press('Enter');
 await mainMenu();
 c.ok('a new player reaches the main menu', true, JSON.stringify(await slot()));
