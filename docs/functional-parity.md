@@ -27,6 +27,7 @@ Each entry: what a player saw, the cause, the result now. Addresses are in A2SPE
 | B-11 | The column "Geld" of the last standings was empty | A2MENU.DAT 0x40814C prints the stage only | Shows the money | screens final-* |
 | B-12 | Ending the program other than with Einde lost the last result, options and best times | The menu wrote its files only when it closed (A2MENU.DAT 0x4016C9) | Saved while the main menu is open; a result counts once | `check-flow.mjs` |
 | B-13 | The finish flag blinked | Two of its 16 pictures have a negative middle, read without its sign (0x42A7B8), so they were drawn far outside the screen | In every picture | `check-cards.mjs` |
+| B-14 | A fine higher than the player's money: the card that says so and the officer's words were gone after one step (1/30 s), and the game was back in the menu | The ticket (0x412303) and the card for no money (0x412454) both close while Enter or Space is down, read with GetAsyncKeyState (0x42379C). The press that closes the ticket is still down at the next step. The card is meant to stay 12 seconds (0x40C6FE); its speech, `sp_p7.wav`, lasts 5. Read from the code and seen in the translated program, not photographed in the running original | A key that is down when a card appears counts only when it is pressed again, as the original itself does for the P of the pause (0x41250D). The same for the ticket, the finish and the pause | `check-fine.mjs` |
 
 Not changed, because they are rules of the game: money stops at 9999, and after stage 6 the player starts again.
 

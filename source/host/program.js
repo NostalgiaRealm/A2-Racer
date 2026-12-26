@@ -5,6 +5,7 @@ import { installWindows } from './windows.js';
 import { installDirectX } from './directx.js';
 
 const POLLS_BEFORE_PAUSE = 24;
+const CARDS = [3, 4, 5, 6, 7, 9];     // states of the race with a card: finish, ticket, time up, no money, no fuel, pause
 
 export class Program {
   /**
@@ -22,6 +23,7 @@ export class Program {
     this.polls = 0;
     this.sleepUntil = 0;
     this.exitCode = null;
+    this.card = 0;
   }
 
   async start(wasm) {
@@ -37,6 +39,7 @@ export class Program {
     this.onFlip = (surface) => {
       this.polls = 0;
       if (this.program === 'A2SPEL.DAT') this.repairOffsets(m);
+      this.newCard();
       flip.call(this, surface, this.placed(this.takeScene()));
       m.pause('flip');
     };
@@ -58,6 +61,20 @@ export class Program {
         if (v > 0x7fff && v <= 0xffff) m.setU32(p, v - 0x10000);
       }
     }
+  }
+
+  /**
+   * The cards of the race close while Enter or Space is down (0x4118de, 0x412303, 0x412454, 0x4124f6). The
+   * press that closed the ticket was still down one step later and closed the card for no money too, before
+   * anyone could read it. A key that is down when a card comes has to be pressed again. The original waits
+   * for the P of the pause itself (0x41250d).
+   */
+  newCard() {
+    if (this.program !== 'A2SPEL.DAT') return;
+    const state = this.machine.u32[0x458c64 >> 2];
+    if (state === this.card) return;
+    this.card = state;
+    this.input.pressAgain(CARDS.includes(state) ? [0x0D, 0x20] : []);
   }
 
   /** Faults of the original race that need more than the patches in tools/recomp/config/functions.json. */

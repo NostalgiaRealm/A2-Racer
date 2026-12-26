@@ -28,6 +28,7 @@ export class GameInput {
     this.held = new Map();      // vk -> number of holders
     this.until = new Map();     // vk -> released, but still seen until this time
     this.seen = new Set();      // ONCE keys already reported for this press
+    this.old = new Set();       // still down from before, for something else: see pressAgain
     this.events = [];
     this.polled = new Map();    // vk -> when the program last looked at it
     this.mouseX = 320;
@@ -44,12 +45,16 @@ export class GameInput {
     // Times of the previous program's clock mean nothing here: a P typed in a name paused the race.
     this.until.clear();
     this.seen.clear();
+    this.old.clear();
     this.events = [];
   }
 
   press(vk, char = '') {
     if (!vk) return;
-    if (!this.held.has(vk)) this.seen.delete(vk);
+    if (!this.held.has(vk)) {
+      this.seen.delete(vk);
+      this.old.delete(vk);
+    }
     this.held.set(vk, this.clock.seconds);
     this.until.delete(vk);
     this.events.push({ type: 'key', down: true, vk, char });
@@ -87,8 +92,14 @@ export class GameInput {
     return this.clock.seconds - (this.polled.get(vk) ?? -9) < 0.12;
   }
 
+  /** Those of these keys that are down now count only after they are pressed again. An empty list ends it. */
+  pressAgain(vks) {
+    this.old = new Set(vks.filter((vk) => this.held.has(vk) || this.until.has(vk)));
+  }
+
   keyDown(vk) {
     this.polled.set(vk, this.clock.seconds);
+    if (this.old.has(vk)) return false;
     let on = this.held.has(vk);
     if (!on && this.until.has(vk)) {
       if (this.clock.seconds < this.until.get(vk)) on = true;

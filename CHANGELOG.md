@@ -7,6 +7,7 @@
 - In 320×200 the P of "Positie" and the top of the radar are no longer cut off.
 - The finish flag no longer blinks while it waves (a bug of the original).
 - In an upright window: no green band in the sky, and no red number above your own car behind the wheel.
+- After a fine you cannot pay, the card that says so stays until you press again, or 12 seconds. In the original the press that closed the ticket closed it too, one step later. A key that is still down no longer closes a ticket, the finish or the pause either.
 
 ## 1.0.0 – 26 December 2026
 

@@ -133,6 +133,7 @@ export function installWindows(m, host) {
   });
   m.api(U + 'GetAsyncKeyState', 1, (vk) => {
     host.poll();
+    host.newCard();
     return input.keyDown(vk) ? 0xFFFF8000 : 0;
   });
   m.api(U + 'GetKeyState', 1, (vk) => {

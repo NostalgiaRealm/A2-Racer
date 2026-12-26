@@ -37,7 +37,7 @@ const vfs = new Vfs();
 for (const f of readdirSync(files, { withFileTypes: true })) if (f.isFile()) vfs.add(f.name, readFileSync(join(files, f.name)));
 const extra = flag('save', null);
 if (extra) for (const f of readdirSync(extra)) vfs.add(f, readFileSync(join(extra, f)));
-const input = { mouseX: 320, mouseY: 240, keys: new Set(), keyDown(vk) { return this.keys.has(vk); }, fillKeyboard() {} };
+const input = { mouseX: 320, mouseY: 240, keys: new Set(), keyDown(vk) { return this.keys.has(vk); }, pressAgain() {}, fillKeyboard() {} };
 const text = {
   measure: (f, s) => ({ width: Math.round(s.length * f.height * 0.6), height: f.height }),
   render(f, s) {
