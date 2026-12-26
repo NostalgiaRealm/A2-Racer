@@ -73,6 +73,9 @@ Not changed, because they are rules of the game: money stops at 9999, and after 
 | Memory: four races | Chromium | pass, 172 to 177 MB in the menu, 103 MB in a race |
 | Request limit: 6 requests in 4 seconds, 429 with and without Retry-After, 503 | Chromium | pass. A cold start makes 22 requests, a race 26 in total, 29 MB |
 | Website answers and update from one build to the next | Nginx on the computer, Chromium | pass: gzip, 206, 404, 416, returning player, open tab, new visitor |
+| Live website, 26 December 2026: types, gzip, ranges, 404 and 416 | https://games.nostalgiarealm.com/a2racer/ | pass |
+| Live website: new player, film, race, page closed and opened, player and settings kept | Chromium, Firefox, WebKit | pass, no errors or failed requests |
+| Card on [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/), signed out: picture, texts in four languages, Play button | Chromium | pass |
 | Android Chrome 158, Android 16 emulator, real touches: upright, sideways, reverse, pause, settings, relaunch | release build | pass, 60 FPS, also with the processor 4 times slower |
 | Developer tools | Chromium | pass, saves unchanged |
 
