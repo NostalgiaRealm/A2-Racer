@@ -256,7 +256,9 @@ export function installWin32(m, host) {
     u16[(p + 14) >> 1] = d.getUTCMilliseconds();
   };
   // host.fixedDate makes runs repeatable: the C runtime's time() seeds rand from this.
-  const nowDate = () => (host.fixedDate ? new Date(host.fixedDate) : new Date());
+  const started = host.fixedDate ? new Date(host.fixedDate).getTime() : Date.now();
+  // The race times itself with the time of day, so that follows the program's own clock.
+  const nowDate = () => new Date(started + host.clock.seconds * 1000);
   m.api(K + 'GetSystemTime', 1, (p) => {
     writeSystemTime(p, nowDate());
     return 0;

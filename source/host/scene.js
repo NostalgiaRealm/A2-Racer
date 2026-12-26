@@ -30,7 +30,7 @@ export function installDirect3D(m, host, { base, noop }) {
   const states = { 7: 1, 9: 2, 14: 1, 19: 2, 20: 1, 21: 2, 22: 3, 23: 4, 27: 0, 41: 0 };   // D3D defaults that matter
   let stateKey = null;
   const light = { material: null, ambient: 0 };
-  const current = { world: IDENTITY, view: IDENTITY, proj: IDENTITY };
+  const current = { world: 0, view: 0, proj: 0 };   // matrix handles: a later SetMatrix on them counts too
   const lights = [];
   let background = [0, 0, 0, 1];
   const scene = { draws: [], cleared: false, background, viewport: null };
@@ -233,7 +233,7 @@ export function installDirect3D(m, host, { base, noop }) {
             if (ins[1] !== 1) stateKey = null;
           }
           break;
-        case OP.STATETRANSFORM: current[ins[1] === 1 ? 'world' : ins[1] === 2 ? 'view' : 'proj'] = matrixOf(ins[2]); break;
+        case OP.STATETRANSFORM: current[ins[1] === 1 ? 'world' : ins[1] === 2 ? 'view' : 'proj'] = ins[2]; break;
         case OP.STATELIGHT:
           if (ins[1] === 1) light.material = materials.get(ins[2]) || null;
           else if (ins[1] === 2) light.ambient = ins[2];
@@ -244,7 +244,7 @@ export function installDirect3D(m, host, { base, noop }) {
         case OP.TRIANGLE:
           scene.draws.push({
             source: self.addr, part: occurrence++, geometry: self.geometry, first: ins[1], count: ins[2],
-            world: current.world, view: current.view, proj: current.proj, lit: mode === 0, screen: mode === 2,
+            world: matrixOf(current.world), view: matrixOf(current.view), proj: matrixOf(current.proj), lit: mode === 0, screen: mode === 2,
             material: light.material, ambient: light.ambient,
             texture: textures.get(states[1]) || null, state: snapshot(), viewport: scene.viewport,
           });
@@ -307,7 +307,7 @@ export function installDirect3D(m, host, { base, noop }) {
       return S_OK;
     }],
     [0x40, 'SetMatrix', 2, (self, h, p) => {
-      matrices.set(h, f32.slice(p >> 2, (p >> 2) + 16));
+      matrices.set(h, f32.slice(p >> 2, (p >> 2) + 16));   // a new array: recorded draws keep theirs
       return S_OK;
     }],
     [0x44, 'GetMatrix', 2, (self, h, p) => {
