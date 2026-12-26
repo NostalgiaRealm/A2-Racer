@@ -1,30 +1,29 @@
 #!/usr/bin/env node
-// Opens the game in headless Chromium, waits, saves a screenshot, prints the console.
-//   node tools/shot.mjs [--wait 6000] [--out evidence/shot.png] [--size 1280x720] [--url http://127.0.0.1:4180/] [--eval "js"]
-import { chromium } from 'playwright';
-const opt = (name, def) => {
-  const k = process.argv.indexOf('--' + name);
-  return k < 0 ? def : process.argv[k + 1];
-};
-const [w, h] = opt('size', '1280x720').split('x').map(Number);
-const browser = await chromium.launch({
-  headless: true,
-  args: ['--autoplay-policy=no-user-gesture-required', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
-});
-const mobile = process.argv.includes('--mobile');
-const context = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: mobile ? 2 : 1, isMobile: mobile, hasTouch: mobile });
-const page = await context.newPage();
-page.on('console', (m) => console.log('[' + m.type() + ']', m.text().slice(0, 400)));
-page.on('pageerror', (e) => console.log('[pageerror]', e.message, (e.stack || '').split('\n').slice(0, 12).join(' | ')));
-await page.goto(opt('url', 'http://127.0.0.1:4180/'));
-await page.waitForTimeout(Number(opt('wait', 6000)));
-const hold = opt('hold', '');
-if (hold) {
-  await page.keyboard.down(hold);
-  await page.waitForTimeout(Number(opt('holdms', 8000)));
+// Pictures for a look: node tools/shot.mjs [--stage 0-5] [--mode 0-2] [--drive SECONDS] [--menu] [--size WxH] [--touch] [--browser NAME] [--out NAME] [--eval JS]
+import { launch, open, option, serve, sleep } from './lib/page.mjs';
+
+const server = await serve();
+const browser = await launch();
+try {
+  const { page, shot, log, toMenu, race } = await open(browser, server.url, { touch: process.argv.includes('--touch') });
+  const out = option('out', 'shot');
+  const go = async () => {
+    if (process.argv.includes('--menu')) {
+      await toMenu();
+      await sleep(Number(option('wait', 5000)));
+    } else {
+      await race(Number(option('stage', 0)), Number(option('mode', 0)), Number(option('state', 0)));
+      if (process.argv.includes('--touch')) await page.evaluate(() => a2racer.settings.set('touch', 'on'));
+      await page.keyboard.down('ArrowUp');
+      await sleep(1000 * Number(option('drive', 3)));
+    }
+  };
+  await go().catch((e) => console.log(e.message.split('\n')[0]));
+  await shot(out);
+  if (option('eval', '')) console.log(JSON.stringify(await page.evaluate(option('eval', ''))));
+  console.log(await page.evaluate(() => ({ mode: a2racer.mode, state: a2racer.raceState(), fps: a2racer.stats.fps, step: a2racer.stats.stepMs, steps: a2racer.stats.steps, info: a2racer.renderer.info, errors: a2racer.errors })));
+  console.log(log.join('\n'));
+} finally {
+  await browser.close();
+  server.stop();
 }
-const ev = opt('eval', '');
-if (ev) console.log('eval:', JSON.stringify(await page.evaluate(ev)));
-await page.screenshot({ path: opt('out', 'evidence/shot.png') });
-console.log('status:', await page.evaluate(() => document.getElementById('status')?.textContent));
-await browser.close();

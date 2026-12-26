@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="A2 Racer (Davilex, 1997) in de browser">
+<title>A2 Racer</title>
+<link rel="icon" href="assets/favicon.ico" sizes="32x32" type="image/x-icon">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="screen"></canvas>
+<video id="film" playsinline hidden></video>
+<div id="pointer" hidden></div>
+<div id="start"><div><h1>A2 Racer</h1><p id="start-text" role="status">Laden…</p><div id="bar"><i></i></div></div></div>
+<div id="controls">
+  <div id="wheel" role="group" tabindex="-1" hidden><img src="assets/touch/steering-wheel.svg" alt="" draggable="false"><span class="fwd" aria-hidden="true">▲ <b></b></span><span class="rev" aria-hidden="true"><b></b> ▼</span></div>
+  <div id="race-buttons" hidden><button type="button" id="b-camera"></button><button type="button" id="b-radar"></button><button type="button" id="b-pause"></button><button type="button" id="b-stop"></button></div>
+  <button type="button" id="b-next" hidden></button>
+  <button type="button" id="b-skip" hidden></button>
+  <div id="corner" hidden><button type="button" id="b-mute"></button><button type="button" id="b-gear">⚙</button></div>
+</div>
+<div id="letters" hidden></div>
+<div id="fps" hidden></div>
+<div id="note" role="status" hidden></div>
+<div id="settings" role="dialog" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
