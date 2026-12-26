@@ -33,6 +33,7 @@ export class Machine {
   constructor(meta) {
     this.meta = meta;
     this.layout = meta.layout;
+    this.freed = [];
     this.thunks = new Array(meta.layout.N_THUNKS).fill(null);
     this.thunkNames = new Array(meta.layout.N_THUNKS).fill(null);
     this.nextThunk = meta.firstFreeThunk;
@@ -167,8 +168,7 @@ export class Machine {
 
   // --- COM --------------------------------------------------------------------
   /**
-   * Allocates low memory for COM objects and vtables. These never get freed:
-   * the set of interfaces is small and objects are pooled by their owners.
+   * Allocates low memory for COM objects and vtables. Objects come back through freeObject.
    */
   lowAlloc(size) {
     const p = (this.comBump + 15) & ~15;
@@ -215,12 +215,19 @@ export class Machine {
 
   /** Creates a COM object: returns its address. self is the JS state object. */
   newObject(iface, self, extraBytes = 0) {
-    const p = this.lowAlloc(16 + extraBytes);
+    const p = !extraBytes && this.freed.length > 256 ? this.freed.shift() : this.lowAlloc(16 + extraBytes);
+    if (extraBytes) self.extraBytes = extraBytes;
     this.u32[p >> 2] = this.vtables.get(iface);
     self.addr = p;
     self.refs = 1;
     this.objects.set(p, self);
     return p;
+  }
+
+  /** Gives an object's address back. It is used again only after 256 others, so a late use still shows. */
+  freeObject(self) {
+    this.objects.delete(self.addr);
+    if (!self.extraBytes) this.freed.push(self.addr);
   }
 
   // --- calling game code ------------------------------------------------------

@@ -31,6 +31,7 @@ export class Program {
     installWin32(m, this);
     installWindows(m, this);
     installDirectX(m, this);
+    if (this.program === 'A2SPEL.DAT') this.repairRace(m);
     const flip = this.onFlip;
     this.onFlip = (surface) => {
       this.polls = 0;
@@ -38,6 +39,28 @@ export class Program {
       m.pause('flip');
     };
     return this;
+  }
+
+  /** Faults of the original race that need more than the patches in tools/recomp/config/functions.json. */
+  repairRace(m) {
+    // The program reads POLICE<stage> and CIVIL<stage> from A2.INI before it reads the stage, so every
+    // stage had the numbers of the first one.
+    const stage = Number(this.vfs.iniGet('INFIO.INI', 'GAME', 'ETAPPE'));
+    if (stage >= 0 && stage < 6) m.u32[0x458c38 >> 2] = stage;
+    // Places: racers who crossed the line keep the order in which they did, the rest follow by distance.
+    const PLACES = 0x475a38;
+    const TIMES = 0x475a5c;     // time, place, start time of the next one
+    const finished = [];
+    m.bindRaw('hook!place_racers', 0, () => {
+      const { u32 } = m;
+      const byDistance = [0, 1, 2, 3, 4, 5].sort((a, b) => u32[(PLACES >> 2) + a] - u32[(PLACES >> 2) + b] || a - b);
+      for (const r of byDistance) if (u32[(TIMES >> 2) + r * 3] && !finished.includes(r)) finished.push(r);
+      const order = [...finished, ...byDistance.filter((r) => !finished.includes(r))];
+      order.forEach((r, k) => { u32[(PLACES >> 2) + r] = k + 1; });
+      return PLACES;
+    });
+    // The position across the road of a car beside every lane is in the caller's frame.
+    m.bindRaw('hook!edge_lane', 0, (esp) => (m.f32[(esp + 0x14) >> 2] >= 0 ? 10 : 0));
   }
 
   /** The 256-colour modes stretch a small 3D picture over the screen: its viewport in screen pixels. */

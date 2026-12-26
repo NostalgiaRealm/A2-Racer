@@ -48,8 +48,70 @@
    "powers_of_ten": {
     "addr": "0x0043f18d",
     "kind": "text_table"
+   },
+   "place_racers": {
+    "addr": "0x0040A493",
+    "kind": "hook",
+    "pop": 0,
+    "reason": "Unused 3-byte function of the original; see the patch at 0x411C84."
+   },
+   "edge_lane": {
+    "addr": "0x0040AD92",
+    "kind": "hook",
+    "pop": 0,
+    "reason": "Unused 3-byte function of the original; see the patch at 0x411D3C."
    }
-  }
+  },
+  "patches": [
+   {
+    "addr": "0x0040EFA0",
+    "original": "6814544400e83257000083c4048b842484000000c1e0028b1c0483fbff0f8533010000b82e54440050e80e57000083c404",
+    "replacement": "8b84248400000089c12b4f04c1f91f83c901898c24800000008b1c8483fbff0f8531010000909090909090909090909090",
+    "reason": "A traffic car outside its own lane moves one lane further \"out\"; from the hard shoulder (lanes 0 and 10) that is lane -1 or 11 and it reads outside its tables. It now moves towards its own lane, as it does from the fast lane. Replaces two debug messages."
+   },
+   {
+    "addr": "0x0040F286",
+    "original": "8b44042c",
+    "replacement": "8b040490",
+    "reason": "A car in the fast lane looks up the car ahead in the slow lane in the table of cars behind, which it has just found empty, and reads car record -1. It now uses the table of cars ahead."
+   },
+   {
+    "addr": "0x004103C0",
+    "original": "d9eed85c2420dfe09e770fd9442420d81d92584400dfe09e760631f689742420",
+    "replacement": "d9442420d81d92584400dfe09e7208c74424200080f943909090909090909090",
+    "reason": "The volume table has 500 rows; distance 500 read row 500 and larger ones were played at full volume. Now the last, quietest row."
+   },
+   {
+    "addr": "0x0040DB3F",
+    "original": "31c931d231c0eb0483c018423b15545147007d0f8b1d445147003b54030475e841ebe5",
+    "replacement": "31c98b1554514700a1445147008b9c249c0000004a780c3b580475014183c018ebf290",
+    "reason": "A police car counts how many others already chase the racer it sees, but compared their target with the police car number. It now compares it with the racer."
+   },
+   {
+    "addr": "0x0040D28C",
+    "original": "c74402f400000000",
+    "replacement": "c74410ecffffffff",
+    "reason": "Police cars start without a target (-1) instead of 0, which is the player. The field at +0xC set here before is already zero (LocalAlloc clears it)."
+   },
+   {
+    "addr": "0x00412F7C",
+    "original": "8344063f0fa17467470001c68b463f89c2bb00040000c1fa1ff7fb31c089563f",
+    "replacement": "c744303f0f00000031c090909090909090909090909090909090909090909090",
+    "reason": "Bonus items: the turn was added to an angle and the angle to the matrix, so they spun faster and slower. Now 15/1024 of a turn per step."
+   },
+   {
+    "addr": "0x00411D3C",
+    "original": "bbffffffff",
+    "replacement": "e85190ffff",
+    "reason": "A car beside the lane table got lane -1 and the race stopped with \"Invalid weg lane\". edge_lane (JavaScript) gives the nearest lane."
+   },
+   {
+    "addr": "0x00411C84",
+    "original": "b8385a4700",
+    "replacement": "e80a88ffff",
+    "reason": "The place of a racer who has finished kept changing when others passed the stopped cars. place_racers (JavaScript) keeps finished places and shares none."
+   }
+  ]
  },
  "menu": {
   "functions": {

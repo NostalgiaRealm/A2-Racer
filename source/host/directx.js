@@ -116,7 +116,7 @@ export function installDirectX(m, host) {
     s.onFree = () => {
       if (s.ptr) heap.release(s.ptr);
       s.ptr = 0;
-      m.objects.delete(s.addr);
+      m.freeObject(s);
       host.onSurfaceFreed(s);
     };
     return s;
@@ -435,7 +435,7 @@ export function installDirectX(m, host) {
       if (r === 0 && !self.primary) {
         if (audio()) audio().released(self);
         if (self.ptr && !self.source) heap.release(self.ptr);
-        m.objects.delete(self.addr);
+        m.freeObject(self);
       }
       return r;
     }],

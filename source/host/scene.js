@@ -191,7 +191,7 @@ export function installDirect3D(m, host, { base, noop }) {
       if (--self.refs <= 0) {
         drop(self);
         heap.release(self.ptr);
-        m.objects.delete(self.addr);
+        m.freeObject(self);
       }
       return Math.max(0, self.refs);
     }],
