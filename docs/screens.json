@@ -1,0 +1,450 @@
+{
+  "reference": "A2 Racer from the CD (Davilex 1997), maximal installation, on Windows 98 in 86Box with a Voodoo3, 26 December 2026",
+  "port": "The browser build in Chromium at 640 by 480 with its added buttons hidden (F9), photographed by tools/shoot-screens.mjs",
+  "gamma": 1,
+  "screens": [
+    {
+      "id": "players-empty",
+      "source": "menu_start 0x4055ed, mst_open_screen 0x4054d9 (m_start.cpp)",
+      "how": "First start without saves, after the logo.",
+      "reference": "screens/original/players-empty.png",
+      "port": "screens/port/players-empty.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original."
+    },
+    {
+      "id": "name",
+      "source": "req_input 0x40a85e (reqinput.cpp)",
+      "how": "First start: the question for a name opens by itself. HenkSpeler typed.",
+      "reference": "screens/original/name.png",
+      "port": "screens/port/name.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "controls",
+      "source": "mc_display_controls 0x406363 (m_bedien.cpp)",
+      "how": "Main menu, Bediening.",
+      "reference": "screens/original/controls.png",
+      "port": "screens/port/controls.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "controls-define",
+      "source": "config_keys 0x405fec (m_bedien.cpp)",
+      "how": "Bediening, Instellen: waits for the key for left.",
+      "reference": "screens/original/controls-define.png",
+      "port": "screens/port/controls-define.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "options-3d",
+      "source": "m_opties.cpp",
+      "how": "Main menu, Opties, tab 3D Accelerator.",
+      "reference": "screens/original/options-3d.png",
+      "port": "screens/port/options-3d.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "options-320",
+      "source": "m_opties.cpp",
+      "how": "Opties, tab 320 x 200.",
+      "reference": "screens/original/options-320.png",
+      "port": "screens/port/options-320.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "options-640",
+      "source": "m_opties.cpp",
+      "how": "Opties, tab 640 x 480.",
+      "reference": "screens/original/options-640.png",
+      "port": "screens/port/options-640.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "score",
+      "source": "m_score.cpp",
+      "how": "Main menu, Score, tab Totaal.",
+      "reference": "screens/original/score.png",
+      "port": "screens/port/score.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "result-stage",
+      "source": "m_dscore.cpp",
+      "how": "Stage 1 finished second, first page.",
+      "reference": "screens/original/result-stage.png",
+      "port": "screens/port/result-stage.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "result-standings",
+      "source": "slot_count_total_tijd_speler 0x403301, m_dscore.cpp",
+      "how": "Second page after stage 1, Tussenstand.",
+      "reference": "screens/original/result-standings.png",
+      "port": "screens/port/result-standings.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "result-score",
+      "source": "mds_print_score 0x407f60 (m_dscore.cpp)",
+      "how": "Third page after stage 1, best times of the stage.",
+      "reference": "screens/original/result-score.png",
+      "port": "screens/port/result-score.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "main-stage2",
+      "source": "m_main.cpp",
+      "how": "Main menu after stage 1.",
+      "reference": "screens/original/main-stage2.png",
+      "port": "screens/port/main-stage2.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "final-stage",
+      "source": "m_dscore.cpp",
+      "how": "A save with five stages done and stage 6 just finished: first page.",
+      "reference": "screens/original/final-stage.png",
+      "port": "screens/port/final-stage.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "final-standings",
+      "source": "m_dscore.cpp",
+      "how": "Second page after stage 6, Eindstand.",
+      "reference": "screens/original/final-standings.png",
+      "port": "screens/port/final-standings.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "final-score",
+      "source": "mds_print_score 0x407f60",
+      "how": "Third page after stage 6.",
+      "reference": "screens/original/final-score.png",
+      "port": "screens/port/final-score.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "final-best",
+      "source": "mds_print_hiscore 0x40808e",
+      "how": "Fourth page after stage 6, the best players.",
+      "reference": "screens/original/final-best.png",
+      "port": "screens/port/final-best.png",
+      "ignore": [],
+      "difference": "The column Geld stays empty in the original; the port prints the money. Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original."
+    },
+    {
+      "id": "final-new",
+      "source": "clear_slot, menu_start 0x4055ed",
+      "how": "After the last page the finished player leaves the list and a new one is asked for.",
+      "reference": "screens/original/final-new.png",
+      "port": "screens/port/final-new.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The caret blinks. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "players-full",
+      "source": "mst_print_slot 0x40537f",
+      "how": "Ten players with the longest names and highest amounts.",
+      "reference": "screens/original/players-full.png",
+      "port": "screens/port/players-full.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "delete",
+      "source": "req_vraag 0x40a571 (reqask.cpp)",
+      "how": "Player list, Verwijderen, with a longer name than the name field takes.",
+      "reference": "screens/original/delete.png",
+      "port": "screens/port/delete.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "main-full",
+      "source": "m_main.cpp",
+      "how": "Main menu of the player with the long name, stage 4.",
+      "reference": "screens/original/main-full.png",
+      "port": "screens/port/main-full.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "switch-player",
+      "source": "req_vraag 0x40a571",
+      "how": "Main menu, Nieuwe speler, during a race over six stages.",
+      "reference": "screens/original/switch-player.png",
+      "port": "screens/port/switch-player.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "players-cancel",
+      "source": "m_nsplr.cpp",
+      "how": "Ja in that question: the list has a third button, Annuleren.",
+      "reference": "screens/original/players-cancel.png",
+      "port": "screens/port/players-cancel.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "restart",
+      "source": "req_vraag 0x40a571",
+      "how": "Main menu, Opnieuw.",
+      "reference": "screens/original/restart.png",
+      "port": "screens/port/restart.png",
+      "ignore": [],
+      "difference": "Text in Arial Black is drawn with Archivo Black, a free font: Arial Black may not be passed on. Places, sizes, colours and shortened names follow the original. The original’s own mouse pointer is in its picture."
+    },
+    {
+      "id": "race-start",
+      "source": "render_3d_frame 0x41d571",
+      "how": "Start of stage 1, 3D Accelerator with Dashboard and Horizon on.",
+      "reference": "screens/original/race-start.png",
+      "port": "screens/port/race-start.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card."
+    },
+    {
+      "id": "race-pause",
+      "source": "pause of A2SPEL",
+      "how": "P during the race.",
+      "reference": "screens/original/race-pause.png",
+      "port": "screens/port/race-pause.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card."
+    },
+    {
+      "id": "race-time",
+      "source": "race_state 5",
+      "how": "The clock at 0: message and return to the menu.",
+      "reference": "screens/original/race-time.png",
+      "port": "screens/port/race-time.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card."
+    },
+    {
+      "id": "race-start-plain",
+      "source": "set_background 0x41bd52",
+      "how": "Start of stage 1, 3D Accelerator with Dashboard and Horizon off, the settings of a new player.",
+      "reference": "screens/original/race-start-plain.png",
+      "port": "screens/port/race-start-plain.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card. Another player with other money."
+    },
+    {
+      "id": "race-320",
+      "source": "display mode 1",
+      "how": "Start of stage 1 in 320 x 200.",
+      "reference": "screens/original/race-320.png",
+      "port": "screens/port/race-320.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card. The road is drawn with smoothed textures at the size of the window instead of the coarse picture of the software drawing."
+    },
+    {
+      "id": "race-320-pause",
+      "source": "display mode 1",
+      "how": "P in 320 x 200.",
+      "reference": "screens/original/race-320-pause.png",
+      "port": "screens/port/race-320-pause.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card. The road is drawn with smoothed textures at the size of the window instead of the coarse picture of the software drawing."
+    },
+    {
+      "id": "race-640",
+      "source": "display mode 2",
+      "how": "Start of stage 1 in 640 x 480 without 3D card.",
+      "reference": "screens/original/race-640.png",
+      "port": "screens/port/race-640.png",
+      "ignore": [],
+      "difference": "Another moment: clouds, clock and traffic move. The port draws at the resolution of its window without the dithering of the Voodoo card. The road is drawn with smoothed textures at the size of the window instead of the coarse picture of the software drawing."
+    },
+    {
+      "id": "race-police",
+      "source": "race_state 4",
+      "how": "Caught by the police: the fine, its amount and the drive on.",
+      "evidence": "Drawn by the translated A2SPEL code with its own pictures and coordinates; seen in tools/check-flow.mjs. Not reached in the original on the test PC."
+    },
+    {
+      "id": "race-fuel",
+      "source": "race_state 7",
+      "how": "Out of fuel.",
+      "evidence": "Drawn by the translated A2SPEL code, same routine as the message of race-time."
+    },
+    {
+      "id": "race-money",
+      "source": "race_state 6",
+      "how": "Out of money after a fine.",
+      "evidence": "Drawn by the translated A2SPEL code, same routine as the message of race-time."
+    },
+    {
+      "id": "race-finish",
+      "source": "race_state 3",
+      "how": "Over the finish: the place and the camera round the car.",
+      "evidence": "Drawn by the translated A2SPEL code; seen in tools/check-flow.mjs. Not reached in the original on the test PC."
+    }
+  ],
+  "replaced": [
+    {
+      "original": "win_print_xy 0x412443 and win_bprintf 0x40ac58: text through GDI TextOutA",
+      "port": "source/host/windows.js",
+      "screens": [
+        "players-full",
+        "result-stage"
+      ]
+    },
+    {
+      "original": "EDIT window of USER32",
+      "port": "source/host/windows.js",
+      "screens": [
+        "name"
+      ]
+    },
+    {
+      "original": "mds_print_hiscore 0x40808e, column Geld",
+      "port": "source/host/program.js",
+      "screens": [
+        "final-best"
+      ]
+    }
+  ],
+  "behavior": [
+    {
+      "id": "new-player",
+      "source": "create_slot, win_close_menu 0x4016c9",
+      "how": "New player HenkSpeler, then Einde. The stored slot and the keys of INFIO.INI.",
+      "reference": "behavior/original/new-player.json",
+      "port": "behavior/port/new-player.json"
+    },
+    {
+      "id": "result-once",
+      "source": "handle_game (m_main.cpp)",
+      "how": "Stage 1 finished second, all pages, Einde, started again: stage, money and time of the player.",
+      "reference": "behavior/original/result-once.json",
+      "port": "behavior/port/result-once.json",
+      "evidence": "handle_game adds GELD, TIJD and the stage to the slot once and win_close_menu writes RACE_KLAAR=0."
+    },
+    {
+      "id": "menu-sounds",
+      "source": "snd_play calls of m_start.cpp and m_bedien.cpp",
+      "how": "The sounds started from the first screen to the main menu.",
+      "reference": "behavior/original/menu-sounds.json",
+      "port": "behavior/port/menu-sounds.json",
+      "evidence": "the names in the calls of menu_start 0x4055ed, req_input 0x40a85e and menu_main 0x404a74, in their order; the original was run without sound."
+    }
+  ],
+  "cases": {
+    "first-start": [
+      "players-empty",
+      "name"
+    ],
+    "every-menu": [
+      "players-empty",
+      "name",
+      "controls",
+      "controls-define",
+      "options-3d",
+      "options-320",
+      "options-640",
+      "score",
+      "result-stage",
+      "result-standings",
+      "result-score",
+      "main-stage2",
+      "final-stage",
+      "final-standings",
+      "final-score",
+      "final-best",
+      "final-new",
+      "players-full",
+      "delete",
+      "main-full",
+      "switch-player",
+      "players-cancel",
+      "restart"
+    ],
+    "settings": [
+      "controls",
+      "controls-define",
+      "options-3d",
+      "options-320",
+      "options-640"
+    ],
+    "in-game-menu": [
+      "race-pause",
+      "race-320-pause"
+    ],
+    "quit": {
+      "none": "Einde closes the program and Escape leaves the race at once; the original asks nothing."
+    },
+    "failure": [
+      "race-time",
+      "race-police",
+      "race-fuel",
+      "race-money"
+    ],
+    "result": [
+      "race-finish",
+      "result-stage",
+      "result-standings",
+      "result-score"
+    ],
+    "finished-game": [
+      "final-new",
+      "main-stage2"
+    ],
+    "reward": [
+      "final-stage",
+      "final-standings",
+      "final-score",
+      "final-best"
+    ],
+    "full-list": [
+      "players-full",
+      "score",
+      "final-best"
+    ],
+    "longest-text": [
+      "players-full",
+      "delete",
+      "main-full"
+    ],
+    "control-states": [
+      "players-cancel",
+      "controls-define",
+      "delete"
+    ],
+    "new-save": [
+      "new-player"
+    ],
+    "sounds": [
+      "menu-sounds"
+    ],
+    "given-once": [
+      "result-once"
+    ],
+    "shop-and-locks": {
+      "none": "The game has no shop and locks nothing; the stages follow each other."
+    },
+    "old-save": {
+      "none": "First release: there is no earlier build of this port."
+    },
+    "unused-files": {
+      "none": "tools/check-files.mjs compares the entries the original names with those the port reads; see docs/hidden-content.md."
+    }
+  }
+}

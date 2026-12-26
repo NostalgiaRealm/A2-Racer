@@ -1,0 +1,12 @@
+{
+ "afterResults": {
+  "stage": 2,
+  "money": 2250,
+  "time": 150
+ },
+ "afterRestart": {
+  "stage": 2,
+  "money": 2250,
+  "time": 150
+ }
+}

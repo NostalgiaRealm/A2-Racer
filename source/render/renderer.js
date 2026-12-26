@@ -146,6 +146,7 @@ export class Renderer {
     this.cur = scene;
     this.blend = scene ? link(this.prev, scene) : false;
     if (scene) for (const d of scene.draws) if (d.texture) this.texture(d.texture, machine);
+    if (scene && scene.sky) this.texture(scene.sky, machine);
     this.memory = machine;
   }
 
@@ -402,12 +403,33 @@ export class Renderer {
     this.info = { ...size, sampleList: this.sampleList, maxSize: this.maxSize };
     gl.bindFramebuffer(gl.FRAMEBUFFER, target.framebuffer);
     gl.viewport(0, 0, target.width, target.height);
-    const sky = scene.draws[0].texture && this.textures.get(scene.draws[0].texture);
+    const sky = scene.sky && this.textures.get(scene.sky);
     const c = sky ? sky.top : scene.background;
     gl.clearColor(c[0], c[1], c[2], 1);
     gl.depthMask(true);
     gl.clearDepth(1);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    // The clouds: once over the game's own view, mirrored in the room a larger window adds.
+    if (sky) {
+      const x = l.x3d + vp.x * l.sx;
+      const y = l.y3d + vp.y * l.sy;
+      const w = vp.width * l.sx;
+      const h = vp.height * l.sy;
+      gl.disable(gl.DEPTH_TEST);
+      gl.disable(gl.CULL_FACE);
+      gl.depthMask(false);
+      gl.useProgram(this.copy.p);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, sky.texture);
+      gl.uniform1i(this.copy.u.uMap, 0);
+      for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.MIRRORED_REPEAT);
+      gl.uniform4f(this.copy.u.uFrom, -x / w, -y / h, W / w, H / h);
+      gl.uniform4f(this.copy.u.uTo, -1, 1, 2, -2);
+      gl.bindVertexArray(this.emptyVao);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.REPEAT);
+      gl.depthMask(true);
+    }
     const { p, u } = this.solid;
     gl.useProgram(p);
     gl.activeTexture(gl.TEXTURE0);

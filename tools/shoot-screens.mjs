@@ -1,7 +1,7 @@
 // Takes the port's pictures for docs/screens.json (docs/screens/port/*.png) with the same steps,
 // names and saves as the pictures of the original, and records the behaviour values.
 // Usage: quiet-audio node tools/shoot-screens.mjs [--dist]
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { serve, launch, open, sleep, ROOT } from './lib/page.mjs';
 import { testSaves } from './make-test-saves.mjs';
@@ -30,7 +30,56 @@ async function start(state) {
   return g;
 }
 
+/** Name of a menu sound by the number of its bytes. */
+const soundNames = (() => {
+  const files = join(ROOT, 'public/game/files/');
+  const ind = readFileSync(files + 'a2mrcs.ind');
+  const img = readFileSync(files + 'a2mrcs.img');
+  const names = {};
+  for (let k = 0; k < ind.readUInt16LE(0); k++) {
+    const name = ind.toString('latin1', 2 + k * 24, 15 + k * 24).split('\0')[0].toLowerCase();
+    if (name.endsWith('.wav')) names[img.readUInt32LE(img.indexOf('data', ind.readUInt32LE(22 + k * 24)) + 4)] ??= name;
+  }
+  return names;
+})();
+const behavior = (name, value) => {
+  mkdirSync(join(ROOT, 'docs/behavior/port'), { recursive: true });
+  writeFileSync(join(ROOT, `docs/behavior/port/${name}.json`), JSON.stringify(value, null, 1) + '\n');
+};
+/** The stored first player and INFIO.INI. */
+const stored = (g) => g.page.evaluate(() => {
+  const d = a2racer.vfs.read('SLOT.A2R');
+  const v = new DataView(d.buffer, d.byteOffset);
+  const ini = (s, k) => Number(a2racer.vfs.iniGet('INFIO.INI', s, k));
+  const list = (at, n, f) => Array.from({ length: n }, (_, k) => f(at + k));
+  return {
+    used: d[0], order: d[1], name: String.fromCharCode(...d.subarray(0x3A, 0x5A)).split('\0')[0], stage: v.getInt16(0x5E, true),
+    times: list(0, 6, (k) => v.getInt32(0x60 + k * 4, true)), money: v.getInt32(0x78, true), places: list(0, 6, (k) => v.getInt16(0x7C + k * 2, true)),
+    ini: Object.fromEntries(['RACE_KLAAR', 'TIJD', 'ACTIVE_SLOT', 'GELD', 'ETAPPE', 'EINDE_DOOR', 'POSITIE', 'FINALE'].map((k) => [k, ini('GAME', k)])),
+    keys: ['BEDIENING', 'KEY_LINKS', 'KEY_RECHTS', 'KEY_GAS', 'KEY_REM', 'KEY_ACTIE1', 'KEY_ACTIE2'].map((k) => ini('CONTROL', k)),
+  };
+});
+
 const parts = {
+  async sounds() {
+    const g = await start();
+    await g.page.evaluate(() => {
+      globalThis.heard = [];
+      const wait = setInterval(() => {
+        if (!a2racer.audio) return;
+        clearInterval(wait);
+        const { play } = a2racer.audio;
+        a2racer.audio.play = function log(b) { const s = this.samplesOf(b); heard.push([b.looping, s ? s.length * b.channels * (b.bits >> 3) : 0]); return play.call(this, b); };
+      }, 5);
+    });
+    await g.toMenu(); await sleep(800);
+    await g.key('Space', 1500);
+    await g.until(() => a2racer.program.windows.windows.get(a2racer.program.windows.focus)?.cls === 'EDIT'); await sleep(800);
+    await g.page.keyboard.type('HenkSpeler', { delay: 60 });
+    await g.key('Enter', 4000);
+    behavior('menu-sounds', (await g.page.evaluate(() => heard)).map(([loop, n]) => `${soundNames[n] ?? soundNames[n + 1] ?? n}${loop ? ' (loop)' : ''}`));
+    await g.context.close();
+  },
   async newPlayer() {
     const g = await start();
     await g.toMenu(); await sleep(800);
@@ -41,6 +90,7 @@ const parts = {
     await g.page.keyboard.type('HenkSpeler', { delay: 60 }); await sleep(300);
     await g.pic('name');
     await g.key('Enter', 3500);
+    behavior('new-player', await stored(g));
     await g.click(150, 197);
     await g.pic('controls');
     await g.click(465, 405, 1500);
@@ -63,8 +113,14 @@ const parts = {
   /** The race pictures of a new player: standing at the start, the pause and the end of the time. */
   async race() {
     const g = await start();
+    // With Horizon and Dashboard on, as the picture of the original.
+    await g.page.evaluate(() => {
+      const add = a2racer.vfs.add.bind(a2racer.vfs);
+      a2racer.vfs.add = (n, d, ...r) => add(n, /infio/i.test(n) ? new TextEncoder().encode(new TextDecoder().decode(d).replace('HORIZON=0', 'HORIZON=1').replace('DASHBORD=0', 'DASHBORD=1')) : d, ...r);
+    });
     await g.race(0, 0);
-    await sleep(3500);
+    await g.until(() => { const m = a2racer.program.machine; return a2racer.raceState() === 0 && m.i32[0x458c54 >> 2] < 180 && m.i32[0x458c54 >> 2] > 100; });
+    await sleep(6000);
     await g.pic('race-start');
     await g.key('p', 700);
     await g.pic('race-pause');
@@ -74,10 +130,36 @@ const parts = {
     await g.pic('race-time');
     await g.context.close();
   },
+  async racePlain() {
+    const g = await start();
+    await g.race(0, 0); await sleep(14000);
+    await g.pic('race-start-plain');
+    await g.context.close();
+  },
+  async race320() {
+    const g = await start();
+    await g.race(0, 1); await sleep(14000);
+    await g.pic('race-320');
+    await g.key('p', 700);
+    await g.pic('race-320-pause');
+    await g.context.close();
+  },
+  async race640() {
+    const g = await start();
+    await g.race(0, 2); await sleep(14000);
+    await g.pic('race-640');
+    await g.context.close();
+  },
   async result() {
     const g = await start(saves.result);
     await g.toMenu(); await sleep(2500);
     for (const n of ['result-stage', 'result-standings', 'result-score', 'main-stage2']) { await g.pic(n); if (n !== 'main-stage2') await g.key('Enter'); }
+    const seen = async () => { const { stage, money, times } = await stored(g); return { stage: stage + 1, money, time: times[0] }; };
+    const first = await seen();
+    await g.page.reload();
+    await g.until(() => globalThis.a2racer && a2racer.mode === 'wait', null, 60000);
+    await g.toMenu(); await sleep(2500);
+    behavior('result-once', { afterResults: first, afterRestart: await seen() });
     await g.context.close();
   },
   async final() {

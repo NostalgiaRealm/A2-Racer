@@ -33,7 +33,8 @@ export function installDirect3D(m, host, { base, noop }) {
   const current = { world: 0, view: 0, proj: 0 };   // matrix handles: a later SetMatrix on them counts too
   const lights = [];
   let background = [0, 0, 0, 1];
-  const scene = { draws: [], cleared: false, background, viewport: null };
+  let sky = null;                // the texture of the background material: the clouds behind everything
+  const scene = { draws: [], cleared: false, background, sky, viewport: null };
   host.scene = scene;
   host.d3dStates = states;
   /** The list so far, and a new empty one: called at every page flip. */
@@ -118,13 +119,16 @@ export function installDirect3D(m, host, { base, noop }) {
     [0x20, 'SetBackground', 1, (self, handle) => {
       const mat = materials.get(handle);
       if (mat && mat.diffuse) background = mat.diffuse;
+      sky = mat && mat.texture ? textures.get(mat.texture) || null : null;
       scene.background = background;
+      scene.sky = sky;
       return S_OK;
     }],
     [0x30, 'Clear', 3, (self, n, rects, flags) => {
       if (flags & 1) {
         scene.cleared = true;
         scene.background = background;
+        scene.sky = sky;
         host.onClear();
       }
       return S_OK;

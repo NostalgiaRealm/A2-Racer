@@ -1,0 +1,42 @@
+{
+ "used": 1,
+ "order": 1,
+ "name": "HenkSpeler",
+ "stage": 0,
+ "times": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "money": 1000,
+ "places": [
+  6,
+  6,
+  6,
+  6,
+  6,
+  6
+ ],
+ "ini": {
+  "RACE_KLAAR": 0,
+  "TIJD": 0,
+  "ACTIVE_SLOT": 0,
+  "GELD": 1000,
+  "ETAPPE": 0,
+  "EINDE_DOOR": 0,
+  "POSITIE": 6,
+  "FINALE": 0
+ },
+ "keys": [
+  0,
+  37,
+  39,
+  38,
+  40,
+  32,
+  13
+ ]
+}

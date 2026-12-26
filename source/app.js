@@ -115,13 +115,13 @@ export class App {
 
   /**
    * The menu writes its options file at a first start with 320x200 for computers without a 3D card.
-   * This port has one, so a new player starts with that choice, the sky and the dashboard on.
+   * This port has one, so a new player starts with that choice; the rest is what the original writes.
    */
   newPlayer() {
     if (this.vfs.exists('optie.a2r')) return;
     // view, resolution, sound, display mode, horizon, dashboard, detail, camera, music, effects
     // (the file is the structure at 0x437220 as init_optie 0x401afe fills it)
-    const values = new Uint16Array([1, 1, 0, 0, 1, 1, 1, 0, 3, 4]);
+    const values = new Uint16Array([1, 1, 0, 0, 0, 0, 1, 0, 3, 4]);
     this.vfs.add('OPTIE.A2R', new Uint8Array(values.buffer));
   }
 
@@ -334,7 +334,7 @@ export class App {
     this.sandbox = true;
     if (!this.context) this.openAudio();
     $('start').hidden = true;
-    const ini = `[HELPDESK]\r\nDEBUG=0\r\n[GAME]\r\nRACE_KLAAR=0\r\nGELD=1000\r\nETAPPE=${stage}\r\nPOSITIE=6\r\nRACER_1=1\r\nRACER_2=2\r\nRACER_3=3\r\nRACER_4=4\r\nRACER_5=5\r\n[CONTROL]\r\nBEDIENING=0\r\nKEY_LINKS=37\r\nKEY_RECHTS=39\r\nKEY_GAS=38\r\nKEY_REM=40\r\n[OPTION]\r\nGELUID=0\r\nRESOLUTIE=1\r\nVIEW=1\r\nDISPLAY_MODE=${display}\r\nHORIZON=1\r\nDASHBORD=1\r\nDETAIL=1\r\nCAMERA=0\r\nVMUZIEK=3\r\nVEFFECT=4\r\n`;
+    const ini = `[HELPDESK]\r\nDEBUG=0\r\n[GAME]\r\nRACE_KLAAR=0\r\nGELD=1000\r\nETAPPE=${stage}\r\nPOSITIE=6\r\nRACER_1=1\r\nRACER_2=2\r\nRACER_3=3\r\nRACER_4=4\r\nRACER_5=5\r\n[CONTROL]\r\nBEDIENING=0\r\nKEY_LINKS=37\r\nKEY_RECHTS=39\r\nKEY_GAS=38\r\nKEY_REM=40\r\n[OPTION]\r\nGELUID=0\r\nRESOLUTIE=1\r\nVIEW=1\r\nDISPLAY_MODE=${display}\r\nHORIZON=0\r\nDASHBORD=0\r\nDETAIL=1\r\nCAMERA=0\r\nVMUZIEK=3\r\nVEFFECT=4\r\n`;
     this.vfs.add('INFIO.INI', encodeLatin1(ini));
     await this.runRace();
   }
