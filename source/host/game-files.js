@@ -1,7 +1,32 @@
 // The original data files, fetched whole and kept in memory for the programs' synchronous reads.
 import { fetchOk } from '../fetch-retry.js';
+import { hasFile } from '../files.js';
 
 const MENU = /^(a2\.ini|a2mrcs?\.(img|ind))$/;
+
+/** The stream without gzip, whether it still has it or not. */
+async function unpacked(stream) {
+  const reader = stream.getReader();
+  let head = new Uint8Array(0);
+  while (head.length < 2) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    const all = new Uint8Array(head.length + value.length);
+    all.set(head);
+    all.set(value, head.length);
+    head = all;
+  }
+  const whole = new ReadableStream({
+    start(c) { c.enqueue(head); },
+    async pull(c) {
+      const { done, value } = await reader.read();
+      if (done) c.close();
+      else c.enqueue(value);
+    },
+    cancel(why) { return reader.cancel(why); },
+  });
+  return head[0] === 0x1F && head[1] === 0x8B ? whole.pipeThrough(new DecompressionStream('gzip')) : whole;
+}
 
 export class GameFiles {
   constructor(vfs) {
@@ -41,11 +66,15 @@ export class GameFiles {
 
   async fetch(name) {
     const size = this.sizes[name];
-    const r = await fetchOk('game/files/' + name);
+    // The release has gzip copies of files that shrink; a server may have unpacked one already.
+    const path = 'game/files/' + name;
+    const packed = typeof DecompressionStream === 'function' && hasFile(path + '.gz');
+    const r = await fetchOk(packed ? path + '.gz' : path);
+    const body = packed ? await unpacked(r.body) : r.body;
     const out = new Uint8Array(size);
     let at = 0;
     this.total += size;
-    const reader = r.body.getReader();
+    const reader = body.getReader();
     for (;;) {
       const { done, value } = await reader.read();
       if (done) break;

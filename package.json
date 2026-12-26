@@ -13,7 +13,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "prepare:assets": "python3 tools/prepare-assets.py",
+    "prepare:assets": "node tools/prepare-assets.mjs",
     "recompile": "for m in spel menu; do ${A2R_PYTHON:-python3} -I tools/recomp/build.py --module $m || exit 1; done",
     "bundle": "node tools/bundle.mjs",
     "start": "node tools/bundle.mjs && node tools/serve.mjs",

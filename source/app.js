@@ -383,6 +383,7 @@ export class App {
     const wheel = $('wheel');
     const shown = !wheel.hidden && this.settings.get('overlay');
     this.renderer.insets = {
+      touch: shown ? { left: wheel.getBoundingClientRect().right * dpr, right: $('race-buttons').getBoundingClientRect().left * dpr } : null,
       top: inset('--t'), left: inset('--l'), right: inset('--r'),
       bottom: shown ? (this.canvas.clientHeight - wheel.getBoundingClientRect().top + 8) * dpr : inset('--b'),
     };

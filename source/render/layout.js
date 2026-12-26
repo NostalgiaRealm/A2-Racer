@@ -30,6 +30,7 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
   const vh = viewport.y + viewport.height;
   const dash = mode.height - vh;
   const cut = dash > 0 ? vh - Math.round(mode.height * 0.075) : vh;   // the steering wheel reaches 36 rows into the view
+  const gauges = Math.round((330 * mode.height) / 480);               // the radar and the gauges start here
   const parts = [];
   let y3d;
   if (wide) {
@@ -37,7 +38,15 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
     parts.push({ x: textL, y: 0, w: textR - textL, h: strip, dx: cx + textL * sx, dy: 0 });
     parts.push({ x: 0, y: 0, w: textL, h: strip, dx: left, dy: top });
     parts.push({ x: textR, y: 0, w: mode.width - textR, h: strip, dx: width - right - (mode.width - textR) * sx, dy: top });
-    parts.push({ x: 0, y: strip, w: mode.width, h: vh - strip, dx: cx, dy: strip * sy });
+    // Without the dashboard the radar and the gauges go to the edges too, or beside the touch controls.
+    const { touch } = insets;
+    const low = dash > 0 ? vh : gauges;
+    parts.push({ x: 0, y: strip, w: mode.width, h: low - strip, dx: cx, dy: strip * sy });
+    if (low < vh) {
+      const half = mode.width / 2;
+      parts.push({ x: 0, y: low, w: half, h: vh - low, dx: touch ? touch.left : left, dy: low * sy });
+      parts.push({ x: half, y: low, w: half, h: vh - low, dx: (touch ? touch.right : width - right) - half * sx, dy: low * sy });
+    }
     if (dash > 0) parts.push({ x: 0, y: vh, w: mode.width, h: dash, dx: cx, dy: vh * sy, opaque: true });
   } else {
     // Portrait: the full original width, the car a little below the middle, sky above it; the
@@ -54,7 +63,6 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
       parts.push({ x: 0, y: cut, w: mode.width, h: vh - cut, dx: 0, dy: dashTop });
       parts.push({ x: 0, y: vh, w: mode.width, h: dash, dx: 0, dy: dashTop + (vh - cut) * sy, opaque: true });
     } else {
-      const gauges = Math.round(330 * m * (mode.height / (480 * m)));
       parts.push({ x: 0, y: strip, w: mode.width, h: gauges - strip, dx: 0, dy: y3d + strip * sy });
       parts.push({ x: 0, y: gauges, w: mode.width, h: mode.height - gauges, dx: 0, dy: floor - (mode.height - gauges) * sy });
     }

@@ -1,0 +1,60 @@
+{
+  "source": "source/assets/favicon.ico",
+  "sourceSha256": "6cebc9977335a3069663cc12b7a2d91abe5eeef8a626c1c5d4cf4b144acb375f",
+  "sourceBytes": 786,
+  "sourceImage": {
+    "width": 32,
+    "height": 32,
+    "bitsPerPixel": 4,
+    "format": "uncompressed paletted DIB plus 1-bit AND mask",
+    "transparentPixels": 4,
+    "opaquePixels": 1020,
+    "rgbaSha256": "b8efb9901071ed02fe00eb265d90708b333f322baeb9e42ee1a61fc71db84b92"
+  },
+  "conversion": "Original palette RGB and binary transparency preserved. Nearest-neighbor pixel replication only; no smoothing, padding, redrawing, or synthesized detail. Original 32px DIB retained byte-for-byte inside ICO.",
+  "formats": {
+    "icon.png": {
+      "width": 512,
+      "height": 512
+    },
+    "icon.ico": {
+      "sizes": [
+        32,
+        48,
+        64,
+        128,
+        256
+      ]
+    },
+    "icon.icns": {
+      "records": [
+        {
+          "type": "ic08",
+          "size": 256
+        },
+        {
+          "type": "ic09",
+          "size": 512
+        },
+        {
+          "type": "ic10",
+          "size": 1024
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "icon.png": {
+      "bytes": 5143,
+      "sha256": "55a9898797c1c23395a5bc8dd8a12f6f940de6b4b74665870385e120f75b689d"
+    },
+    "icon.ico": {
+      "bytes": 4162,
+      "sha256": "b1587f894847a048cc44d2cf2200a014c56bedcda804a5dfa74079d236408fed"
+    },
+    "icon.icns": {
+      "bytes": 24740,
+      "sha256": "6b9bb167d688bf1cfc85e28916cfcd0828bcdb2b984d8cf69341981e698e4086"
+    }
+  }
+}

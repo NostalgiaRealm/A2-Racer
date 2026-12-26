@@ -1,5 +1,5 @@
-// Release file addresses (docs/hosting.md, "Versioned files"). The 1.1.6 files keep their paths and
-// bytes for good; a file that differs in a later release is served from v/<hash>/<path>. The map
+// Release file addresses (docs/hosting.md, "Versioned files"). Every file of a
+// release is served from v/<hash>/<path>. The map
 // of those paths comes with index.html, so a page only ever asks for its own release's bytes,
 // also while a newer release goes live under it. Without a map (dev server) paths stay as they are.
 let map = null;
@@ -30,7 +30,7 @@ export function fileUrl(url) {
   return hash ? `v/${hash}/${url}` : url;
 }
 
-/** Whether this release has a file at a site-relative path that is not in the 1.1.6 set. */
+/** Whether this release has a file at a site-relative path. */
 export function hasFile(url) {
   if (!map) return false;
   let key = url;
