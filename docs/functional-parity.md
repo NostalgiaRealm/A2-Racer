@@ -57,6 +57,7 @@ Not in a release yet. All checked by `check-cards.mjs`, which reads place and si
 
 | Original | Port | Why |
 |---|---|---|
+| The dashboard is 640 pixels wide | In a wide window it goes on to both edges: the pad, the red panel, the left air vent, and on the right a round vent and a glove box that are not in the original | It stopped with the road visible beside it. The original's own columns are unchanged; the rest is drawn by `source/render/dashboard.js` with colours from the picture. It is the same picture in all six stages; 320×200 has none |
 | Starts in 320×200 without a 3D card | Starts in the 3D mode with the 3dfx picture | The mode everyone wants now; the others are in Opties |
 | Speed depends on the computer | 30 steps a second | See Speed |
 | 640×480 | The 3D view fills the window, counters and gauges at its edges; menus stay 4:3 | Screens of today |

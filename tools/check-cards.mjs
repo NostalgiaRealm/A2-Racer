@@ -1,6 +1,7 @@
 // What the race puts over the middle of the picture (ticket, no money, pause, flag, time up, no fuel) and
 // its counters and gauges must stay in one piece, in every display mode and at every shape of the window.
 // Also: the flag does not blink, no number over the player's own car behind the wheel and no grass in the sky of a tall window.
+// And the dashboard goes on to both edges of a wide window, without the road beside it.
 // The first release cut the top off the ticket, because it moved with the money to the window's edge.
 // Reads each picture's place and size from the game's memory, not from source/render/layout.js.
 // Usage: quiet-audio node tools/check-cards.mjs [--browser firefox] [--dist] [--shots] [--faulty: must fail]
@@ -13,6 +14,7 @@ const c = new Checks(`cards, ${browserName}`);
 const server = await serve();
 const browser = await launch(browserName);
 const SIZES = [[1280, 720], [640, 480], [390, 844], [844, 390]];
+const WIDE = [[1100, 768], [1280, 720], [844, 390], [1720, 720], [2560, 720], [3840, 720]];
 // Table entry of the picture, x, y without and with the dashboard, middle or corner: fn 0x40c814, 0x41166b.
 const DRAWN = {
   640: { 3: [0xEC, 320, 200, 160, 'middle'], 4: [0x110, 160, 100, 60], 5: [0x188, 320, 240, 140, 'middle'], 6: [0x128, 160, 100, 60], 7: [0x1A0, 320, 240, 140, 'middle'], 9: [0x140, 160, 140, 100] },
@@ -103,6 +105,51 @@ function look([state, drawn, dash]) {
   return { n, bad: bad.join(', '), box: box.join() };
 }
 
+/** In the page: beside the dashboard, how much changes when the road is taken away, and whether its layers meet at the seams. */
+function beside() {
+  const r = a2racer.renderer;
+  const { gl, layout: l } = r;
+  const [W, H] = [gl.drawingBufferWidth, gl.drawingBufferHeight];
+  const read = () => {
+    const b = new Uint8Array(W * H * 4);
+    r.render(1);
+    gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, b);
+    return b;
+  };
+  const whole = read();
+  // The same picture with an even colour in place of the road; an empty scene would change the layout.
+  r.drawScene = (...a) => {
+    Object.getPrototypeOf(r).drawScene.apply(r, a);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, road3d);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, r.target.texture, 0);
+    gl.disable(gl.SCISSOR_TEST);
+    gl.colorMask(true, true, true, true);
+    gl.clearColor(1, 0, 1, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+  };
+  const road3d = gl.createFramebuffer();
+  const bare = read();
+  delete r.drawScene;
+  gl.deleteFramebuffer(road3d);
+  r.render(1);
+  const at = (b, x, row) => { const k = ((H - 1 - Math.floor((row + 0.5) * l.sy)) * W + Math.floor(x)) * 4; return [b[k], b[k + 1], b[k + 2]]; };
+  const far = (a, b) => Math.max(...a.map((v, k) => Math.abs(v - b[k])));
+  const [x0, x1] = [l.x3d, l.x3d + 640 * l.sx];
+  let road = 0;
+  let view = 0;
+  for (let x = 0; x < W; x++) {
+    if (x >= x0 && x < x1) continue;
+    for (let row = 345; row < 480; row++) if (far(at(whole, x, row), at(bare, x, row)) > 6) road++;
+    if (far(at(whole, x, 270), at(bare, x, 270)) > 6) view++;
+  }
+  const seams = [[x0 - 0.5 * l.sx, x0 + 0.5 * l.sx], [x1 - 0.5 * l.sx, x1 + 0.5 * l.sx]].map(([a, b]) => {
+    let n = 0;
+    for (let row = 290; row < 480; row++) if (far(at(whole, a, row), at(whole, b, row)) > 60) n++;
+    return n;
+  });
+  return { road, view, seams };
+}
+
 await Promise.all([[0, 1], [0, 0], [1, 0]].map(async ([mode, dash]) => {
   const g = await open(browser, server.url, { size: '1280x720' });
   const { page } = g;
@@ -124,7 +171,10 @@ await Promise.all([[0, 1], [0, 0], [1, 0]].map(async ([mode, dash]) => {
       for (let y = Math.floor(height * 0.23); y < height * 0.5; y++) for (let x = Math.floor(width * 0.36); x < width * 0.64; x++) if (pixels[y * width + x] !== key) n++;
       flag.push(n);
     };
-    if (faulty) a2racer.hideOwnNumber = () => {};
+    if (faulty) {
+      a2racer.hideOwnNumber = () => {};
+      a2racer.renderer.dashboard = () => false;
+    }
   }, [dash, process.argv.includes('--faulty')]);
   const all = async (state) => {
     // Hold this picture and look at it in every window.
@@ -172,6 +222,18 @@ await Promise.all([[0, 1], [0, 0], [1, 0]].map(async ([mode, dash]) => {
       c.ok(`${name}: nor while it drives`, await own() === 0);
       await page.keyboard.up('ArrowUp');
       await all(0);
+      if (dash) {
+        await page.evaluate(() => { a2racer.raceFrame = () => a2racer.renderer.render(1); });
+        for (const [w, h] of WIDE) {
+          await page.setViewportSize({ width: w, height: h });
+          await page.waitForFunction(([a, b]) => a2racer.canvas.width === a && a2racer.canvas.height === b, [w, h]);
+          await sleep(80);
+          const { road, view, seams } = await page.evaluate(beside);
+          c.ok(`${name}, ${w}x${h}: the dashboard reaches both edges`, road === 0 && view > 0 && Math.max(...seams) <= 6, `${road} pixels of road beside it, view above it ${view ? 'seen' : 'not seen'}, rows that do not meet: ${seams.join(' and ')}`);
+        }
+        await page.setViewportSize({ width: 1280, height: 720 });
+        await page.evaluate(() => { delete a2racer.raceFrame; });
+      }
       continue;
     }
     if (state === 9) {

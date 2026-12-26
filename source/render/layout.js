@@ -2,6 +2,8 @@
 // view fills the whole window; the flat parts (texts, gauges, dashboard) keep their size and move to
 // the edges. Menus and the loading picture stay 4:3 in the middle.
 
+import { ROWS, SIDE, SIDE_TOP } from './dashboard.js';
+
 const RATIO = 4 / 3;
 
 /**
@@ -49,7 +51,8 @@ function without(p, [x, y, w, h], sx, sy) {
  * mode, or null for a flat picture; insets: device pixels kept free (notch, touch controls); cards: what
  * cardsOf gives for this picture.
  * Returns { sx, sy: size of a mode pixel, x3d, y3d: window place of mode pixel 0,0 for the 3D view,
- * parts: [{ x, y, w, h (mode pixels), dx, dy (window pixels) }] }.
+ * parts: [{ x, y, w, h (mode pixels), dx, dy (window pixels) }], sides: the same for the picture that
+ * goes on with the dashboard (dashboard.js), or null }.
  */
 export function layoutOf(width, height, mode, viewport, insets = {}, cards = null) {
   const { top = 0, bottom = 0, left = 0, right = 0 } = insets;
@@ -74,6 +77,7 @@ export function layoutOf(width, height, mode, viewport, insets = {}, cards = nul
   const gauges = Math.round((325 * mode.height) / 480);               // the radar and the gauges start here
   const parts = [];
   let y3d;
+  let sides = null;
   if (wide) {
     y3d = 0;
     parts.push({ x: textL, y: 0, w: textR - textL, h: strip, dx: cx + textL * sx, dy: 0 });
@@ -89,6 +93,14 @@ export function layoutOf(width, height, mode, viewport, insets = {}, cards = nul
       parts.push({ x: half, y: low, w: half, h: vh - low, dx: (touch ? touch.right : width - right) - half * sx, dy: low * sy });
     }
     if (dash > 0) parts.push({ x: 0, y: vh, w: mode.width, h: dash, dx: cx, dy: vh * sy, opaque: true });
+    if (dash > 0 && cx > 0 && mode.width === 640) {
+      const n = Math.ceil((width - w) / 2 / sx) + 1;        // beyond the last column that one goes on
+      const side = { y: 0, w: n, h: ROWS, dy: SIDE_TOP * sy };
+      sides = [
+        { ...side, x: SIDE - n, dx: cx - n * sx, bounds: [0, 0, SIDE, ROWS] },
+        { ...side, x: SIDE, dx: cx + w, bounds: [SIDE, 0, 2 * SIDE, ROWS] },
+      ];
+    }
   } else {
     // Portrait: the full original width, the car a little below the middle, sky above it; the
     // counters at the top edge, the dashboard just above the touch controls.
@@ -108,10 +120,10 @@ export function layoutOf(width, height, mode, viewport, insets = {}, cards = nul
       parts.push({ x: 0, y: gauges, w: mode.width, h: mode.height - gauges, dx: 0, dy: floor - (mode.height - gauges) * sy });
     }
   }
-  if (!cards) return { sx, sy, x3d: cx, y3d, parts };
+  if (!cards) return { sx, sy, x3d: cx, y3d, parts, sides };
   let rest = parts;
   for (const c of cards) rest = rest.flatMap((p) => without(p, c, sx, sy));
-  return { sx, sy, x3d: cx, y3d, parts: [...rest, ...cards.map(([x, y, w, h]) => ({ x, y, w, h, dx: cx + x * sx, dy: y3d + y * sy }))] };
+  return { sx, sy, x3d: cx, y3d, sides, parts: [...rest, ...cards.map(([x, y, w, h]) => ({ x, y, w, h, dx: cx + x * sx, dy: y3d + y * sy }))] };
 }
 
 /** The mode pixel under a window point, for the menu's mouse. */

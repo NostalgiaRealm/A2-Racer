@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- In a wide window the dashboard goes on to both edges, instead of stopping with the road visible beside it.
 - The police ticket, the card for a player without money, the pause card and the finish flag stay in one piece. In wide and upright windows parts of them were moved to the edge of the window, and a wide window cut the top left off the ticket.
 - In 320×200 the P of "Positie" and the top of the radar are no longer cut off.
 - The finish flag no longer blinks while it waves (a bug of the original).

@@ -1,6 +1,7 @@
 // Draws what the programs produce with WebGL 2: the recorded 3D scene (host/scene.js) at any size,
 // with multisampling and pictures between the game's steps, and the flat screen surface over it.
 import { link, blendWorld, blendView } from './interpolate.js';
+import { ROWS, SIDE, dashboardColours, dashboardSides } from './dashboard.js';
 import { layoutOf } from './layout.js';
 
 const VS = `#version 300 es
@@ -80,6 +81,7 @@ export class Renderer {
     this.textures = new Map();
     this.target = null;
     this.flat = { surface: null, width: 0, height: 0, bits: 0 };
+    this.sides = { surface: null, bits: 0, colours: '' };
     const program = (vs, fs) => {
       const p = gl.createProgram();
       for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
@@ -369,14 +371,38 @@ export class Renderer {
     gl.uniform2f(u.uSharp, Math.max(1, l.sx), Math.max(1, l.sy));
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
-    for (const q of l.parts) {
+    const draw = (q) => {
       gl.uniform1i(u.uKey, q.opaque ? -1 : p.key);
-      gl.uniform4f(u.uBounds, q.x, q.y, q.x + q.w, q.y + q.h);
+      gl.uniform4f(u.uBounds, ...(q.bounds || [q.x, q.y, q.x + q.w, q.y + q.h]));
       gl.uniform4f(u.uFrom, q.x, q.y, q.w, q.h);
       gl.uniform4f(u.uTo, (q.dx / W) * 2 - 1, 1 - (q.dy / H) * 2, ((q.w * l.sx) / W) * 2, ((-q.h * l.sy) / H) * 2);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    };
+    if (l.sides && this.dashboard(p)) {
+      gl.bindTexture(gl.TEXTURE_2D, this.sides.surface);
+      l.sides.forEach(draw);
+      gl.bindTexture(gl.TEXTURE_2D, f.surface);
     }
+    l.parts.forEach(draw);
     gl.disable(gl.BLEND);
+  }
+
+  /** The picture beside the dashboard, made again only when the dashboard has other colours. False: none. */
+  dashboard(p) {
+    const s = this.sides;
+    const colours = dashboardColours(p.pixels, p.key);
+    if (!colours) return false;
+    if (s.surface && s.bits === p.bits && s.colours === colours) return true;
+    const gl = this.gl;
+    if (s.surface) gl.deleteTexture(s.surface);
+    Object.assign(s, { surface: gl.createTexture(), bits: p.bits, colours });
+    gl.bindTexture(gl.TEXTURE_2D, s.surface);
+    this.nearest();
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texStorage2D(gl.TEXTURE_2D, 1, p.bits === 8 ? gl.R8UI : gl.R16UI, 2 * SIDE, ROWS);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 2 * SIDE, ROWS, gl.RED_INTEGER, p.bits === 8 ? gl.UNSIGNED_BYTE : gl.UNSIGNED_SHORT, dashboardSides(p.pixels, p.key));
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4);
+    return true;
   }
 
   sizeFor(W, H) {
