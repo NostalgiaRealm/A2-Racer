@@ -1,6 +1,6 @@
 # Touch-control artwork
 
-Copied from the RedCat SuperKarts port, `public/assets/touch/`, whose notice follows. This port uses the two SVGs only, and they are byte-identical to that project's: `tools/prepare-assets.py` records their SHA-256 in `public/assets/asset-map.json`. The unmodified source drawing and its manifest stay in that project (`public/assets/touch/sources/`), and its generated bonus button is not used here.
+Copied from the RedCat SuperKarts port, whose notice follows. The two SVGs are byte-identical to that project's.
 
 `steering-wheel.svg` and `brake-pedal.svg` are extracted from **Car Controls**
 by **looneybits**, published on 5 September 2015 under **CC0 1.0 Universal**.

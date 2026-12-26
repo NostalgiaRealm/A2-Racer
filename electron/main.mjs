@@ -14,7 +14,7 @@ try{
   mkdirSync(profile,{recursive:true});app.setPath('userData',profile);app.setPath('sessionData',profile);
 }catch(error){console.error(error.message);app.exit(1);}
 
-// Under Wine (docs/functional-parity.md, P-15): on a display without a usable GPU, Electron's GPU
+// Under Wine (docs/functional-parity.md, Desktop): on a display without a usable GPU, Electron's GPU
 // process exits at start-up (0xC0000094), Chromium turns WebGL off and no race can start. Then,
 // and only under Wine (which sets WINELOADER and WINECONFIGDIR), the game notes it in its profile
 // and restarts once with disable-gpu, which avoids the failing D3D11 path. In the Wine test WebGL
@@ -55,10 +55,16 @@ function createWindow(paths){
       event.preventDefault();if(!input.isAutoRepeat)window.setFullScreen(!window.isFullScreen());
     }
   });
-  window.loadURL(startURL).catch(error=>{
+  // On a first start under Wine the page once failed with ERR_FAILED while Chromium's helper processes
+  // were still starting (docs/functional-parity.md, Desktop): try again before giving up.
+  const load=attempt=>window.loadURL(startURL).catch(error=>{
+    if(window.isDestroyed())return;
+    console.error(`Loading, attempt ${attempt}: ${error.message}`);
+    if(attempt<8){setTimeout(()=>{if(!window.isDestroyed())load(attempt+1);},400*attempt);return;}
     dialog.showErrorBox(APP_NAME,'Het spel kon niet worden geladen.\n'+error.message);
     window.destroy();
   });
+  load(1);
 }
 
 // Use the selected profile for Chromium's lock too: isolated test profiles are
@@ -84,12 +90,12 @@ app.whenReady().then(async()=>{
   session.defaultSession.setPermissionCheckHandler((contents,permission)=>
     permission==='fullscreen'&&isGameNavigation(contents?.getURL()));
   const mac=process.platform==='darwin';
-  Menu.setApplicationMenu(Menu.buildFromTemplate([
-    ...(mac?[{role:'appMenu',label:APP_NAME}]:[{label:'Spel',submenu:[{role:'quit',label:'Stoppen'}]}]),
-    {label:'Bewerken',submenu:[{role:'undo'},{role:'redo'},{type:'separator'},{role:'cut'},{role:'copy'},{role:'paste'},{role:'selectAll'}]},
-    {label:'Beeld',submenu:[{role:'togglefullscreen',label:'Volledig scherm',accelerator:mac?'Control+Command+F':'F11'}]},
-    ...(mac?[{role:'windowMenu'}]:[]),
-  ]));
+  // Only macOS keeps a menu bar: elsewhere it would take the Alt key, which the game uses.
+  Menu.setApplicationMenu(mac?Menu.buildFromTemplate([
+    {role:'appMenu',label:APP_NAME},
+    {label:'Beeld',submenu:[{role:'togglefullscreen',label:'Volledig scherm',accelerator:'Control+Command+F'}]},
+    {role:'windowMenu'},
+  ]):null);
   runtimePaths=paths;
   createWindow(paths);
   app.on('activate',()=>{if(BrowserWindow.getAllWindows().length===0)createWindow(paths);});

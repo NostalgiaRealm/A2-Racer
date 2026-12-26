@@ -1,6 +1,6 @@
 ; Included by electron-builder (buildResources = desktop). Wine's PowerShell stub returns success for
 ; every query, including "exit 1", so electron-builder's "is the game running" check always says yes
-; under Wine and a silent install quits without installing (docs/functional-parity.md, P-14).
+; under Wine and a silent install quits without installing (docs/functional-parity.md, Desktop).
 ; Same fix as A2 Racer 4 (desktop/installer.nsh there). On Windows the normal check stays; under
 ; Wine (ntdll exports wine_get_version) nsProcess looks for the game's own executable instead.
 ; The custom hook disables the automatic inclusion of GetProcessInfo and the pid variable.

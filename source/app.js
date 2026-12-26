@@ -289,8 +289,8 @@ export class App {
         return;
       }
       await this.film('a2exit');
-      if (globalThis.a2desktop) {
-        globalThis.a2desktop.quit();
+      if (location.protocol === 'a2racer:') {      // the desktop app: Einde closes it
+        window.close();
         return;
       }
       this.renderer.reset();
@@ -852,7 +852,7 @@ export class App {
       $('b-next').hidden = !(touch && state >= 3 && state !== 8);
       $('b-skip').hidden = !(on && skip && s.get('skipButton'));
       $('corner').hidden = !on;
-      $('b-mute').textContent = s.get('muted') ? '🔇' : '🔊';
+      $('b-mute').classList.toggle('muted', s.get('muted'));
       $('b-mute').setAttribute('aria-label', t(s.get('muted') ? 'unmute' : 'mute'));
       $('b-mute').title = t(s.get('muted') ? 'unmute' : 'mute');
       $('fps').hidden = !(on && s.get('showFps'));

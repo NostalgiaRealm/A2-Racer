@@ -30,6 +30,7 @@ export async function verifyDesktopPackage(resources) {
   const source = path.join(project, 'dist'), destination = path.join(resources, 'game');
   const names = await files(source);
   assert.deepEqual(await files(destination), names, 'Packaged game must contain every built file');
+  assert.match(await readFile(path.join(destination, 'LICENSES.txt'), 'utf8'), /SIL OPEN FONT LICENSE/i, 'LICENSES.txt must ship');
   const tree = createHash('sha256');
   for (const name of names) {
     const expected = await hash(path.join(source, name));
