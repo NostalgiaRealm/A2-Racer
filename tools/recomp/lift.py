@@ -2067,7 +2067,10 @@ class FnLifter:
                 self.cond(b.cc)
         elif k == 'switch':
             o = b.tail_insn.ops[0]
-            c.get(REG[o.index][0])
+            c.get(REG[o.index or o.base][0])
+            if not o.index:             # already multiplied by the size of an entry
+                c.i32(2)
+                c.op(I32_SHR_U)
             c.set(L_T2)
         b.code = c
         return term

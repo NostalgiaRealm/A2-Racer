@@ -593,7 +593,9 @@ class Recompiler:
                             ends[a] = ('jmp', t)
                             leaders.add(t)
                             work.append(t)
-                    elif o.type == X86_OP_MEM and o.index != 0 and o.scale == 4 and o.base == 0 and o.disp:
+                    elif o.type == X86_OP_MEM and o.disp and ((o.index != 0 and o.scale == 4 and o.base == 0)
+                                                              or (o.base != 0 and o.index == 0 and self.img.text_lo <= (o.disp & 0xFFFFFFFF) < self.img.text_hi)):
+                        # Watcom also writes 'jmp cs:[ebp + table]' with an index it multiplied before the loop.
                         tgts = self.jump_table(i, addr)
                         if not tgts:
                             self.problems['empty_jump_table'].append(hex(i.addr))

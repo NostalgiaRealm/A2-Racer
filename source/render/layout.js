@@ -25,7 +25,8 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
   }
   const m = mode.width / 640;          // the 320 mode's texts are half as large
   const strip = Math.round(76 * m);    // the counters at the top
-  const half = mode.width / 2;
+  const textL = Math.round(232 * m);   // time and money end before this column, the place starts after
+  const textR = Math.round(500 * m);   // the other; signs and the finish flag between them stay in the view
   const vh = viewport.y + viewport.height;
   const dash = mode.height - vh;
   const cut = dash > 0 ? vh - Math.round(mode.height * 0.075) : vh;   // the steering wheel reaches 36 rows into the view
@@ -33,8 +34,9 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
   let y3d;
   if (wide) {
     y3d = 0;
-    parts.push({ x: 0, y: 0, w: half, h: strip, dx: left, dy: top });
-    parts.push({ x: half, y: 0, w: half, h: strip, dx: width - right - half * sx, dy: top });
+    parts.push({ x: textL, y: 0, w: textR - textL, h: strip, dx: cx + textL * sx, dy: 0 });
+    parts.push({ x: 0, y: 0, w: textL, h: strip, dx: left, dy: top });
+    parts.push({ x: textR, y: 0, w: mode.width - textR, h: strip, dx: width - right - (mode.width - textR) * sx, dy: top });
     parts.push({ x: 0, y: strip, w: mode.width, h: vh - strip, dx: cx, dy: strip * sy });
     if (dash > 0) parts.push({ x: 0, y: vh, w: mode.width, h: dash, dx: cx, dy: vh * sy, opaque: true });
   } else {
@@ -44,7 +46,9 @@ export function layoutOf(width, height, mode, viewport, insets = {}) {
     const dashTop = floor - (mode.height - cut) * sy;
     const centre = dash > 0 ? Math.min(dashTop - (viewport.height / 2) * sy, top + freeH * 0.5) : top + freeH * 0.52;
     y3d = Math.round(centre - (viewport.y + viewport.height / 2) * sy);
-    parts.push({ x: 0, y: 0, w: mode.width, h: strip, dx: 0, dy: top });
+    parts.push({ x: textL, y: 0, w: textR - textL, h: strip, dx: textL * sx, dy: y3d });
+    parts.push({ x: 0, y: 0, w: textL, h: strip, dx: 0, dy: top });
+    parts.push({ x: textR, y: 0, w: mode.width - textR, h: strip, dx: textR * sx, dy: top });
     if (dash > 0) {
       parts.push({ x: 0, y: strip, w: mode.width, h: cut - strip, dx: 0, dy: y3d + strip * sy });
       parts.push({ x: 0, y: cut, w: mode.width, h: vh - cut, dx: 0, dy: dashTop });

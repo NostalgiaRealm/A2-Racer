@@ -93,13 +93,14 @@ export class GameAudio {
     return b.done + (this.clock.seconds - b.at) * (b.frequency / b.baseFrequency);
   }
 
+  /** Copies share the samples of the first buffer, which the race frees before them: ask the voice. */
   playing(b) {
-    return !!b.voice && (b.looping || this.heard(b) < this.samplesOf(b).duration);
+    return !!b.voice && (b.looping || this.heard(b) < b.voice.buffer.duration);
   }
 
   stop(b, restart = false) {
     if (!b.voice) return;
-    if (!restart) b.offset = this.playing(b) ? this.heard(b) % this.samplesOf(b).duration : 0;
+    if (!restart) b.offset = this.playing(b) ? this.heard(b) % b.voice.buffer.duration : 0;
     const { voice, gain } = b;
     b.voice = null;
     this.voices.delete(b);

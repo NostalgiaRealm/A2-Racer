@@ -20,8 +20,11 @@ export async function serve(extra = []) {
     child.stdout.once('data', (d) => resolve(String(d).trim()));
     child.once('exit', () => reject(new Error('no server')));
   });
+  process.once('exit', () => child.kill());
   return { url, stop: () => child.kill() };
 }
+
+process.once('uncaughtException', (e) => { console.error(e); process.exit(1); });
 
 export async function launch(name = option('browser', 'chromium'), extra = {}) {
   const args = name === 'chromium' ? ['--autoplay-policy=no-user-gesture-required', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] : [];
@@ -68,13 +71,14 @@ function padScript() {
 
 export class Checks {
   constructor(name) {
+    this.began = Date.now();
     this.name = name;
     this.failed = 0;
   }
 
   ok(what, good, detail = '') {
     if (!good) this.failed++;
-    console.log(`${good ? 'ok  ' : 'FAIL'} ${what}${detail === '' ? '' : ' — ' + detail}`);
+    console.log(`${good ? 'ok  ' : 'FAIL'} ${((Date.now() - this.began) / 1000).toFixed(0).padStart(3)}s ${what}${detail === '' ? '' : ' — ' + detail}`);
     return good;
   }
 
